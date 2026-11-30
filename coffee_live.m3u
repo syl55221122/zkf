@@ -1,3 +1,37 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v310.jpg?v=1794310853091" group-title="印班超",印班超 | 特克尼克 vs 班加罗尔联合会 | 0-0 | 直播1 | 直播1
-https://hello.ooo0ooo.top/live/4672221.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/427-v8411.jpg?v=1794310853091" group-title="意甲",意甲 | 卡利亚里 vs AC米兰 | 0-1 | 中文解说23 | 中文解说23
+https://live01-cn-ali.kdptepw.cn/live/83856017_tsc.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/427-v8411.jpg?v=1794310853091" group-title="意甲",意甲 | 卡利亚里 vs AC米兰 | 0-1 | 中文解说23 | 直播4
+https://hello.ooo0ooo.top/live/4549173.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/427-v8411.jpg?v=1794310853091" group-title="意甲",意甲 | 卡利亚里 vs AC米兰 | 0-1 | 中文解说23 | 原声8
+https://pul-tenm.gkykp.com/live/hd-en-1-4549173.m3u8?txSecret=49e159a1cab2881581e2aacc2fa57e7c&txTime=6B0F3370
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_428_v8408.jpg?v=1794310853091" group-title="西甲",西甲 | 西班牙人 vs 赫塔菲 | 0-0 | 中文解说24 | 中文解说24
+https://live01-cn-ali.kdptepw.cn/live/42355402_tsc.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_428_v8408.jpg?v=1794310853091" group-title="西甲",西甲 | 西班牙人 vs 赫塔菲 | 0-0 | 中文解说24 | 直播11
+https://hello.ooo0ooo.top/live/4565632.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_428_v8408.jpg?v=1794310853091" group-title="西甲",西甲 | 西班牙人 vs 赫塔菲 | 0-0 | 中文解说24 | 原声9
+https://pul-tenm.gkykp.com/live/hd-en-1-4565632.m3u8?txSecret=761855b565e8b95b39503e5b6289d19b&txTime=6B0F3370
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v274.jpg?v=1794310853091" group-title="葡超",葡超 | 本菲卡 vs 法马利康 | 2-0 | 直播12 | 直播12
+https://hello.ooo0ooo.top/live/4578251.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v274.jpg?v=1794310853091" group-title="葡超",葡超 | 本菲卡 vs 法马利康 | 2-0 | 直播12 | 原声11
+https://pul-tenm.gkykp.com/live/sd-1-4578251.m3u8?txSecret=f316c63148c867535a6352fc10c76ab5&txTime=6B0F3370
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/13-v269.jpg?v=1794310853091" group-title="葡超",葡超 | 卡萨比亚 vs 布拉加 | 0-0 | 直播13 | 直播13
+https://hello.ooo0ooo.top/live/4578252.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/13-v269.jpg?v=1794310853091" group-title="葡超",葡超 | 卡萨比亚 vs 布拉加 | 0-0 | 直播13 | 原声12
+https://pul-tenm.gkykp.com/live/sd-1-4578252.m3u8?txSecret=4fb16e65d93a478e2332edadcbeb424b&txTime=6B0F3370
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v331.jpg?v=1794310853091" group-title="意乙",意乙 | 卡坦扎罗 vs 阿韦利诺 | 2-1 | 直播3 | 直播3
+https://hello.ooo0ooo.top/live/4594725.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v331.jpg?v=1794310853091" group-title="意乙",意乙 | 卡坦扎罗 vs 阿韦利诺 | 2-1 | 直播3 | 原声6
+https://pul-tenm.gkykp.com/live/sd-1-4594725.m3u8?txSecret=21b9944006c380735444046fc980bd0f&txTime=6B0F3370
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v209.jpg?v=1794310853091" group-title="世欧预",世欧预 | 法国 vs 瑞典 | 74-74 | 直播24 | 直播24
+https://hello.ooo0ooo.top/live/3931082.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v209.jpg?v=1794310853091" group-title="世欧预",世欧预 | 法国 vs 瑞典 | 74-74 | 直播24 | 原声7
+https://pul-tenm.gkykp.com/live/sd-2-3931082.m3u8?txSecret=0369fa35b39b65f115761446e2fdf46a&txTime=6B0F3370
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v290.jpg?v=1794310853091" group-title="西乙",西乙 | 皇家奥维耶多 vs 塞尔塔B队 | 1-0 | 直播2 | 直播2
+https://hello.ooo0ooo.top/live/4567387.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v290.jpg?v=1794310853091" group-title="西乙",西乙 | 皇家奥维耶多 vs 塞尔塔B队 | 1-0 | 直播2 | 原声5
+https://pul-tenm.gkykp.com/live/sd-1-4567387.m3u8?txSecret=dcf1360cd16fa55343c704c043edcfb4&txTime=6B0F3370
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v304.jpg?v=1794310853091" group-title="厄瓜甲",厄瓜甲 | 穆苏克鲁纳 vs 理工大学竞技 | 0-0 | 直播7 | 直播7
+https://hello.ooo0ooo.top/live/4671751.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v304.jpg?v=1794310853091" group-title="厄瓜甲",厄瓜甲 | 穆苏克鲁纳 vs 理工大学竞技 | 0-0 | 直播7 | 原声13
+https://pul-tenm.gkykp.com/live/sd-1-4671751.m3u8?txSecret=4b3ce0fe6f867f638f5fc289e041f4f3&txTime=6B0F3370
