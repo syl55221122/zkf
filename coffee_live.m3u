@@ -1,19 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v140.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 德国女足 vs 秘鲁女足 | 7-0 | 直播40 | 直播40
-https://hello.ooo0ooo.top/live/4672559.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v140.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 德国女足 vs 秘鲁女足 | 7-0 | 直播40 | 原声9
-https://pul-tenm.gkykp.com/live/sd-1-4672559.m3u8?txSecret=e864f5dac40b78447a135d0d3b6ce223&txTime=6B149338
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v349.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 尤尼奥科林蒂安 vs 乌法兹萨 | 15-21 | 直播3 | 直播3
-https://hello.ooo0ooo.top/live/3939731.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v349.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 尤尼奥科林蒂安 vs 乌法兹萨 | 15-21 | 直播3 | 原声4
-https://pul-tenm.gkykp.com/live/sd-2-3939731.m3u8?txSecret=8bba41a81582f2002a0122e6f3527be7&txTime=6B149338
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v301.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 卡西亚斯 vs 福塔雷萨 | 15-12 | 直播4 | 直播4
-https://hello.ooo0ooo.top/live/3939661.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v301.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 卡西亚斯 vs 福塔雷萨 | 15-12 | 直播4 | 原声3
-https://pul-tenm.gkykp.com/live/sd-2-3939661.m3u8?txSecret=5b6714848c3006fd7a8779889568c74d&txTime=6B149338
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v302.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 阿根廷女足 vs 乌拉圭女足 | 2-0 | 直播10 | 直播10
-https://hello.ooo0ooo.top/live/4672560.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v302.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 阿根廷女足 vs 乌拉圭女足 | 2-0 | 直播10 | 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4672560.m3u8?txSecret=2f64f0b7e341843cb23ce56fa85036b1&txTime=6B149338
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/39-v140.jpg?v=1794310853091" group-title="哥伦乙",哥伦乙 | 恩维加多 vs 卡塔根纳 | 1-0 | 直播39 | 直播39
-https://hello.ooo0ooo.top/live/4674512.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/441-v8328.jpg?v=1794310853091" group-title="NBA",NBA | 独行侠 vs 马刺 | 46-61 | 中文解说37 | 中文解说37
+https://live01-cn-ali.kdptepw.cn/live/83480592_tsc.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/441-v8328.jpg?v=1794310853091" group-title="NBA",NBA | 独行侠 vs 马刺 | 46-61 | 中文解说37 | 直播22
+https://hello.ooo0ooo.top/live/3961994.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/441-v8328.jpg?v=1794310853091" group-title="NBA",NBA | 独行侠 vs 马刺 | 46-61 | 中文解说37 | 原声16
+https://pul-tenm.gkykp.com/live/hd-en-2-3961994.m3u8?txSecret=3f80cb7541060f3025fbb0cd1196f000&txTime=6B14DB68
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/23-v224.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 神户鹳鸟 vs 千叶阿尔提里 | 31-27 | 直播23 | 直播23
+https://hello.ooo0ooo.top/live/3934116.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/23-v224.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 神户鹳鸟 vs 千叶阿尔提里 | 31-27 | 直播23 | 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3934116.m3u8?txSecret=502dac31919d5bd5edff38bd0ea34d55&txTime=6B14DB68
