@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-12-07 19:55:40",
+  "updated_at": "2026-12-08 09:29:45",
   "home": {
-    "class": [],
+    "class": [
+      {
+        "type_id": "1",
+        "type_name": "足球"
+      },
+      {
+        "type_id": "2",
+        "type_name": "篮球"
+      }
+    ],
     "list": [],
     "filters": {}
   },
-  "categories": []
+  "categories": [
+    {
+      "type_id": "1",
+      "type_name": "足球",
+      "total": 0,
+      "list": []
+    },
+    {
+      "type_id": "2",
+      "type_name": "篮球",
+      "total": 0,
+      "list": []
+    }
+  ]
 }
