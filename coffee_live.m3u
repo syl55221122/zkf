@@ -1,21 +1,75 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v371.jpg?v=1794310853091" group-title="沙特超",沙特超 | 拉斯永恒 vs 利雅得新月 | 1-0 | 直播1 | 直播1
-https://hello.ooo0ooo.top/live/4599671.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v371.jpg?v=1794310853091" group-title="沙特超",沙特超 | 拉斯永恒 vs 利雅得新月 | 1-0 | 直播1 | 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4599671.m3u8?txSecret=63367afdd72c2759f7cdcca453507824&txTime=6B1D6B48
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v294.jpg?v=1794310853091" group-title="巴林超",巴林超 | 拿杰玛 vs 伊迪法克 | 0-0 | 直播16 | 直播16
-https://hello.ooo0ooo.top/live/4674139.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v294.jpg?v=1794310853091" group-title="巴林超",巴林超 | 拿杰玛 vs 伊迪法克 | 0-0 | 直播16 | 原声5
-https://pul-tenm.gkykp.com/live/sd-1-4674139.m3u8?txSecret=15ffcad76eaebad8f94c7238f0e9d714&txTime=6B1D6B48
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/30-v206.jpg?v=1794310853091" group-title="保杯",保杯 | 阿尔达 vs 赫巴 | 1-0 | 直播30 | 直播30
-https://hello.ooo0ooo.top/live/4673686.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/14-v314.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 杜赫克 vs 纳夫特米桑 | 0-1 | 直播14 | 直播14
-https://hello.ooo0ooo.top/live/4626220.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/14-v314.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 杜赫克 vs 纳夫特米桑 | 0-1 | 直播14 | 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4626220.m3u8?txSecret=d0ec924f07bf58d52d84b58bd697d2a8&txTime=6B1D6B48
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v296.jpg?v=1794310853091" group-title="巴林超",巴林超 | 阿里 vs 麦纳麦国民 | 1-0 | 直播15 | 直播15
-https://hello.ooo0ooo.top/live/4674138.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v375.jpg?v=1794310853091" group-title="沙特甲",沙特甲 | 哈哲尔 vs 塞卡凯阿拉伯 | 0-0 | 直播5 | 直播5
-https://hello.ooo0ooo.top/live/4602022.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v375.jpg?v=1794310853091" group-title="沙特甲",沙特甲 | 哈哲尔 vs 塞卡凯阿拉伯 | 0-0 | 直播5 | 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4602022.m3u8?txSecret=2728539c3be07efbfdf938fde041dfb2&txTime=6B1D6B48
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/18-v277.jpg?v=1794310853091" group-title="澳超",澳超 | 中央海岸水手 vs 布里斯班狮吼 | 0-1 | 直播18 | 直播18
+https://hello.ooo0ooo.top/live/4590439.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/18-v277.jpg?v=1794310853091" group-title="澳超",澳超 | 中央海岸水手 vs 布里斯班狮吼 | 0-1 | 直播18 | 原声13
+https://pul-tenm.gkykp.com/live/sd-1-4590439.m3u8?txSecret=b542d5a9ac8019f03ccee0a79dc33fa5&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v247.jpg?v=1794310853091" group-title="日职联",日职联 | 大阪钢巴 vs 东京绿茵 | 1-0 | 直播24 | 直播24
+https://hello.ooo0ooo.top/live/4555283.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v247.jpg?v=1794310853091" group-title="日职联",日职联 | 大阪钢巴 vs 东京绿茵 | 1-0 | 直播24 | 原声4
+https://pul-tenm.gkykp.com/live/hd-en-1-4555283.m3u8?txSecret=a138acd887b714a37093c6a11d817bee&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v223.jpg?v=1794310853091" group-title="香港超",香港超 | 大埔 vs 理文 | 0-0 | 直播26 | 直播26
+https://hello.ooo0ooo.top/live/4602392.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v223.jpg?v=1794310853091" group-title="香港超",香港超 | 大埔 vs 理文 | 0-0 | 直播26 | 原声9
+https://pul-tenm.gkykp.com/live/sd-1-4602392.m3u8?txSecret=5e2c685dd42be6d9c0bbfc817a6408c2&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/54-v86.jpg?v=1794310853091" group-title="韩篮甲",韩篮甲 | 首尔三星雷电 vs 原州东浦新世代 | 6-19 | 直播54 | 直播54
+https://hello.ooo0ooo.top/live/3933646.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/54-v86.jpg?v=1794310853091" group-title="韩篮甲",韩篮甲 | 首尔三星雷电 vs 原州东浦新世代 | 6-19 | 直播54 | 原声2
+https://pul-tenm.gkykp.com/live/sd-2-3933646.m3u8?txSecret=295a9a3bcab9b999f39943c4e8697b42&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/49-v114.jpg?v=1794310853091" group-title="日篮B2",日篮B2 | 岩手大公牛 vs 金泽武士团 | 66-59 | 直播49 | 直播49
+https://hello.ooo0ooo.top/live/3935526.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/49-v114.jpg?v=1794310853091" group-title="日篮B2",日篮B2 | 岩手大公牛 vs 金泽武士团 | 66-59 | 直播49 | 原声45
+https://pul-tenm.gkykp.com/live/sd-2-3935526.m3u8?txSecret=588b4801afdf7ddb43b192459f18ef4e&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/47-v123.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 茨城机器人 vs 川崎雷霆勇者 | 57-58 | 直播47 | 直播47
+https://hello.ooo0ooo.top/live/3934383.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/47-v123.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 茨城机器人 vs 川崎雷霆勇者 | 57-58 | 直播47 | 原声43
+https://pul-tenm.gkykp.com/live/sd-2-3934383.m3u8?txSecret=927904f237fd88fcd6024969ba952cfe&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/50-v107.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 凯恩斯太攀蛇 vs 布里斯班子弹 | 81-81 | 直播50 | 直播50
+https://hello.ooo0ooo.top/live/3925936.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/50-v107.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 凯恩斯太攀蛇 vs 布里斯班子弹 | 81-81 | 直播50 | 原声46
+https://pul-tenm.gkykp.com/live/hd-en-2-3925936.m3u8?txSecret=61abbb659cb23bde8e86ed9e3b2bec64&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v248.jpg?v=1794310853091" group-title="日职丙",日职丙 | FC琉球冲绳 vs 奈良俱乐部 | 3-2 | 直播22 | 直播22
+https://hello.ooo0ooo.top/live/4556210.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v248.jpg?v=1794310853091" group-title="日职丙",日职丙 | FC琉球冲绳 vs 奈良俱乐部 | 3-2 | 直播22 | 原声40
+https://pul-tenm.gkykp.com/live/sd-1-4556210.m3u8?txSecret=1f790b1b58608070566950a5f02aedfa&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/20-v254.jpg?v=1794310853091" group-title="日职乙",日职乙 | 磐城FC vs 德岛漩涡 | 0-0 | 直播20 | 直播20
+https://hello.ooo0ooo.top/live/4555767.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/20-v254.jpg?v=1794310853091" group-title="日职乙",日职乙 | 磐城FC vs 德岛漩涡 | 0-0 | 直播20 | 原声38
+https://pul-tenm.gkykp.com/live/sd-1-4555767.m3u8?txSecret=5e558edb5d9e0e32a2736a8b803abd23&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v251.jpg?v=1794310853091" group-title="日职丙",日职丙 | FC大阪 vs SC相模原 | 0-1 | 直播21 | 直播21
+https://hello.ooo0ooo.top/live/4556186.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v251.jpg?v=1794310853091" group-title="日职丙",日职丙 | FC大阪 vs SC相模原 | 0-1 | 直播21 | 原声39
+https://pul-tenm.gkykp.com/live/sd-1-4556186.m3u8?txSecret=b2e69d657d4ac5ba2e5f6123c3d69779&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/51-v102.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 新韩银行大鸟女篮 vs BNK釜山萨姆女篮 | 31-34 | 直播51 | 直播51
+https://hello.ooo0ooo.top/live/3946086.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/51-v102.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 新韩银行大鸟女篮 vs BNK釜山萨姆女篮 | 31-34 | 直播51 | 原声10
+https://pul-tenm.gkykp.com/live/sd-2-3946086.m3u8?txSecret=2a10e180a5a124dc65124bb157711ee2&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/52-v95.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 长崎维尔卡 vs 滋贺湖 | 32-25 | 直播52 | 直播52
+https://hello.ooo0ooo.top/live/3934085.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/52-v95.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 长崎维尔卡 vs 滋贺湖 | 32-25 | 直播52 | 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3934085.m3u8?txSecret=dbfca3de8229374b1d972eb6a1a44a06&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/19-v263.jpg?v=1794310853091" group-title="澳女联",澳女联 | 堪培拉联女足 vs 惠灵顿凤凰女足 | 1-0 | 直播19 | 直播19
+https://hello.ooo0ooo.top/live/4625701.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/19-v263.jpg?v=1794310853091" group-title="澳女联",澳女联 | 堪培拉联女足 vs 惠灵顿凤凰女足 | 1-0 | 直播19 | 原声37
+https://pul-tenm.gkykp.com/live/sd-1-4625701.m3u8?txSecret=d406753708fdbcbf7745a4109e0e4da9&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/48-v111.jpg?v=1794310853091" group-title="日篮B2",日篮B2 | 越谷阿尔法 vs 埼玉野马 | 72-59 | 直播48 | 直播48
+https://hello.ooo0ooo.top/live/3935377.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/48-v111.jpg?v=1794310853091" group-title="日篮B2",日篮B2 | 越谷阿尔法 vs 埼玉野马 | 72-59 | 直播48 | 原声44
+https://pul-tenm.gkykp.com/live/sd-2-3935377.m3u8?txSecret=372afb0af510cc041e7fdb7fb685b05f&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v229.jpg?v=1794310853091" group-title="香港超",香港超 | 北区 vs 东区 | 1-2 | 直播25 | 直播25
+https://hello.ooo0ooo.top/live/4602391.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v229.jpg?v=1794310853091" group-title="香港超",香港超 | 北区 vs 东区 | 1-2 | 直播25 | 原声8
+https://pul-tenm.gkykp.com/live/sd-1-4602391.m3u8?txSecret=86901f5e8f335ddc27fd1d0bbcab4ce6&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/46-v122.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 宇都宫皇者 vs 东京太阳摇滚 | 60-78 | 直播46 | 直播46
+https://hello.ooo0ooo.top/live/3934235.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/46-v122.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 宇都宫皇者 vs 东京太阳摇滚 | 60-78 | 直播46 | 原声42
+https://pul-tenm.gkykp.com/live/sd-2-3934235.m3u8?txSecret=eb0cc41df86a6996866432cfe2f38495&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/23-v248.jpg?v=1794310853091" group-title="川超",川超 | 资阳队 vs 南充队 | 0-0 | 直播23 | 直播23
+https://hello.ooo0ooo.top/live/4670409.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/45-v136.jpg?v=1794310853091" group-title="日篮B2",日篮B2 | 福岛火绊 vs 青森热力 | 67-67 | 直播45 | 直播45
+https://hello.ooo0ooo.top/live/3934155.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/45-v136.jpg?v=1794310853091" group-title="日篮B2",日篮B2 | 福岛火绊 vs 青森热力 | 67-67 | 直播45 | 原声41
+https://pul-tenm.gkykp.com/live/sd-2-3934155.m3u8?txSecret=ce69bfc0715d0d9c8f476200028af911&txTime=6B1E4EA1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/53-v85.jpg?v=1794310853091" group-title="日女甲",日女甲 | 三菱电机女篮 vs 东京羽田酷猫女篮 | 0-0 | 直播53 | 直播53
+https://hello.ooo0ooo.top/live/3962663.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/53-v85.jpg?v=1794310853091" group-title="日女甲",日女甲 | 三菱电机女篮 vs 东京羽田酷猫女篮 | 0-0 | 直播53 | 原声5
+https://pul-tenm.gkykp.com/live/sd-2-3962663.m3u8?txSecret=e461a0ca70f5f62d69fc8fadadb23408&txTime=6B1E4BD1
