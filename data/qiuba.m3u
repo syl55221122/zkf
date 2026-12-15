@@ -1,3 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_35655_0" tvg-name="辽宁沈北禾丰女足 vs 长春大众卓越女足" group-title="女足协杯",女足协杯: 辽宁沈北禾丰女足 vs 长春大众卓越女足 - 高清K
-https://hello.ooo0ooo.top/live/4679195.m3u8
+#EXTINF:-1 tvg-id="qiuba_35607_0" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931804.m3u8?txSecret=6c84e514ebdb74fae51744ebc7d22634&txTime=6B21E650
+#EXTINF:-1 tvg-id="qiuba_35607_1" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清K
+https://hello.ooo0ooo.top/live/3931804.m3u8
+#EXTINF:-1 tvg-id="qiuba_35607_2" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清V1
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-2-3931804.m3u8%3FtxSecret%3D5bd16a33ffdee086c39c2b116b8c6ffc%26txTime%3D6B20AD27
+#EXTINF:-1 tvg-id="qiuba_35607_3" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清V2
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3931804.m3u8%3FtxSecret%3Dc376a0b9d5d10569ed86d154e7495787%26txTime%3D6B20AD27
+#EXTINF:-1 tvg-id="qiuba_35607_4" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931804.m3u8?txSecret=a1c4cba77054ac8c728079bf607ddf93&txTime=6B21F911
+#EXTINF:-1 tvg-id="qiuba_35608_0" tvg-name="太阳 vs 老鹰" group-title="NBA",NBA: 太阳 vs 老鹰 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931805.m3u8?txSecret=36efbce24305f3d707beacdbb9d86c6a&txTime=6B21EEC0
+#EXTINF:-1 tvg-id="qiuba_35608_1" tvg-name="太阳 vs 老鹰" group-title="NBA",NBA: 太阳 vs 老鹰 - 高清K
+https://hello.ooo0ooo.top/live/3931805.m3u8
+#EXTINF:-1 tvg-id="qiuba_35608_2" tvg-name="太阳 vs 老鹰" group-title="NBA",NBA: 太阳 vs 老鹰 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931805.m3u8?txSecret=299453bdf363f180c1a4e3535da13877&txTime=6B21F190
+#EXTINF:-1 tvg-id="qiuba_35609_0" tvg-name="爵士 vs 森林狼" group-title="NBA",NBA: 爵士 vs 森林狼 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931806.m3u8?txSecret=ad78533ee021d05c520cf7452f9edf7d&txTime=6B21EEC0
+#EXTINF:-1 tvg-id="qiuba_35609_1" tvg-name="爵士 vs 森林狼" group-title="NBA",NBA: 爵士 vs 森林狼 - 高清K
+https://hello.ooo0ooo.top/live/3931806.m3u8
+#EXTINF:-1 tvg-id="qiuba_35609_2" tvg-name="爵士 vs 森林狼" group-title="NBA",NBA: 爵士 vs 森林狼 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931806.m3u8?txSecret=7d11cec21de12dd89d49f99e318da67b&txTime=6B21F190
+#EXTINF:-1 tvg-id="qiuba_35610_0" tvg-name="湖人 vs 鹈鹕" group-title="NBA",NBA: 湖人 vs 鹈鹕 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=f588ce723a9b32099f50b108e211a772&txTime=6B21FB68
+#EXTINF:-1 tvg-id="qiuba_35610_1" tvg-name="湖人 vs 鹈鹕" group-title="NBA",NBA: 湖人 vs 鹈鹕 - 高清K
+https://hello.ooo0ooo.top/live/3931807.m3u8
+#EXTINF:-1 tvg-id="qiuba_35610_2" tvg-name="湖人 vs 鹈鹕" group-title="NBA",NBA: 湖人 vs 鹈鹕 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=d1c92b39758b02fb944a340b15579aab&txTime=6B21FD48
+#EXTINF:-1 tvg-id="qiuba_35786_0" tvg-name="俄勒冈州立大学 vs 亚利桑那州立大学" group-title="NCAA",NCAA: 俄勒冈州立大学 vs 亚利桑那州立大学 - 高清K
+https://hello.ooo0ooo.top/live/3952799.m3u8
+#EXTINF:-1 tvg-id="qiuba_35787_0" tvg-name="斯坦福大学 vs 北科罗拉多大学" group-title="NCAA",NCAA: 斯坦福大学 vs 北科罗拉多大学 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3953205.m3u8?txSecret=f07106faedf69c601470daa6710d87b8&txTime=6B220BD0
+#EXTINF:-1 tvg-id="qiuba_35787_1" tvg-name="斯坦福大学 vs 北科罗拉多大学" group-title="NCAA",NCAA: 斯坦福大学 vs 北科罗拉多大学 - 高清K
+https://hello.ooo0ooo.top/live/3953205.m3u8
