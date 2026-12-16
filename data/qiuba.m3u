@@ -1,35 +1,63 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_35607_0" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931804.m3u8?txSecret=6c84e514ebdb74fae51744ebc7d22634&txTime=6B21E650
-#EXTINF:-1 tvg-id="qiuba_35607_1" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清K
-https://hello.ooo0ooo.top/live/3931804.m3u8
-#EXTINF:-1 tvg-id="qiuba_35607_2" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清V1
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-2-3931804.m3u8%3FtxSecret%3D5bd16a33ffdee086c39c2b116b8c6ffc%26txTime%3D6B20AD27
-#EXTINF:-1 tvg-id="qiuba_35607_3" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清V2
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3931804.m3u8%3FtxSecret%3Dc376a0b9d5d10569ed86d154e7495787%26txTime%3D6B20AD27
-#EXTINF:-1 tvg-id="qiuba_35607_4" tvg-name="火箭 vs 尼克斯" group-title="NBA",NBA: 火箭 vs 尼克斯 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931804.m3u8?txSecret=a1c4cba77054ac8c728079bf607ddf93&txTime=6B21F911
-#EXTINF:-1 tvg-id="qiuba_35608_0" tvg-name="太阳 vs 老鹰" group-title="NBA",NBA: 太阳 vs 老鹰 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931805.m3u8?txSecret=36efbce24305f3d707beacdbb9d86c6a&txTime=6B21EEC0
-#EXTINF:-1 tvg-id="qiuba_35608_1" tvg-name="太阳 vs 老鹰" group-title="NBA",NBA: 太阳 vs 老鹰 - 高清K
-https://hello.ooo0ooo.top/live/3931805.m3u8
-#EXTINF:-1 tvg-id="qiuba_35608_2" tvg-name="太阳 vs 老鹰" group-title="NBA",NBA: 太阳 vs 老鹰 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931805.m3u8?txSecret=299453bdf363f180c1a4e3535da13877&txTime=6B21F190
-#EXTINF:-1 tvg-id="qiuba_35609_0" tvg-name="爵士 vs 森林狼" group-title="NBA",NBA: 爵士 vs 森林狼 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931806.m3u8?txSecret=ad78533ee021d05c520cf7452f9edf7d&txTime=6B21EEC0
-#EXTINF:-1 tvg-id="qiuba_35609_1" tvg-name="爵士 vs 森林狼" group-title="NBA",NBA: 爵士 vs 森林狼 - 高清K
-https://hello.ooo0ooo.top/live/3931806.m3u8
-#EXTINF:-1 tvg-id="qiuba_35609_2" tvg-name="爵士 vs 森林狼" group-title="NBA",NBA: 爵士 vs 森林狼 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931806.m3u8?txSecret=7d11cec21de12dd89d49f99e318da67b&txTime=6B21F190
-#EXTINF:-1 tvg-id="qiuba_35610_0" tvg-name="湖人 vs 鹈鹕" group-title="NBA",NBA: 湖人 vs 鹈鹕 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=f588ce723a9b32099f50b108e211a772&txTime=6B21FB68
-#EXTINF:-1 tvg-id="qiuba_35610_1" tvg-name="湖人 vs 鹈鹕" group-title="NBA",NBA: 湖人 vs 鹈鹕 - 高清K
-https://hello.ooo0ooo.top/live/3931807.m3u8
-#EXTINF:-1 tvg-id="qiuba_35610_2" tvg-name="湖人 vs 鹈鹕" group-title="NBA",NBA: 湖人 vs 鹈鹕 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=d1c92b39758b02fb944a340b15579aab&txTime=6B21FD48
-#EXTINF:-1 tvg-id="qiuba_35786_0" tvg-name="俄勒冈州立大学 vs 亚利桑那州立大学" group-title="NCAA",NCAA: 俄勒冈州立大学 vs 亚利桑那州立大学 - 高清K
-https://hello.ooo0ooo.top/live/3952799.m3u8
-#EXTINF:-1 tvg-id="qiuba_35787_0" tvg-name="斯坦福大学 vs 北科罗拉多大学" group-title="NCAA",NCAA: 斯坦福大学 vs 北科罗拉多大学 - 高清B
-https://pul-tenm.gkykp.com/live/sd-2-3953205.m3u8?txSecret=f07106faedf69c601470daa6710d87b8&txTime=6B220BD0
-#EXTINF:-1 tvg-id="qiuba_35787_1" tvg-name="斯坦福大学 vs 北科罗拉多大学" group-title="NCAA",NCAA: 斯坦福大学 vs 北科罗拉多大学 - 高清K
-https://hello.ooo0ooo.top/live/3953205.m3u8
+#EXTINF:-1 tvg-id="qiuba_35657_0" tvg-name="德州圣安东尼大学 vs 圣母湖大学" group-title="NCAA",NCAA: 德州圣安东尼大学 vs 圣母湖大学 - 高清K
+https://hello.ooo0ooo.top/live/3953945.m3u8
+#EXTINF:-1 tvg-id="qiuba_35757_0" tvg-name="康涅狄格大学 vs 特拉华州立大学" group-title="NCAA",NCAA: 康涅狄格大学 vs 特拉华州立大学 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3951985.m3u8?txSecret=4931a3316abf2a348d70933bce332bed&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35757_1" tvg-name="康涅狄格大学 vs 特拉华州立大学" group-title="NCAA",NCAA: 康涅狄格大学 vs 特拉华州立大学 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3951985.m3u8%3FtxSecret%3Df50be88c24533ae303703cdc5dba0faf%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35757_2" tvg-name="康涅狄格大学 vs 特拉华州立大学" group-title="NCAA",NCAA: 康涅狄格大学 vs 特拉华州立大学 - 高清K
+https://hello.ooo0ooo.top/live/3951985.m3u8
+#EXTINF:-1 tvg-id="qiuba_35758_0" tvg-name="匹兹堡大学 vs 德雷塞尔大学" group-title="NCAA",NCAA: 匹兹堡大学 vs 德雷塞尔大学 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3952157.m3u8?txSecret=7cfcf0fd116c4db426c92b0d7907df1e&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35758_1" tvg-name="匹兹堡大学 vs 德雷塞尔大学" group-title="NCAA",NCAA: 匹兹堡大学 vs 德雷塞尔大学 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3952157.m3u8%3FtxSecret%3D96c68c8a88167dc1b022897115da4fde%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35758_2" tvg-name="匹兹堡大学 vs 德雷塞尔大学" group-title="NCAA",NCAA: 匹兹堡大学 vs 德雷塞尔大学 - 高清K
+https://hello.ooo0ooo.top/live/3952157.m3u8
+#EXTINF:-1 tvg-id="qiuba_35759_0" tvg-name="密西西比大学 vs 杨斯镇州立" group-title="NCAA",NCAA: 密西西比大学 vs 杨斯镇州立 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3952652.m3u8%3FtxSecret%3D57235f1803f58ca23ce85dbee61cb949%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35759_1" tvg-name="密西西比大学 vs 杨斯镇州立" group-title="NCAA",NCAA: 密西西比大学 vs 杨斯镇州立 - 高清K
+https://hello.ooo0ooo.top/live/3952652.m3u8
+#EXTINF:-1 tvg-id="qiuba_35760_0" tvg-name="杜克大学 vs 坎贝尔大学" group-title="NCAA",NCAA: 杜克大学 vs 坎贝尔大学 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3953306.m3u8?txSecret=25b21628848afd5fe7e1f8333f89bb8c&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35760_1" tvg-name="杜克大学 vs 坎贝尔大学" group-title="NCAA",NCAA: 杜克大学 vs 坎贝尔大学 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3953306.m3u8%3FtxSecret%3Daddc036469874d9c5e36f9cb87d1bad4%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35760_2" tvg-name="杜克大学 vs 坎贝尔大学" group-title="NCAA",NCAA: 杜克大学 vs 坎贝尔大学 - 高清K
+https://hello.ooo0ooo.top/live/3953306.m3u8
+#EXTINF:-1 tvg-id="qiuba_35799_0" tvg-name="俄亥俄州立大学 vs 石溪大学" group-title="NCAA",NCAA: 俄亥俄州立大学 vs 石溪大学 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3952122.m3u8?txSecret=78df9e3dae7b3df9dab61d22be3b6cc4&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35799_1" tvg-name="俄亥俄州立大学 vs 石溪大学" group-title="NCAA",NCAA: 俄亥俄州立大学 vs 石溪大学 - 高清K
+https://hello.ooo0ooo.top/live/3952122.m3u8
+#EXTINF:-1 tvg-id="qiuba_35800_0" tvg-name="北卡罗莱纳大学 vs 北卡罗莱纳州立大学" group-title="NCAA",NCAA: 北卡罗莱纳大学 vs 北卡罗莱纳州立大学 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3952005.m3u8?txSecret=d3cf447d87707b757f489d8881d64a8e&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35800_1" tvg-name="北卡罗莱纳大学 vs 北卡罗莱纳州立大学" group-title="NCAA",NCAA: 北卡罗莱纳大学 vs 北卡罗莱纳州立大学 - 高清K
+https://hello.ooo0ooo.top/live/3952005.m3u8
+#EXTINF:-1 tvg-id="qiuba_35802_0" tvg-name="密西西比州立大学 vs 密西西比河谷州立大学" group-title="NCAA",NCAA: 密西西比州立大学 vs 密西西比河谷州立大学 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3951493.m3u8?txSecret=80d0b9c384f847561ae33d323010c49c&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35802_1" tvg-name="密西西比州立大学 vs 密西西比河谷州立大学" group-title="NCAA",NCAA: 密西西比州立大学 vs 密西西比河谷州立大学 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3951493.m3u8%3FtxSecret%3Daebb12a518d11294ce3e8293e87cb766%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35802_2" tvg-name="密西西比州立大学 vs 密西西比河谷州立大学" group-title="NCAA",NCAA: 密西西比州立大学 vs 密西西比河谷州立大学 - 高清K
+https://hello.ooo0ooo.top/live/3951493.m3u8
+#EXTINF:-1 tvg-id="qiuba_35934_0" tvg-name="阿特莱契联合体 vs 拉拉纳加" group-title="乌拉圭篮球联赛",乌拉圭篮球联赛: 阿特莱契联合体 vs 拉拉纳加 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3964101.m3u8?txSecret=8b68bab196c4a602ab2a63aef3afa891&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35934_1" tvg-name="阿特莱契联合体 vs 拉拉纳加" group-title="乌拉圭篮球联赛",乌拉圭篮球联赛: 阿特莱契联合体 vs 拉拉纳加 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3964101.m3u8%3FtxSecret%3Dfe915239f765ffd814139046074dbec5%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35934_2" tvg-name="阿特莱契联合体 vs 拉拉纳加" group-title="乌拉圭篮球联赛",乌拉圭篮球联赛: 阿特莱契联合体 vs 拉拉纳加 - 高清K
+https://hello.ooo0ooo.top/live/3964101.m3u8
+#EXTINF:-1 tvg-id="qiuba_35707_0" tvg-name="卡利美洲 vs 云斯卡尔达斯" group-title="哥伦杯",哥伦杯: 卡利美洲 vs 云斯卡尔达斯 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4678924.m3u8?txSecret=0641f6daeff00d33f12f724523b89213&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35707_1" tvg-name="卡利美洲 vs 云斯卡尔达斯" group-title="哥伦杯",哥伦杯: 卡利美洲 vs 云斯卡尔达斯 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4678924.m3u8%3FtxSecret%3D3270a703d5de152e1e0695c3557bb13a%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35707_2" tvg-name="卡利美洲 vs 云斯卡尔达斯" group-title="哥伦杯",哥伦杯: 卡利美洲 vs 云斯卡尔达斯 - 高清K
+https://hello.ooo0ooo.top/live/4678924.m3u8
+#EXTINF:-1 tvg-id="qiuba_35705_0" tvg-name="弗拉门戈 vs 科林蒂安" group-title="巴西甲",巴西甲: 弗拉门戈 vs 科林蒂安 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939600.m3u8?txSecret=40d5daabc22d5a7447ff267e5b9ef607&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35705_1" tvg-name="弗拉门戈 vs 科林蒂安" group-title="巴西甲",巴西甲: 弗拉门戈 vs 科林蒂安 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939600.m3u8%3FtxSecret%3Da82e1162dbe877c303036b0124eee343%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35705_2" tvg-name="弗拉门戈 vs 科林蒂安" group-title="巴西甲",巴西甲: 弗拉门戈 vs 科林蒂安 - 高清K
+https://hello.ooo0ooo.top/live/3939600.m3u8
+#EXTINF:-1 tvg-id="qiuba_35706_0" tvg-name="博塔弗戈 vs 保利斯塔诺" group-title="巴西甲",巴西甲: 博塔弗戈 vs 保利斯塔诺 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939633.m3u8?txSecret=dcd1feb7ecc6532cd4022fc80c56b780&txTime=6B232859
+#EXTINF:-1 tvg-id="qiuba_35706_1" tvg-name="博塔弗戈 vs 保利斯塔诺" group-title="巴西甲",巴西甲: 博塔弗戈 vs 保利斯塔诺 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939633.m3u8%3FtxSecret%3Debae69e5e2e98be4e0f15a2f48e9ef56%26txTime%3D6B21EBEF
+#EXTINF:-1 tvg-id="qiuba_35706_2" tvg-name="博塔弗戈 vs 保利斯塔诺" group-title="巴西甲",巴西甲: 博塔弗戈 vs 保利斯塔诺 - 高清K
+https://hello.ooo0ooo.top/live/3939633.m3u8
