@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 19:45:29",
+  "updated_at": "2026-12-17 04:50:36",
   "home": {
     "class": [
       {
@@ -13,184 +13,184 @@
     ],
     "list": [
       {
-        "vod_id": "qiuba|35713|%E6%97%A5%E8%81%8C%E8%81%94%20%E9%B9%BF%E5%B2%9B%E9%B9%BF%E8%A7%92%201%3A0%20%E7%94%BA%E7%94%B0%E6%B3%BD%E7%BB%B4%E4%BA%9A",
-        "vod_name": "日职联 鹿岛鹿角 1:0 町田泽维亚",
-        "vod_pic": "https://www.qiuba008.vip/teams/90ca524b1b1c17911b1bf8e425c8d96d.png",
-        "vod_remarks": "🔴 进行中 1:0 | 3路 12-16 18:00",
+        "vod_id": "qiuba|35862|%E8%8B%B1%E8%81%94%E6%9D%AF%20%E6%B0%B4%E6%99%B6%E5%AE%AB%201%3A0%20%E6%A1%91%E5%BE%B7%E5%85%B0",
+        "vod_name": "英联杯 水晶宫 1:0 桑德兰",
+        "vod_pic": "https://www.qiuba008.vip/teams/6c4a14d88b0c4ffc950b06ac67257e97.png",
+        "vod_remarks": "🔴 进行中 1:0 | 4路 12-17 03:30",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T19:30:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35874|%E6%84%8F%E6%9D%AF%20%E9%82%A3%E4%B8%8D%E5%8B%92%E6%96%AF%200%3A1%20%E4%BD%9B%E7%BD%97%E4%BC%A6%E8%90%A8",
+        "vod_name": "意杯 那不勒斯 0:1 佛罗伦萨",
+        "vod_pic": "https://www.qiuba008.vip/teams/9c738b85e092484ea03b3aab3fd68450.png",
+        "vod_remarks": "🔴 进行中 0:1 | 5路 12-17 04:00",
+        "_status": "live",
+        "_signal_count": 5,
+        "_start_time": "2026-12-16T20:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35875|%E8%8B%B1%E8%81%94%E6%9D%AF%20%E5%88%A9%E7%89%A9%E6%B5%A6%202%3A0%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF",
+        "vod_name": "英联杯 利物浦 2:0 伯恩茅斯",
+        "vod_pic": "https://www.qiuba008.vip/teams/b3df4496e857030cbd50532969bad9a6.png",
+        "vod_remarks": "🔴 进行中 2:0 | 4路 12-17 04:00",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T20:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35841|%E6%AC%A7%E5%8D%8F%E6%9D%AF%20%E5%BC%80%E5%A7%86%E5%B0%BC%E8%8C%A8%20112%3A110%20%E7%89%B9%E4%BC%A6%E6%89%98",
+        "vod_name": "欧协杯 开姆尼茨 112:110 特伦托",
+        "vod_pic": "https://www.qiuba008.vip/teams/e8a48b37fec643cb9d989106392c14a7.png",
+        "vod_remarks": "🔴 进行中 112:110 | 3路 12-17 02:00",
         "_status": "live",
         "_signal_count": 3,
-        "_start_time": "2026-12-16T10:00:00.000Z"
+        "_start_time": "2026-12-16T18:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35714|%E6%97%A5%E8%81%8C%E8%81%94%20%E5%A4%A7%E9%98%AA%E9%92%A2%E5%B7%B4%201%3A0%20%E6%9F%8F%E5%A4%AA%E9%98%B3%E7%A5%9E",
-        "vod_name": "日职联 大阪钢巴 1:0 柏太阳神",
-        "vod_pic": "https://www.qiuba008.vip/teams/91008a96b5de8c75376d17057f89890e.png",
-        "vod_remarks": "🔴 进行中 1:0 | 3路 12-16 18:00",
+        "vod_id": "qiuba|35851|%E5%BE%B7%E7%AF%AE%E7%94%B2%20%E5%B8%83%E4%BC%A6%E7%91%9E%E5%85%8B%2073%3A94%20ALBA%E6%9F%8F%E6%9E%97",
+        "vod_name": "德篮甲 布伦瑞克 73:94 ALBA柏林",
+        "vod_pic": "https://www.qiuba008.vip/teams/fb70916c23a3fa60fcfafe9c93ae50b3.png",
+        "vod_remarks": "🔴 进行中 73:94 | 4路 12-17 03:00",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T19:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35854|%E6%AC%A7%E4%BF%B1%E6%9D%AF%20%E5%A5%A5%E6%9E%97%E8%B4%9D%E7%BA%B3%E9%80%9A%2077%3A74%20%E6%99%AE%E5%A4%AB%E8%BF%AA%E5%A4%AB%E7%81%AB%E8%BD%A6%E5%A4%B4",
+        "vod_name": "欧俱杯 奥林贝纳通 77:74 普夫迪夫火车头",
+        "vod_pic": "https://www.qiuba008.vip/teams/a76be1a0b218df616362a3d64f0761da.png",
+        "vod_remarks": "🔴 进行中 77:74 | 3路 12-17 03:00",
         "_status": "live",
         "_signal_count": 3,
-        "_start_time": "2026-12-16T10:00:00.000Z"
+        "_start_time": "2026-12-16T19:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35742|CBA%20%E5%B9%BF%E5%B7%9E%2011%3A14%20%E5%9B%9B%E5%B7%9D",
-        "vod_name": "CBA 广州 11:14 四川",
-        "vod_pic": "https://www.qiuba008.vip/teams/858cde8d2c075296f24e7ee61929fbeb.png",
-        "vod_remarks": "🔴 进行中 11:14 | 4路 12-16 19:35",
+        "vod_id": "qiuba|35857|%E6%B3%A2%E5%85%B0%E7%94%B2%20%E9%9B%85%E7%9B%96%E9%9A%86%201%3A0%20%E4%BB%80%E5%88%87%E9%9D%92%E6%B3%A2%E8%B4%A1",
+        "vod_name": "波兰甲 雅盖隆 1:0 什切青波贡",
+        "vod_pic": "https://www.qiuba008.vip/teams/b0fa01690e4a5c944c861b245b42d5b4.png",
+        "vod_remarks": "🔴 进行中 1:0 | 4路 12-17 03:00",
         "_status": "live",
         "_signal_count": 4,
-        "_start_time": "2026-12-16T11:35:00.000Z"
+        "_start_time": "2026-12-16T19:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35743|CBA%20%E8%BE%BD%E5%AE%81%2019%3A13%20%E5%8C%97%E4%BA%AC",
-        "vod_name": "CBA 辽宁 19:13 北京",
-        "vod_pic": "https://www.qiuba008.vip/teams/03173dab50b9418d1a834a91104d90a4.png",
-        "vod_remarks": "🔴 进行中 19:13 | 4路 12-16 19:35",
-        "_status": "live",
-        "_signal_count": 4,
-        "_start_time": "2026-12-16T11:35:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35744|CBA%20%E5%90%8C%E6%9B%A6%2016%3A18%20%E5%90%89%E6%9E%97",
-        "vod_name": "CBA 同曦 16:18 吉林",
-        "vod_pic": "https://www.qiuba008.vip/teams/a5117efc96b29138d9db8f5abc1aa699.png",
-        "vod_remarks": "🔴 进行中 16:18 | 4路 12-16 19:35",
-        "_status": "live",
-        "_signal_count": 4,
-        "_start_time": "2026-12-16T11:35:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35745|CBA%20%E4%B8%8A%E6%B5%B7%2016%3A9%20%E5%AE%81%E6%B3%A2",
-        "vod_name": "CBA 上海 16:9 宁波",
-        "vod_pic": "https://www.qiuba008.vip/teams/1125281dafbf06dad029825221e83d5a.png",
-        "vod_remarks": "🔴 进行中 16:9 | 4路 12-16 19:35",
-        "_status": "live",
-        "_signal_count": 4,
-        "_start_time": "2026-12-16T11:35:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35746|CBA%20%E5%B1%B1%E8%A5%BF%209%3A16%20%E5%A4%A9%E6%B4%A5",
-        "vod_name": "CBA 山西 9:16 天津",
-        "vod_pic": "https://www.qiuba008.vip/teams/f7ad4ca154d205eb1799c5a1d1ff3370.png",
-        "vod_remarks": "🔴 进行中 9:16 | 4路 12-16 19:35",
-        "_status": "live",
-        "_signal_count": 4,
-        "_start_time": "2026-12-16T11:35:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35747|CBA%20%E6%B1%9F%E8%8B%8F%2013%3A15%20%E5%B9%BF%E5%8E%A6",
-        "vod_name": "CBA 江苏 13:15 广厦",
-        "vod_pic": "https://www.qiuba008.vip/teams/b25897e323bba837824c2d7fead03826.png",
-        "vod_remarks": "🔴 进行中 13:15 | 4路 12-16 19:35",
-        "_status": "live",
-        "_signal_count": 4,
-        "_start_time": "2026-12-16T11:35:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35711|%E9%9F%A9%E7%AF%AE%E7%94%B2%20%E9%87%9C%E5%B1%B1%E5%AE%99%E6%96%AF%E7%9B%BE%2074%3A65%20%E5%AE%89%E5%85%BB%E8%B5%A4%E7%BA%A2%E7%81%AB%E7%AE%AD",
-        "vod_name": "韩篮甲 釜山宙斯盾 74:65 安养赤红火箭",
-        "vod_pic": "https://www.qiuba008.vip/teams/0add24fc964de3ea25e83417aa301f81.png",
-        "vod_remarks": "🔴 进行中 74:65 | 3路 12-16 18:00",
-        "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35712|%E9%9F%A9%E5%A5%B3%E7%94%B2%20%E5%8F%8B%E5%88%A9%E9%93%B6%E8%A1%8C%E5%A5%B3%E7%AF%AE%2052%3A64%20%E6%96%B0%E9%9F%A9%E9%93%B6%E8%A1%8C%E5%A4%A7%E9%B8%9F%E5%A5%B3%E7%AF%AE",
-        "vod_name": "韩女甲 友利银行女篮 52:64 新韩银行大鸟女篮",
-        "vod_pic": "https://www.qiuba008.vip/teams/372ebf16ae571d85ee98090b0ee60e41.png",
-        "vod_remarks": "🔴 进行中 52:64 | 3路 12-16 18:00",
-        "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35937|%E6%84%8F%E9%9D%92%E8%81%94%E7%94%B2%20%E8%8E%B1%E5%88%87U20%201%3A1%20%E7%A7%91%E8%8E%ABU20",
-        "vod_name": "意青联甲 莱切U20 1:1 科莫U20",
-        "vod_pic": "https://www.qiuba008.vip/teams/4f2e83d7ea96cd246798576467693370.png",
-        "vod_remarks": "🔴 进行中 1:1 | 2路 12-16 18:00",
+        "vod_id": "qiuba|35953|%E6%AF%94%E4%B9%99%20%E6%AF%94%E8%82%96%E7%89%B9VA%204%3A0%20%E5%B8%83%E9%B2%81%E6%97%A5B%E9%98%9F",
+        "vod_name": "比乙 比肖特VA 4:0 布鲁日B队",
+        "vod_pic": "https://www.qiuba008.vip/teams/8d979a09aea4c0c18fa3466959071c5a.png",
+        "vod_remarks": "🔴 进行中 4:0 | 2路 12-17 03:00",
         "_status": "live",
         "_signal_count": 2,
-        "_start_time": "2026-12-16T10:00:00.000Z"
+        "_start_time": "2026-12-16T19:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35940|%E9%98%BF%E5%A1%9E%E6%8B%9C%E7%96%86%E7%94%B2%E7%BA%A7%E8%81%94%E8%B5%9B%20%E6%B2%99%E8%B5%AB%E8%BE%BE%E8%90%A8%E7%A9%86%E5%B0%94%E5%8F%A4%E8%90%A8%E5%B0%94%202%3A0%20%E8%A5%BF%E9%A9%AC%E5%B0%94",
-        "vod_name": "阿塞拜疆甲级联赛 沙赫达萨穆尔古萨尔 2:0 西马尔",
+        "vod_id": "qiuba|35954|%E8%8B%B1%E5%A5%B3%E6%9D%AF%20%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A5%B3%E8%B6%B3%202%3A1%20%E5%9F%83%E5%BC%97%E9%A1%BF%E5%A5%B3%E8%B6%B3",
+        "vod_name": "英女杯 桑德兰女足 2:1 埃弗顿女足",
+        "vod_pic": "https://www.qiuba008.vip/teams/de8313b4c30f442c818f85da3ec45fe1.png",
+        "vod_remarks": "🔴 进行中 2:1 | 2路 12-17 03:00",
+        "_status": "live",
+        "_signal_count": 2,
+        "_start_time": "2026-12-16T19:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|36052|%E8%8D%B7%E5%85%B0%E6%9D%AF%20HSV%E8%83%A1%E5%85%8B%201%3A2%20%E9%98%BF%E5%B0%94%E5%85%8B%E9%A9%AC%E5%B0%94",
+        "vod_name": "荷兰杯 HSV胡克 1:2 阿尔克马尔",
+        "vod_pic": "https://www.qiuba008.vip/teams/4bfe273a36f260e9b6cd3394c103b3a1.png",
+        "vod_remarks": "🔴 进行中 1:2 | 3路 12-17 03:00",
+        "_status": "live",
+        "_signal_count": 3,
+        "_start_time": "2026-12-16T19:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35858|%E6%AC%A7%E7%AF%AE%E8%81%94%20%E5%B8%95%E7%BA%B3%E8%BE%9B%E7%BA%B3%E7%A7%91%E6%96%AF%2071%3A76%20%E8%B4%9D%E5%B0%94%E6%A0%BC%E8%8E%B1%E5%BE%B7%E7%BA%A2%E6%98%9F",
+        "vod_name": "欧篮联 帕纳辛纳科斯 71:76 贝尔格莱德红星",
+        "vod_pic": "https://www.qiuba008.vip/teams/bc5e8449c4324653a2f31832866aef5c.png",
+        "vod_remarks": "🔴 进行中 71:76 | 4路 12-17 03:15",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T19:15:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35859|%E6%AC%A7%E7%AF%AE%E8%81%94%20%E5%B7%B4%E6%96%AF%E5%85%8B%E5%B0%BC%E4%BA%9A%2047%3A45%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3",
+        "vod_name": "欧篮联 巴斯克尼亚 47:45 巴塞罗那",
+        "vod_pic": "https://www.qiuba008.vip/teams/5e722af9ec414d9925470ff6a845a069.png",
+        "vod_remarks": "🔴 进行中 47:45 | 4路 12-17 03:30",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T19:30:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35860|%E7%AF%AE%E5%86%A0%E8%81%94%20%E6%B3%A2%E5%B0%94%E5%9B%BE%2072%3A63%20%E6%AF%94%E5%86%85%E6%B5%B7%E5%B0%94%E5%85%B9%E5%88%A9%E4%BA%9A",
+        "vod_name": "篮冠联 波尔图 72:63 比内海尔兹利亚",
+        "vod_pic": "https://www.qiuba008.vip/teams/a75a7be06c5d41b1b6de5b9d1092b876.png",
+        "vod_remarks": "🔴 进行中 72:63 | 3路 12-17 03:30",
+        "_status": "live",
+        "_signal_count": 3,
+        "_start_time": "2026-12-16T19:30:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|35861|%E6%AC%A7%E5%8D%8F%E6%9D%AF%20%E7%BD%97%E9%A9%AC%E8%87%B3%E5%B0%8A%2059%3A48%20%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9",
+        "vod_name": "欧协杯 罗马至尊 59:48 特内里费",
+        "vod_pic": "https://www.qiuba008.vip/teams/1d9ad5dbf8dfca20e04cb24f73147db2.png",
+        "vod_remarks": "🔴 进行中 59:48 | 3路 12-17 03:30",
+        "_status": "live",
+        "_signal_count": 3,
+        "_start_time": "2026-12-16T19:30:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|36051|%E6%AC%A7%E6%B4%B2%E5%8C%97%E9%83%A8%E7%AF%AE%E7%90%83%E8%81%94%E8%B5%9B%20%E5%B8%83%E9%87%8C%E6%96%AF%E6%89%98%E6%88%98%E6%96%97%E6%9C%BA%200%3A0%20%E7%BA%A6%E7%BA%B3%E7%93%A6",
+        "vod_name": "欧洲北部篮球联赛 布里斯托战斗机 0:0 约纳瓦",
         "vod_pic": "",
-        "vod_remarks": "🔴 进行中 2:0 | 3路 12-16 18:00",
+        "vod_remarks": "🔴 进行中 0:0 | 3路 12-17 03:45",
         "_status": "live",
         "_signal_count": 3,
-        "_start_time": "2026-12-16T10:00:00.000Z"
+        "_start_time": "2026-12-16T19:45:00.000Z"
       },
       {
-        "vod_id": "qiuba|35944|%E5%9C%9F%E5%A5%B3%E4%B9%99%20%E6%B2%99%E5%8D%A1%E4%BA%9A%E5%A5%B3%E8%B6%B3%201%3A0%20%E6%B3%B0%E5%B0%94%E8%A5%BF%E6%96%AF%E6%B3%A2%E5%B0%94%E5%A5%B3%E8%B6%B3",
-        "vod_name": "土女乙 沙卡亚女足 1:0 泰尔西斯波尔女足",
-        "vod_pic": "https://www.qiuba008.vip/teams/fbe51aded44ea5528ae276f2f1dd9adb.png",
-        "vod_remarks": "🔴 进行中 1:0 | 1路 12-16 18:00",
-        "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-16T10:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35715|%E6%97%A5%E7%AF%AEB1%20%E4%B8%89%E8%BF%9C%E6%96%B0%E5%87%A4%E5%87%B0%2080%3A60%20%E7%A7%8B%E7%94%B0%E5%8C%97%E9%83%A8%E5%96%9C%E6%82%A6",
-        "vod_name": "日篮B1 三远新凤凰 80:60 秋田北部喜悦",
-        "vod_pic": "https://www.qiuba008.vip/teams/324cc01635a186046d31bddd15807528.png",
-        "vod_remarks": "🔴 进行中 80:60 | 3路 12-16 18:05",
+        "vod_id": "qiuba|35864|%E6%AC%A7%E4%BF%B1%E6%9D%AF%20%E6%9C%AC%E8%8F%B2%E5%8D%A1%2051%3A41%20%E6%97%A5%E5%86%85%E7%93%A6%E7%8B%AE%E5%AD%90",
+        "vod_name": "欧俱杯 本菲卡 51:41 日内瓦狮子",
+        "vod_pic": "https://www.qiuba008.vip/teams/e9ae695ed7ecca000d09c0934e23bf30.jpg",
+        "vod_remarks": "🔴 进行中 51:41 | 3路 12-17 04:00",
         "_status": "live",
         "_signal_count": 3,
-        "_start_time": "2026-12-16T10:05:00.000Z"
+        "_start_time": "2026-12-16T20:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35716|%E6%97%A5%E7%AF%AEB1%20%E6%A8%AA%E6%BB%A8%E6%B5%B7%E7%9B%97%2040%3A59%20%E5%B9%BF%E5%B2%9B%E8%9C%BB%E8%9C%93",
-        "vod_name": "日篮B1 横滨海盗 40:59 广岛蜻蜓",
-        "vod_pic": "https://www.qiuba008.vip/teams/0a84ca1946994fa91f8c159bf040b54f.png",
-        "vod_remarks": "🔴 进行中 40:59 | 3路 12-16 18:05",
+        "vod_id": "qiuba|35865|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E7%BD%97%E9%A9%AC%E5%A5%B3%E8%B6%B3%200%3A2%20%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C%E5%A5%B3%E8%B6%B3",
+        "vod_name": "欧女杯 罗马女足 0:2 皇家马德里女足",
+        "vod_pic": "https://www.qiuba008.vip/teams/09c9433cfa1c306e6b774a272da7f5a9.png",
+        "vod_remarks": "🔴 进行中 0:2 | 4路 12-17 04:00",
         "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:05:00.000Z"
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T20:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35717|%E6%97%A5%E7%AF%AEB1%20%E9%95%BF%E5%B4%8E%E7%BB%B4%E5%B0%94%E5%8D%A1%2067%3A65%20%E5%8D%83%E5%8F%B6%E9%98%BF%E5%B0%94%E6%8F%90%E9%87%8C",
-        "vod_name": "日篮B1 长崎维尔卡 67:65 千叶阿尔提里",
-        "vod_pic": "https://www.qiuba008.vip/teams/d8df78ff3d3b135144b73fa48dc888fe.png",
-        "vod_remarks": "🔴 进行中 67:65 | 3路 12-16 18:05",
+        "vod_id": "qiuba|35866|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E6%8B%9C%E4%BB%81%E5%A5%B3%E8%B6%B3%203%3A0%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3%E5%A5%B3%E8%B6%B3",
+        "vod_name": "欧女杯 拜仁女足 3:0 巴塞罗那女足",
+        "vod_pic": "https://www.qiuba008.vip/teams/c3d5e5a2e5a77d9dd041948e18c17ac9.png",
+        "vod_remarks": "🔴 进行中 3:0 | 4路 12-17 04:00",
         "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:05:00.000Z"
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T20:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35718|%E6%97%A5%E7%AF%AEB1%20%E4%B8%9C%E4%BA%AC%E5%A4%AA%E9%98%B3%E6%91%87%E6%BB%9A%2073%3A72%20%E4%BD%90%E8%B4%BA%E6%B0%94%E7%90%83%E4%BA%BA",
-        "vod_name": "日篮B1 东京太阳摇滚 73:72 佐贺气球人",
-        "vod_pic": "https://www.qiuba008.vip/teams/f0adca5786fc509f395795da48281255.png",
-        "vod_remarks": "🔴 进行中 73:72 | 3路 12-16 18:05",
+        "vod_id": "qiuba|35867|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0%E5%A5%B3%E8%B6%B3%200%3A3%20%E9%98%BF%E6%A3%AE%E7%BA%B3%E5%A5%B3%E8%B6%B3",
+        "vod_name": "欧女杯 国际米兰女足 0:3 阿森纳女足",
+        "vod_pic": "https://www.qiuba008.vip/teams/ece43223dd5ca95c06190d491a8238e1.png",
+        "vod_remarks": "🔴 进行中 0:3 | 4路 12-17 04:00",
         "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:05:00.000Z"
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T20:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|35719|%E6%97%A5%E7%AF%AEB1%20%E7%A5%9E%E6%88%B7%E9%B9%B3%E9%B8%9F%2045%3A60%20%E5%B2%9B%E6%A0%B9%E9%AD%94%E6%9C%AF",
-        "vod_name": "日篮B1 神户鹳鸟 45:60 岛根魔术",
-        "vod_pic": "https://www.qiuba008.vip/teams/5afe612c32412250878ab65ae82e4c3b.png",
-        "vod_remarks": "🔴 进行中 45:60 | 3路 12-16 18:05",
+        "vod_id": "qiuba|35868|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20HB%E5%85%8B%E5%8E%84%E5%A5%B3%E8%B6%B3%200%3A2%20%E6%9C%AC%E8%8F%B2%E5%8D%A1%E5%A5%B3%E8%B6%B3",
+        "vod_name": "欧女杯 HB克厄女足 0:2 本菲卡女足",
+        "vod_pic": "https://www.qiuba008.vip/teams/31dc5c767bfeeba8745f8170e7c278e4.png",
+        "vod_remarks": "🔴 进行中 0:2 | 4路 12-17 04:00",
         "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:05:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35720|%E6%97%A5%E7%AF%AEB1%20%E6%BB%8B%E8%B4%BA%E6%B9%96%2073%3A71%20%E8%8C%A8%E5%9F%8E%E6%9C%BA%E5%99%A8%E4%BA%BA",
-        "vod_name": "日篮B1 滋贺湖 73:71 茨城机器人",
-        "vod_pic": "https://www.qiuba008.vip/teams/e9733af4efbd74a471741f187f60a216.png",
-        "vod_remarks": "🔴 进行中 73:71 | 3路 12-16 18:05",
-        "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:05:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|35721|%E6%97%A5%E7%AF%AEB1%20%E5%8D%83%E5%8F%B6%E5%96%B7%E5%B0%84%E6%9C%BA%2060%3A78%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%92%BB%E7%9F%B3%E6%B5%B7%E8%B1%9A",
-        "vod_name": "日篮B1 千叶喷射机 60:78 名古屋钻石海豚",
-        "vod_pic": "https://www.qiuba008.vip/teams/78966bd85f23715c200e909acd4f2780.png",
-        "vod_remarks": "🔴 进行中 60:78 | 3路 12-16 18:05",
-        "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-16T10:05:00.000Z"
+        "_signal_count": 4,
+        "_start_time": "2026-12-16T20:00:00.000Z"
       }
     ],
     "filters": {}
@@ -199,249 +199,195 @@
     {
       "type_id": "1",
       "type_name": "足球",
-      "total": 62,
+      "total": 86,
       "list": [
         {
-          "vod_id": "qiuba|35713|%E6%97%A5%E8%81%8C%E8%81%94%20%E9%B9%BF%E5%B2%9B%E9%B9%BF%E8%A7%92%201%3A0%20%E7%94%BA%E7%94%B0%E6%B3%BD%E7%BB%B4%E4%BA%9A",
-          "vod_name": "日职联 鹿岛鹿角 1:0 町田泽维亚",
-          "vod_pic": "https://www.qiuba008.vip/teams/90ca524b1b1c17911b1bf8e425c8d96d.png",
-          "vod_remarks": "🔴 进行中 1:0 | 3路 12-16 18:00",
-          "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35714|%E6%97%A5%E8%81%8C%E8%81%94%20%E5%A4%A7%E9%98%AA%E9%92%A2%E5%B7%B4%201%3A0%20%E6%9F%8F%E5%A4%AA%E9%98%B3%E7%A5%9E",
-          "vod_name": "日职联 大阪钢巴 1:0 柏太阳神",
-          "vod_pic": "https://www.qiuba008.vip/teams/91008a96b5de8c75376d17057f89890e.png",
-          "vod_remarks": "🔴 进行中 1:0 | 3路 12-16 18:00",
-          "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35820|%E4%B8%96%E4%BF%B1%E6%B4%B2%E9%99%85%E6%9D%AF%20%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%97%A5%E8%80%B3%E6%9B%BC%20vs%20%E9%A9%AC%E6%A2%85%E6%B4%9B%E8%BF%AA%E6%97%A5%E8%90%BD",
-          "vod_name": "世俱洲际杯 巴黎圣日耳曼 vs 马梅洛迪日落",
-          "vod_pic": "https://www.qiuba008.vip/teams/52b1faac01114db59798b5191df5c925.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-17 00:00",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-16T16:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35862|%E8%8B%B1%E8%81%94%E6%9D%AF%20%E6%B0%B4%E6%99%B6%E5%AE%AB%20vs%20%E6%A1%91%E5%BE%B7%E5%85%B0",
-          "vod_name": "英联杯 水晶宫 vs 桑德兰",
+          "vod_id": "qiuba|35862|%E8%8B%B1%E8%81%94%E6%9D%AF%20%E6%B0%B4%E6%99%B6%E5%AE%AB%201%3A0%20%E6%A1%91%E5%BE%B7%E5%85%B0",
+          "vod_name": "英联杯 水晶宫 1:0 桑德兰",
           "vod_pic": "https://www.qiuba008.vip/teams/6c4a14d88b0c4ffc950b06ac67257e97.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-17 03:30",
-          "_status": "not_started",
-          "_signal_count": 0,
+          "vod_remarks": "🔴 进行中 1:0 | 4路 12-17 03:30",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-16T19:30:00.000Z"
         },
         {
-          "vod_id": "qiuba|35874|%E6%84%8F%E6%9D%AF%20%E9%82%A3%E4%B8%8D%E5%8B%92%E6%96%AF%20vs%20%E4%BD%9B%E7%BD%97%E4%BC%A6%E8%90%A8",
-          "vod_name": "意杯 那不勒斯 vs 佛罗伦萨",
+          "vod_id": "qiuba|35874|%E6%84%8F%E6%9D%AF%20%E9%82%A3%E4%B8%8D%E5%8B%92%E6%96%AF%200%3A1%20%E4%BD%9B%E7%BD%97%E4%BC%A6%E8%90%A8",
+          "vod_name": "意杯 那不勒斯 0:1 佛罗伦萨",
           "vod_pic": "https://www.qiuba008.vip/teams/9c738b85e092484ea03b3aab3fd68450.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-17 04:00",
-          "_status": "not_started",
-          "_signal_count": 0,
+          "vod_remarks": "🔴 进行中 0:1 | 5路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 5,
           "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35875|%E8%8B%B1%E8%81%94%E6%9D%AF%20%E5%88%A9%E7%89%A9%E6%B5%A6%20vs%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF",
-          "vod_name": "英联杯 利物浦 vs 伯恩茅斯",
+          "vod_id": "qiuba|35875|%E8%8B%B1%E8%81%94%E6%9D%AF%20%E5%88%A9%E7%89%A9%E6%B5%A6%202%3A0%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF",
+          "vod_name": "英联杯 利物浦 2:0 伯恩茅斯",
           "vod_pic": "https://www.qiuba008.vip/teams/b3df4496e857030cbd50532969bad9a6.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-17 04:00",
-          "_status": "not_started",
-          "_signal_count": 0,
+          "vod_remarks": "🔴 进行中 2:0 | 4路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35937|%E6%84%8F%E9%9D%92%E8%81%94%E7%94%B2%20%E8%8E%B1%E5%88%87U20%201%3A1%20%E7%A7%91%E8%8E%ABU20",
-          "vod_name": "意青联甲 莱切U20 1:1 科莫U20",
-          "vod_pic": "https://www.qiuba008.vip/teams/4f2e83d7ea96cd246798576467693370.png",
-          "vod_remarks": "🔴 进行中 1:1 | 2路 12-16 18:00",
+          "vod_id": "qiuba|35857|%E6%B3%A2%E5%85%B0%E7%94%B2%20%E9%9B%85%E7%9B%96%E9%9A%86%201%3A0%20%E4%BB%80%E5%88%87%E9%9D%92%E6%B3%A2%E8%B4%A1",
+          "vod_name": "波兰甲 雅盖隆 1:0 什切青波贡",
+          "vod_pic": "https://www.qiuba008.vip/teams/b0fa01690e4a5c944c861b245b42d5b4.png",
+          "vod_remarks": "🔴 进行中 1:0 | 4路 12-17 03:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T19:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|35953|%E6%AF%94%E4%B9%99%20%E6%AF%94%E8%82%96%E7%89%B9VA%204%3A0%20%E5%B8%83%E9%B2%81%E6%97%A5B%E9%98%9F",
+          "vod_name": "比乙 比肖特VA 4:0 布鲁日B队",
+          "vod_pic": "https://www.qiuba008.vip/teams/8d979a09aea4c0c18fa3466959071c5a.png",
+          "vod_remarks": "🔴 进行中 4:0 | 2路 12-17 03:00",
           "_status": "live",
           "_signal_count": 2,
-          "_start_time": "2026-12-16T10:00:00.000Z"
+          "_start_time": "2026-12-16T19:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35940|%E9%98%BF%E5%A1%9E%E6%8B%9C%E7%96%86%E7%94%B2%E7%BA%A7%E8%81%94%E8%B5%9B%20%E6%B2%99%E8%B5%AB%E8%BE%BE%E8%90%A8%E7%A9%86%E5%B0%94%E5%8F%A4%E8%90%A8%E5%B0%94%202%3A0%20%E8%A5%BF%E9%A9%AC%E5%B0%94",
-          "vod_name": "阿塞拜疆甲级联赛 沙赫达萨穆尔古萨尔 2:0 西马尔",
-          "vod_pic": "",
-          "vod_remarks": "🔴 进行中 2:0 | 3路 12-16 18:00",
+          "vod_id": "qiuba|35954|%E8%8B%B1%E5%A5%B3%E6%9D%AF%20%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A5%B3%E8%B6%B3%202%3A1%20%E5%9F%83%E5%BC%97%E9%A1%BF%E5%A5%B3%E8%B6%B3",
+          "vod_name": "英女杯 桑德兰女足 2:1 埃弗顿女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/de8313b4c30f442c818f85da3ec45fe1.png",
+          "vod_remarks": "🔴 进行中 2:1 | 2路 12-17 03:00",
+          "_status": "live",
+          "_signal_count": 2,
+          "_start_time": "2026-12-16T19:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36052|%E8%8D%B7%E5%85%B0%E6%9D%AF%20HSV%E8%83%A1%E5%85%8B%201%3A2%20%E9%98%BF%E5%B0%94%E5%85%8B%E9%A9%AC%E5%B0%94",
+          "vod_name": "荷兰杯 HSV胡克 1:2 阿尔克马尔",
+          "vod_pic": "https://www.qiuba008.vip/teams/4bfe273a36f260e9b6cd3394c103b3a1.png",
+          "vod_remarks": "🔴 进行中 1:2 | 3路 12-17 03:00",
           "_status": "live",
           "_signal_count": 3,
-          "_start_time": "2026-12-16T10:00:00.000Z"
+          "_start_time": "2026-12-16T19:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35944|%E5%9C%9F%E5%A5%B3%E4%B9%99%20%E6%B2%99%E5%8D%A1%E4%BA%9A%E5%A5%B3%E8%B6%B3%201%3A0%20%E6%B3%B0%E5%B0%94%E8%A5%BF%E6%96%AF%E6%B3%A2%E5%B0%94%E5%A5%B3%E8%B6%B3",
-          "vod_name": "土女乙 沙卡亚女足 1:0 泰尔西斯波尔女足",
-          "vod_pic": "https://www.qiuba008.vip/teams/fbe51aded44ea5528ae276f2f1dd9adb.png",
-          "vod_remarks": "🔴 进行中 1:0 | 1路 12-16 18:00",
+          "vod_id": "qiuba|35865|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E7%BD%97%E9%A9%AC%E5%A5%B3%E8%B6%B3%200%3A2%20%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 罗马女足 0:2 皇家马德里女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/09c9433cfa1c306e6b774a272da7f5a9.png",
+          "vod_remarks": "🔴 进行中 0:2 | 4路 12-17 04:00",
           "_status": "live",
-          "_signal_count": 1,
-          "_start_time": "2026-12-16T10:00:00.000Z"
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35730|%E8%B6%8A%E5%8D%97%E8%81%94%20%E4%B9%82%E5%AE%89%E8%93%9D%E6%B1%9F%201%3A0%20%E5%B2%98%E6%B8%AF",
-          "vod_name": "越南联 乂安蓝江 1:0 岘港",
-          "vod_pic": "https://www.qiuba008.vip/teams/7f95b001711ce3978d498602e1d2c9fd.png",
-          "vod_remarks": "🔴 进行中 1:0 | 3路 12-16 19:00",
+          "vod_id": "qiuba|35866|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E6%8B%9C%E4%BB%81%E5%A5%B3%E8%B6%B3%203%3A0%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 拜仁女足 3:0 巴塞罗那女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/c3d5e5a2e5a77d9dd041948e18c17ac9.png",
+          "vod_remarks": "🔴 进行中 3:0 | 4路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|35867|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0%E5%A5%B3%E8%B6%B3%200%3A3%20%E9%98%BF%E6%A3%AE%E7%BA%B3%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 国际米兰女足 0:3 阿森纳女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/ece43223dd5ca95c06190d491a8238e1.png",
+          "vod_remarks": "🔴 进行中 0:3 | 4路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|35868|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20HB%E5%85%8B%E5%8E%84%E5%A5%B3%E8%B6%B3%200%3A2%20%E6%9C%AC%E8%8F%B2%E5%8D%A1%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 HB克厄女足 0:2 本菲卡女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/31dc5c767bfeeba8745f8170e7c278e4.png",
+          "vod_remarks": "🔴 进行中 0:2 | 4路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|35869|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E6%97%A7%E6%B5%B7%E5%BC%97%E8%8E%B1%E9%B2%81%E6%B1%B6%E5%A5%B3%E8%B6%B3%200%3A2%20%E5%88%87%E5%B0%94%E8%A5%BF%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 旧海弗莱鲁汶女足 0:2 切尔西女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/4a6f0dec2089b275a6c6ddd854072fbf.png",
+          "vod_remarks": "🔴 进行中 0:2 | 4路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|35870|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E6%9B%BC%E5%BD%BB%E6%96%AF%E7%89%B9%E5%9F%8E%E5%A5%B3%E8%B6%B3%201%3A0%20%E5%A5%A5%E5%9C%B0%E5%88%A9%E7%BB%B4%E4%B9%9F%E7%BA%B3%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 曼彻斯特城女足 1:0 奥地利维也纳女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/c4a6528a2ee147b99c9885ef24385a4e.png",
+          "vod_remarks": "🔴 进行中 1:0 | 4路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|35871|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E9%87%8C%E6%98%82%E5%A5%B3%E8%B6%B3%201%3A0%20%E8%B5%AB%E6%A0%B9%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 里昂女足 1:0 赫根女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/2aa5a3b72ceba3ed418620e786a00669.png",
+          "vod_remarks": "🔴 进行中 1:0 | 3路 12-17 04:00",
           "_status": "live",
           "_signal_count": 3,
-          "_start_time": "2026-12-16T11:00:00.000Z"
+          "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35731|%E8%B6%8A%E5%8D%97%E8%81%94%20%E5%8D%97%E5%AE%9A%E7%BB%BF%E9%92%A2%201%3A0%20%E5%8C%97%E5%AE%81",
-          "vod_name": "越南联 南定绿钢 1:0 北宁",
-          "vod_pic": "https://www.qiuba008.vip/teams/bc5db4dd418cb566a4475649876b55bb.png",
-          "vod_remarks": "🔴 进行中 1:0 | 3路 12-16 19:00",
+          "vod_id": "qiuba|35872|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%97%A5%E8%80%B3%E6%9B%BC%E5%A5%B3%E8%B6%B3%201%3A0%20%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 巴黎圣日耳曼女足 1:0 尤文图斯女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/9b531be11cb41d4f7999fc91a943c75f.png",
+          "vod_remarks": "🔴 进行中 1:0 | 4路 12-17 04:00",
           "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-16T11:00:00.000Z"
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35732|%E4%B8%9C%E7%9B%9F%E9%94%A6%20%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%85%AC%E5%AE%89%201%3A0%20%E5%8F%A4%E6%99%8B%E5%9F%8E",
-          "vod_name": "东盟锦 胡志明市公安 1:0 古晋城",
-          "vod_pic": "https://www.qiuba008.vip/teams/99dd3ac7267c0e3870d9ad785e6f9661.png",
-          "vod_remarks": "🔴 进行中 1:0 | 3路 12-16 19:00",
+          "vod_id": "qiuba|35873|%E6%AC%A7%E5%A5%B3%E6%9D%AF%20%E5%A1%9E%E5%B0%94%E7%BB%B4%E7%89%B9%E5%A5%B3%E8%B6%B3%200%3A0%20%E5%B7%B4%E9%BB%8EFC%E5%A5%B3%E8%B6%B3",
+          "vod_name": "欧女杯 塞尔维特女足 0:0 巴黎FC女足",
+          "vod_pic": "https://www.qiuba008.vip/teams/be5c66e50a48d9ae3c4132aa1a3b3a32.png",
+          "vod_remarks": "🔴 进行中 0:0 | 4路 12-17 04:00",
           "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-16T11:00:00.000Z"
+          "_signal_count": 4,
+          "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35733|%E4%B8%9C%E7%9B%9F%E9%94%A6%20%E9%A9%AC%E5%B0%BC%E6%8B%89%E6%8C%96%E6%8E%98%E8%80%85%200%3A1%20%E6%AD%A6%E9%87%8C%E5%8D%97%E8%81%94",
-          "vod_name": "东盟锦 马尼拉挖掘者 0:1 武里南联",
-          "vod_pic": "https://www.qiuba008.vip/teams/0491de17ce3a6a750115e2453356f0ae.png",
-          "vod_remarks": "🔴 进行中 0:1 | 3路 12-16 19:00",
+          "vod_id": "qiuba|35876|%E5%9B%BD%E7%8E%8B%E6%9D%AF%20%E9%98%BF%E7%BD%97%E8%90%A8%200%3A1%20%E9%A9%AC%E7%AB%9E",
+          "vod_name": "国王杯 阿罗萨 0:1 马竞",
+          "vod_pic": "https://www.qiuba008.vip/teams/074a3eee953e4f46a7a7868f35fbeec3.png",
+          "vod_remarks": "🔴 进行中 0:1 | 5路 12-17 04:00",
           "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-16T11:00:00.000Z"
+          "_signal_count": 5,
+          "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35741|%E5%8D%B0%E5%BA%A6%E8%B6%85%20%E9%92%A6%E5%A5%88%E6%B3%B0%E5%9D%A6%200%3A0%20%E5%96%80%E4%BB%80%E5%9B%BD%E9%99%85",
-          "vod_name": "印度超 钦奈泰坦 0:0 喀什国际",
-          "vod_pic": "https://www.qiuba008.vip/teams/df0b08035001e18bf074031afaf69d29.png",
-          "vod_remarks": "🔴 进行中 0:0 | 3路 12-16 19:30",
+          "vod_id": "qiuba|35877|%E5%9B%BD%E7%8E%8B%E6%9D%AF%20%E5%9C%A3%E7%89%B9%E5%AE%89%E5%BE%B7%E9%9B%B7%201%3A0%20%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A",
+          "vod_name": "国王杯 圣特安德雷 1:0 瓦伦西亚",
+          "vod_pic": "https://www.qiuba008.vip/teams/4d2efa4400af416696854bf89900fe11.png",
+          "vod_remarks": "🔴 进行中 1:0 | 5路 12-17 04:00",
           "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-16T11:30:00.000Z"
+          "_signal_count": 5,
+          "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35749|%E4%B8%9C%E7%9B%9F%E9%94%A6%20%E5%A9%86%E7%BD%97%E6%B4%B2FC%20vs%20%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C",
-          "vod_name": "东盟锦 婆罗洲FC vs 拉查武里",
-          "vod_pic": "https://www.qiuba008.vip/teams/5a0893c2c8fbdbbf734c07c71c8025b4.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 3路 12-16 20:00",
-          "_status": "not_started",
-          "_signal_count": 3,
-          "_start_time": "2026-12-16T12:00:00.000Z"
+          "vod_id": "qiuba|35878|%E5%9B%BD%E7%8E%8B%E6%9D%AF%20%E7%B1%B3%E5%85%B0%E5%BE%B7%E6%96%AF%200%3A0%20%E6%8B%89%E7%A7%91%E9%B2%81%E5%B0%BC%E4%BA%9A",
+          "vod_name": "国王杯 米兰德斯 0:0 拉科鲁尼亚",
+          "vod_pic": "https://www.qiuba008.vip/teams/1b64e442df24728c214ea6e741a6d0bc.png",
+          "vod_remarks": "🔴 进行中 0:0 | 5路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 5,
+          "_start_time": "2026-12-16T20:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|35750|%E6%B2%99%E7%89%B9%E7%94%B2%20%E7%A7%AF%E5%B0%BC%E8%BE%BE%20vs%20%E5%A1%9E%E5%8D%A1%E5%87%AF%E9%98%BF%E6%8B%89%E4%BC%AF",
-          "vod_name": "沙特甲 积尼达 vs 塞卡凯阿拉伯",
-          "vod_pic": "https://www.qiuba008.vip/teams/fd5aee9ffe07250e37324ffc26a296a3.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-16 20:25",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-16T12:25:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35751|%E6%B2%99%E7%89%B9%E7%94%B2%20%E9%98%BF%E7%A7%91%E5%A4%9A%20vs%20%E5%90%89%E5%B0%94",
-          "vod_name": "沙特甲 阿科多 vs 吉尔",
-          "vod_pic": "https://www.qiuba008.vip/teams/47edbc8776467d4a14314c82b25344ab.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-16 20:40",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-16T12:40:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35805|%E6%84%8F%E9%9D%92%E8%81%94%E7%94%B2%20%E5%88%87%E5%A1%9E%E7%BA%B3U20%20vs%20%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0U20",
-          "vod_name": "意青联甲 切塞纳U20 vs 国际米兰U20",
-          "vod_pic": "https://www.qiuba008.vip/teams/87253ad073f688e6f06b92c663eec68b.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-16 21:00",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-16T13:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35752|%E5%8D%B0%E5%BA%A6%E8%B6%85%20%E5%A5%A5%E9%87%8C%E8%90%A8%20vs%20%E5%BE%B7%E9%87%8C%E4%BD%93%E8%82%B2",
-          "vod_name": "印度超 奥里萨 vs 德里体育",
-          "vod_pic": "https://www.qiuba008.vip/teams/0a4ee95c786c21ca8d55cc3e01bae44f.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-16 22:00",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-16T14:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35806|%E8%91%A1%E6%9D%AF%20%E5%87%A1%E6%81%A9%E5%B0%BC%E6%96%AF%20vs%20%E9%A9%AC%E5%A4%AB%E6%8B%89",
-          "vod_name": "葡杯 凡恩尼斯 vs 马夫拉",
-          "vod_pic": "https://www.qiuba008.vip/teams/f590b65ab51aecbc06da3cd173db5e45.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-16 22:00",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-16T14:00:00.000Z"
+          "vod_id": "qiuba|35879|%E5%9B%BD%E7%8E%8B%E6%9D%AF%20%E7%91%9E%E6%AC%A7%E9%A9%AC%E5%8A%A0%E8%BE%BE%E5%AE%8F%E8%BE%BE%200%3A0%20%E5%A5%A5%E8%90%A8%E8%8B%8F%E7%BA%B3",
+          "vod_name": "国王杯 瑞欧马加达宏达 0:0 奥萨苏纳",
+          "vod_pic": "https://www.qiuba008.vip/teams/98d4aee27f0e1cbb21f11a3dee3a6c2d.png",
+          "vod_remarks": "🔴 进行中 0:0 | 5路 12-17 04:00",
+          "_status": "live",
+          "_signal_count": 5,
+          "_start_time": "2026-12-16T20:00:00.000Z"
         }
       ]
     },
     {
       "type_id": "2",
       "type_name": "篮球",
-      "total": 103,
+      "total": 83,
       "list": [
-        {
-          "vod_id": "qiuba|35742|CBA%20%E5%B9%BF%E5%B7%9E%2011%3A14%20%E5%9B%9B%E5%B7%9D",
-          "vod_name": "CBA 广州 11:14 四川",
-          "vod_pic": "https://www.qiuba008.vip/teams/858cde8d2c075296f24e7ee61929fbeb.png",
-          "vod_remarks": "🔴 进行中 11:14 | 4路 12-16 19:35",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-16T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35743|CBA%20%E8%BE%BD%E5%AE%81%2019%3A13%20%E5%8C%97%E4%BA%AC",
-          "vod_name": "CBA 辽宁 19:13 北京",
-          "vod_pic": "https://www.qiuba008.vip/teams/03173dab50b9418d1a834a91104d90a4.png",
-          "vod_remarks": "🔴 进行中 19:13 | 4路 12-16 19:35",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-16T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35744|CBA%20%E5%90%8C%E6%9B%A6%2016%3A18%20%E5%90%89%E6%9E%97",
-          "vod_name": "CBA 同曦 16:18 吉林",
-          "vod_pic": "https://www.qiuba008.vip/teams/a5117efc96b29138d9db8f5abc1aa699.png",
-          "vod_remarks": "🔴 进行中 16:18 | 4路 12-16 19:35",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-16T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35745|CBA%20%E4%B8%8A%E6%B5%B7%2016%3A9%20%E5%AE%81%E6%B3%A2",
-          "vod_name": "CBA 上海 16:9 宁波",
-          "vod_pic": "https://www.qiuba008.vip/teams/1125281dafbf06dad029825221e83d5a.png",
-          "vod_remarks": "🔴 进行中 16:9 | 4路 12-16 19:35",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-16T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35746|CBA%20%E5%B1%B1%E8%A5%BF%209%3A16%20%E5%A4%A9%E6%B4%A5",
-          "vod_name": "CBA 山西 9:16 天津",
-          "vod_pic": "https://www.qiuba008.vip/teams/f7ad4ca154d205eb1799c5a1d1ff3370.png",
-          "vod_remarks": "🔴 进行中 9:16 | 4路 12-16 19:35",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-16T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|35747|CBA%20%E6%B1%9F%E8%8B%8F%2013%3A15%20%E5%B9%BF%E5%8E%A6",
-          "vod_name": "CBA 江苏 13:15 广厦",
-          "vod_pic": "https://www.qiuba008.vip/teams/b25897e323bba837824c2d7fead03826.png",
-          "vod_remarks": "🔴 进行中 13:15 | 4路 12-16 19:35",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-16T11:35:00.000Z"
-        },
         {
           "vod_id": "qiuba|35884|NBA%20%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%20vs%20%E5%A5%87%E6%89%8D",
           "vod_name": "NBA 凯尔特人 vs 奇才",
@@ -567,6 +513,60 @@
           "_status": "not_started",
           "_signal_count": 0,
           "_start_time": "2026-12-17T11:35:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|35912|CBA%20%E5%B9%BF%E4%B8%9C%20vs%20%E6%B5%99%E6%B1%9F",
+          "vod_name": "CBA 广东 vs 浙江",
+          "vod_pic": "https://www.qiuba008.vip/teams/5689743705f1852f10597c559323f04a.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-17 19:35",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-17T11:35:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36001|NBA%20%E5%BC%80%E6%8B%93%E8%80%85%20vs%20%E6%AD%A5%E8%A1%8C%E8%80%85",
+          "vod_name": "NBA 开拓者 vs 步行者",
+          "vod_pic": "https://www.qiuba008.vip/teams/4512175b1415f69816e816160093bcc0.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-18 08:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36002|NBA%20%E7%8B%AC%E8%A1%8C%E4%BE%A0%20vs%2076%E4%BA%BA",
+          "vod_name": "NBA 独行侠 vs 76人",
+          "vod_pic": "https://www.qiuba008.vip/teams/42d7b5ec22b2eb411d68f94a04eab742.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-18 08:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36003|NBA%20%E8%80%81%E9%B9%B0%20vs%20%E6%8E%98%E9%87%91",
+          "vod_name": "NBA 老鹰 vs 掘金",
+          "vod_pic": "https://www.qiuba008.vip/teams/4e67b14905a05af9e1bd04406bf8690f.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-18 10:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-18T02:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36024|CBA%20%E6%B1%9F%E8%8B%8F%20vs%20%E8%BE%BD%E5%AE%81",
+          "vod_name": "CBA 江苏 vs 辽宁",
+          "vod_pic": "https://www.qiuba008.vip/teams/b25897e323bba837824c2d7fead03826.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-18 19:35",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-18T11:35:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36025|CBA%20%E9%9D%92%E5%B2%9B%20vs%20%E6%B7%B1%E5%9C%B3",
+          "vod_name": "CBA 青岛 vs 深圳",
+          "vod_pic": "https://www.qiuba008.vip/teams/8265cde14b18d7e3716bb1e0b0aed623.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-18 19:35",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-18T11:35:00.000Z"
         }
       ]
     }
