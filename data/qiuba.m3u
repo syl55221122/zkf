@@ -1,15 +1,41 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_35899_0" tvg-name="江苏南京女足 vs 北京城建女足" group-title="女足协杯",女足协杯: 江苏南京女足 vs 北京城建女足 - 高清K
-https://hello.ooo0ooo.top/live/4679589.m3u8
-#EXTINF:-1 tvg-id="qiuba_36076_0" tvg-name="博乐大学 vs 泰路警察" group-title="泰足总",泰足总: 博乐大学 vs 泰路警察 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4673768.m3u8?txSecret=376fe53a111992c15e74d74cc0d5a2d6&txTime=6B24E4B8
-#EXTINF:-1 tvg-id="qiuba_36076_1" tvg-name="博乐大学 vs 泰路警察" group-title="泰足总",泰足总: 博乐大学 vs 泰路警察 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673768.m3u8%3FtxSecret%3D8c14de864bb3fc4aa77fdbf72d8a7046%26txTime%3D6B23A8A1
-#EXTINF:-1 tvg-id="qiuba_36076_2" tvg-name="博乐大学 vs 泰路警察" group-title="泰足总",泰足总: 博乐大学 vs 泰路警察 - 高清BV
-https://veo.gmiauefa42.com/video4.html?url=https://hls.suanzsd6.com/live/sd-6MxjoVHLWmYbEJTmbV.m3u8?txSecret=605e81dad845e62f14753944d0168fd1&txTime=6B24E4B4
-#EXTINF:-1 tvg-id="qiuba_36076_3" tvg-name="博乐大学 vs 泰路警察" group-title="泰足总",泰足总: 博乐大学 vs 泰路警察 - 高清K
-https://hello.ooo0ooo.top/live/4673768.m3u8
-#EXTINF:-1 tvg-id="qiuba_36090_0" tvg-name="人民公安U19 vs PVF越南U19" group-title="越青锦U19",越青锦U19: 人民公安U19 vs PVF越南U19 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4680423.m3u8?txSecret=683b7c1ebb184ace438ffc1f63c235b7&txTime=6B24E4B8
-#EXTINF:-1 tvg-id="qiuba_36090_1" tvg-name="人民公安U19 vs PVF越南U19" group-title="越青锦U19",越青锦U19: 人民公安U19 vs PVF越南U19 - 高清K
-https://hello.ooo0ooo.top/live/4680423.m3u8
+#EXTINF:-1 tvg-id="qiuba_35919_0" tvg-name="尤格拉 vs 希姆基" group-title="俄篮超",俄篮超: 尤格拉 vs 希姆基 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939617.m3u8?txSecret=425c2e21aca2a74ac55c888bef2f6f55&txTime=6B254890
+#EXTINF:-1 tvg-id="qiuba_35919_1" tvg-name="尤格拉 vs 希姆基" group-title="俄篮超",俄篮超: 尤格拉 vs 希姆基 - 高清K
+https://hello.ooo0ooo.top/live/3939617.m3u8
+#EXTINF:-1 tvg-id="qiuba_35920_0" tvg-name="车里雅宾斯克奥林匹克 vs 莫斯科中央陆军B队" group-title="俄篮超",俄篮超: 车里雅宾斯克奥林匹克 vs 莫斯科中央陆军B队 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939680.m3u8?txSecret=3a26ce4d452b547ee2767f803fc6f725&txTime=6B254890
+#EXTINF:-1 tvg-id="qiuba_35920_1" tvg-name="车里雅宾斯克奥林匹克 vs 莫斯科中央陆军B队" group-title="俄篮超",俄篮超: 车里雅宾斯克奥林匹克 vs 莫斯科中央陆军B队 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939680.m3u8%3FtxSecret%3De045e9e665f8b29fe21a3c5417d6a7d5%26txTime%3D6B240C82
+#EXTINF:-1 tvg-id="qiuba_35921_0" tvg-name="马钢城冶金 vs 格罗兹尼迪纳摩" group-title="俄篮超",俄篮超: 马钢城冶金 vs 格罗兹尼迪纳摩 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939710.m3u8?txSecret=d5395dab37a868d5cbacf3a41a60cc70&txTime=6B254890
+#EXTINF:-1 tvg-id="qiuba_35921_1" tvg-name="马钢城冶金 vs 格罗兹尼迪纳摩" group-title="俄篮超",俄篮超: 马钢城冶金 vs 格罗兹尼迪纳摩 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939710.m3u8%3FtxSecret%3D649b8905ff6638fe2ec4eb4967eb03f3%26txTime%3D6B240C82
+#EXTINF:-1 tvg-id="qiuba_35921_2" tvg-name="马钢城冶金 vs 格罗兹尼迪纳摩" group-title="俄篮超",俄篮超: 马钢城冶金 vs 格罗兹尼迪纳摩 - 高清K
+https://hello.ooo0ooo.top/live/3939710.m3u8
+#EXTINF:-1 tvg-id="qiuba_35923_0" tvg-name="伊泽夫斯克 vs 乌法" group-title="俄篮超",俄篮超: 伊泽夫斯克 vs 乌法 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939725.m3u8?txSecret=c4c56c78850e0c3df540ef300c568e97&txTime=6B254890
+#EXTINF:-1 tvg-id="qiuba_35923_1" tvg-name="伊泽夫斯克 vs 乌法" group-title="俄篮超",俄篮超: 伊泽夫斯克 vs 乌法 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939725.m3u8%3FtxSecret%3D2f89c3fa87591147f6a29bcef0094f4a%26txTime%3D6B240C82
+#EXTINF:-1 tvg-id="qiuba_35923_2" tvg-name="伊泽夫斯克 vs 乌法" group-title="俄篮超",俄篮超: 伊泽夫斯克 vs 乌法 - 高清K
+https://hello.ooo0ooo.top/live/3939725.m3u8
+#EXTINF:-1 tvg-id="qiuba_35933_0" tvg-name="维罗纳U20 vs 萨索洛U20" group-title="意青联甲",意青联甲: 维罗纳U20 vs 萨索洛U20 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4570788.m3u8?txSecret=e139054f20e595d6f191e4289c150f9f&txTime=6B254890
+#EXTINF:-1 tvg-id="qiuba_35933_1" tvg-name="维罗纳U20 vs 萨索洛U20" group-title="意青联甲",意青联甲: 维罗纳U20 vs 萨索洛U20 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4570788.m3u8%3FtxSecret%3De89ca40f096dddcd23f9e0fd1eb4b793%26txTime%3D6B240C82
+#EXTINF:-1 tvg-id="qiuba_35933_2" tvg-name="维罗纳U20 vs 萨索洛U20" group-title="意青联甲",意青联甲: 维罗纳U20 vs 萨索洛U20 - 高清K
+https://hello.ooo0ooo.top/live/4570788.m3u8
+#EXTINF:-1 tvg-id="qiuba_35922_0" tvg-name="利雅得体育 vs 吉达联合" group-title="沙特超",沙特超: 利雅得体育 vs 吉达联合 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4599681.m3u8?txSecret=f722ea430e1a8b80adef459c7cd381d1&txTime=6B254890
+#EXTINF:-1 tvg-id="qiuba_35922_1" tvg-name="利雅得体育 vs 吉达联合" group-title="沙特超",沙特超: 利雅得体育 vs 吉达联合 - CCTV
+https://hello.ooo0ooo.top/play/4599681.m3u8
+#EXTINF:-1 tvg-id="qiuba_35922_2" tvg-name="利雅得体育 vs 吉达联合" group-title="沙特超",沙特超: 利雅得体育 vs 吉达联合 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4599681.m3u8%3FtxSecret%3D66caf25d09c1d48c4259c9a7381adbac%26txTime%3D6B240C82
+#EXTINF:-1 tvg-id="qiuba_35922_3" tvg-name="利雅得体育 vs 吉达联合" group-title="沙特超",沙特超: 利雅得体育 vs 吉达联合 - 高清K
+https://hello.ooo0ooo.top/live/4599681.m3u8
+#EXTINF:-1 tvg-id="qiuba_36056_0" tvg-name="卡拉巴克 vs 卡帕兹PFK" group-title="阿塞超",阿塞超: 卡拉巴克 vs 卡帕兹PFK - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4595588.m3u8?txSecret=56efae4e49294817bca6390eb6512261&txTime=6B254890
+#EXTINF:-1 tvg-id="qiuba_36056_1" tvg-name="卡拉巴克 vs 卡帕兹PFK" group-title="阿塞超",阿塞超: 卡拉巴克 vs 卡帕兹PFK - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4595588.m3u8%3FtxSecret%3Dfe66baeb623dfd7d61250ca6b2a49360%26txTime%3D6B240C82
+#EXTINF:-1 tvg-id="qiuba_36056_2" tvg-name="卡拉巴克 vs 卡帕兹PFK" group-title="阿塞超",阿塞超: 卡拉巴克 vs 卡帕兹PFK - 高清K
+https://hello.ooo0ooo.top/live/4595588.m3u8
