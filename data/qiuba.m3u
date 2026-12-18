@@ -1,43 +1,25 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_36006_0" tvg-name="佩斯克谏义里 vs 爪哇联" group-title="印尼甲",印尼甲: 佩斯克谏义里 vs 爪哇联 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4614465.m3u8?txSecret=8add21d645e320c6154ef4243f6f7d00&txTime=6B264268
-#EXTINF:-1 tvg-id="qiuba_36006_1" tvg-name="佩斯克谏义里 vs 爪哇联" group-title="印尼甲",印尼甲: 佩斯克谏义里 vs 爪哇联 - 高清K
-https://hello.ooo0ooo.top/live/4614465.m3u8
-#EXTINF:-1 tvg-id="qiuba_36007_0" tvg-name="斯莱曼 vs 杰帕拉" group-title="印尼甲",印尼甲: 斯莱曼 vs 杰帕拉 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4614466.m3u8?txSecret=1f0cf241d85da28849a0b6e9f4d3d460&txTime=6B264268
-#EXTINF:-1 tvg-id="qiuba_36007_1" tvg-name="斯莱曼 vs 杰帕拉" group-title="印尼甲",印尼甲: 斯莱曼 vs 杰帕拉 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4614466.m3u8%3FtxSecret%3D2c3ef3d93812f38aafb27c27bc945a12%26txTime%3D6B250605
-#EXTINF:-1 tvg-id="qiuba_36007_2" tvg-name="斯莱曼 vs 杰帕拉" group-title="印尼甲",印尼甲: 斯莱曼 vs 杰帕拉 - 高清K
-https://hello.ooo0ooo.top/live/4614466.m3u8
-#EXTINF:-1 tvg-id="qiuba_36328_0" tvg-name="兄弟联盟 vs 巴斯顺达拉国王" group-title="孟加拉联",孟加拉联: 兄弟联盟 vs 巴斯顺达拉国王 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4647041.m3u8?txSecret=879ac6f551848a5c2673e77c584b809b&txTime=6B264268
-#EXTINF:-1 tvg-id="qiuba_36328_1" tvg-name="兄弟联盟 vs 巴斯顺达拉国王" group-title="孟加拉联",孟加拉联: 兄弟联盟 vs 巴斯顺达拉国王 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4647041.m3u8%3FtxSecret%3D5b4e89cf1b2da76fae51c298c50eddf1%26txTime%3D6B250605
-#EXTINF:-1 tvg-id="qiuba_36328_2" tvg-name="兄弟联盟 vs 巴斯顺达拉国王" group-title="孟加拉联",孟加拉联: 兄弟联盟 vs 巴斯顺达拉国王 - 高清K
-https://hello.ooo0ooo.top/live/4647041.m3u8
-#EXTINF:-1 tvg-id="qiuba_36329_0" tvg-name="乔塔格拉姆城 vs MFS拉汉马特" group-title="孟加拉联",孟加拉联: 乔塔格拉姆城 vs MFS拉汉马特 - 高清K
-https://hello.ooo0ooo.top/live/4647042.m3u8
-#EXTINF:-1 tvg-id="qiuba_36331_0" tvg-name="阿安姆巴格 vs 法基拉普尔年轻人" group-title="孟加拉联",孟加拉联: 阿安姆巴格 vs 法基拉普尔年轻人 - 高清K
-https://hello.ooo0ooo.top/live/4647045.m3u8
-#EXTINF:-1 tvg-id="qiuba_36005_0" tvg-name="本迪高精灵女篮 vs 悉尼火焰女篮" group-title="澳女篮",澳女篮: 本迪高精灵女篮 vs 悉尼火焰女篮 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3925811.m3u8?txSecret=b4e3c6bfd4459e84dbcc185c93bc036c&txTime=6B264268
-#EXTINF:-1 tvg-id="qiuba_36005_1" tvg-name="本迪高精灵女篮 vs 悉尼火焰女篮" group-title="澳女篮",澳女篮: 本迪高精灵女篮 vs 悉尼火焰女篮 - CCTV
-https://hello.ooo0ooo.top/play/3925811.m3u8
-#EXTINF:-1 tvg-id="qiuba_36005_2" tvg-name="本迪高精灵女篮 vs 悉尼火焰女篮" group-title="澳女篮",澳女篮: 本迪高精灵女篮 vs 悉尼火焰女篮 - 高清V1
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-2-3925811.m3u8%3FtxSecret%3D3897df9f471481073b7f5e26e1448bd4%26txTime%3D6B250605
-#EXTINF:-1 tvg-id="qiuba_36005_3" tvg-name="本迪高精灵女篮 vs 悉尼火焰女篮" group-title="澳女篮",澳女篮: 本迪高精灵女篮 vs 悉尼火焰女篮 - 高清V2
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3925811.m3u8%3FtxSecret%3D7abc51ef7c6fff889467985bcdfb8409%26txTime%3D6B250605
-#EXTINF:-1 tvg-id="qiuba_36005_4" tvg-name="本迪高精灵女篮 vs 悉尼火焰女篮" group-title="澳女篮",澳女篮: 本迪高精灵女篮 vs 悉尼火焰女篮 - 高清K
-https://hello.ooo0ooo.top/live/3925811.m3u8
-#EXTINF:-1 tvg-id="qiuba_36008_0" tvg-name="悉尼FC vs 珀斯光荣" group-title="澳超",澳超: 悉尼FC vs 珀斯光荣 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4590392.m3u8?txSecret=fc50571ba59eedcb5ff966af76616868&txTime=6B264268
-#EXTINF:-1 tvg-id="qiuba_36008_1" tvg-name="悉尼FC vs 珀斯光荣" group-title="澳超",澳超: 悉尼FC vs 珀斯光荣 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4590392.m3u8%3FtxSecret%3Da26d42439be52d7d8ffd19877cb184e9%26txTime%3D6B250605
-#EXTINF:-1 tvg-id="qiuba_36008_2" tvg-name="悉尼FC vs 珀斯光荣" group-title="澳超",澳超: 悉尼FC vs 珀斯光荣 - 高清K
-https://hello.ooo0ooo.top/live/4590392.m3u8
-#EXTINF:-1 tvg-id="qiuba_36323_0" tvg-name="林同 vs TNG太原" group-title="越南甲",越南甲: 林同 vs TNG太原 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4642003.m3u8?txSecret=0be084cd2e8e889579bec0021bb6ef65&txTime=6B264268
-#EXTINF:-1 tvg-id="qiuba_36323_1" tvg-name="林同 vs TNG太原" group-title="越南甲",越南甲: 林同 vs TNG太原 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4642003.m3u8%3FtxSecret%3D060cbef00f4dfe495166908973ea49aa%26txTime%3D6B250605
-#EXTINF:-1 tvg-id="qiuba_36323_2" tvg-name="林同 vs TNG太原" group-title="越南甲",越南甲: 林同 vs TNG太原 - 高清K
-https://hello.ooo0ooo.top/live/4642003.m3u8
+#EXTINF:-1 tvg-id="qiuba_36352_0" tvg-name="巴格达空军 vs 瓦萨特" group-title="伊拉克足总杯",伊拉克足总杯: 巴格达空军 vs 瓦萨特 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4680104.m3u8?txSecret=ef34aa3f1a5f9774b0be60f185e04384&txTime=6B26A118
+#EXTINF:-1 tvg-id="qiuba_36352_1" tvg-name="巴格达空军 vs 瓦萨特" group-title="伊拉克足总杯",伊拉克足总杯: 巴格达空军 vs 瓦萨特 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4680104.m3u8%3FtxSecret%3D495fd60e8becbbaacb29390813191d3b%26txTime%3D6B256521
+#EXTINF:-1 tvg-id="qiuba_36352_2" tvg-name="巴格达空军 vs 瓦萨特" group-title="伊拉克足总杯",伊拉克足总杯: 巴格达空军 vs 瓦萨特 - 高清K
+https://hello.ooo0ooo.top/live/4680104.m3u8
+#EXTINF:-1 tvg-id="qiuba_36334_1" tvg-name="席特拉 vs 巴林SC" group-title="巴王杯",巴王杯: 席特拉 vs 巴林SC - CCTV
+https://hello.ooo0ooo.top/play/4673712.m3u8
+#EXTINF:-1 tvg-id="qiuba_36334_2" tvg-name="席特拉 vs 巴林SC" group-title="巴王杯",巴王杯: 席特拉 vs 巴林SC - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673712.m3u8%3FtxSecret%3D824ff318036de975a8c1b23d83173936%26txTime%3D6B256521
+#EXTINF:-1 tvg-id="qiuba_36334_3" tvg-name="席特拉 vs 巴林SC" group-title="巴王杯",巴王杯: 席特拉 vs 巴林SC - 高清K
+https://hello.ooo0ooo.top/live/4673712.m3u8
+#EXTINF:-1 tvg-id="qiuba_36335_3" tvg-name="阿里 vs 布戴亚" group-title="巴王杯",巴王杯: 阿里 vs 布戴亚 - 高清K
+https://hello.ooo0ooo.top/live/4673711.m3u8
+#EXTINF:-1 tvg-id="qiuba_36348_0" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4648538.m3u8?txSecret=fe3f2fae233228df46ee10e8c021593d&txTime=6B26A118
+#EXTINF:-1 tvg-id="qiuba_36348_1" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - CCTV
+https://hello.ooo0ooo.top/play/4648538.m3u8
+#EXTINF:-1 tvg-id="qiuba_36348_2" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4648538.m3u8%3FtxSecret%3D4a08612f07276035328ba74236240602%26txTime%3D6B256521
+#EXTINF:-1 tvg-id="qiuba_36348_3" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - 高清K
+https://hello.ooo0ooo.top/live/4648538.m3u8
+#EXTINF:-1 tvg-id="qiuba_36041_1" tvg-name="法鲁尔 vs 阿格斯" group-title="罗甲",罗甲: 法鲁尔 vs 阿格斯 - CCTV
+https://hello.ooo0ooo.top/play/4567928.m3u8
