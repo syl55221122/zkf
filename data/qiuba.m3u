@@ -1,25 +1,47 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_36352_0" tvg-name="巴格达空军 vs 瓦萨特" group-title="伊拉克足总杯",伊拉克足总杯: 巴格达空军 vs 瓦萨特 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4680104.m3u8?txSecret=ef34aa3f1a5f9774b0be60f185e04384&txTime=6B26A118
-#EXTINF:-1 tvg-id="qiuba_36352_1" tvg-name="巴格达空军 vs 瓦萨特" group-title="伊拉克足总杯",伊拉克足总杯: 巴格达空军 vs 瓦萨特 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4680104.m3u8%3FtxSecret%3D495fd60e8becbbaacb29390813191d3b%26txTime%3D6B256521
-#EXTINF:-1 tvg-id="qiuba_36352_2" tvg-name="巴格达空军 vs 瓦萨特" group-title="伊拉克足总杯",伊拉克足总杯: 巴格达空军 vs 瓦萨特 - 高清K
-https://hello.ooo0ooo.top/live/4680104.m3u8
-#EXTINF:-1 tvg-id="qiuba_36334_1" tvg-name="席特拉 vs 巴林SC" group-title="巴王杯",巴王杯: 席特拉 vs 巴林SC - CCTV
-https://hello.ooo0ooo.top/play/4673712.m3u8
-#EXTINF:-1 tvg-id="qiuba_36334_2" tvg-name="席特拉 vs 巴林SC" group-title="巴王杯",巴王杯: 席特拉 vs 巴林SC - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673712.m3u8%3FtxSecret%3D824ff318036de975a8c1b23d83173936%26txTime%3D6B256521
-#EXTINF:-1 tvg-id="qiuba_36334_3" tvg-name="席特拉 vs 巴林SC" group-title="巴王杯",巴王杯: 席特拉 vs 巴林SC - 高清K
-https://hello.ooo0ooo.top/live/4673712.m3u8
-#EXTINF:-1 tvg-id="qiuba_36335_3" tvg-name="阿里 vs 布戴亚" group-title="巴王杯",巴王杯: 阿里 vs 布戴亚 - 高清K
-https://hello.ooo0ooo.top/live/4673711.m3u8
-#EXTINF:-1 tvg-id="qiuba_36348_0" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4648538.m3u8?txSecret=fe3f2fae233228df46ee10e8c021593d&txTime=6B26A118
-#EXTINF:-1 tvg-id="qiuba_36348_1" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - CCTV
-https://hello.ooo0ooo.top/play/4648538.m3u8
-#EXTINF:-1 tvg-id="qiuba_36348_2" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4648538.m3u8%3FtxSecret%3D4a08612f07276035328ba74236240602%26txTime%3D6B256521
-#EXTINF:-1 tvg-id="qiuba_36348_3" tvg-name="卡达西亚SC vs 阿尔沙希尔" group-title="科威特联",科威特联: 卡达西亚SC vs 阿尔沙希尔 - 高清K
-https://hello.ooo0ooo.top/live/4648538.m3u8
-#EXTINF:-1 tvg-id="qiuba_36041_1" tvg-name="法鲁尔 vs 阿格斯" group-title="罗甲",罗甲: 法鲁尔 vs 阿格斯 - CCTV
-https://hello.ooo0ooo.top/play/4567928.m3u8
+#EXTINF:-1 tvg-id="qiuba_36144_0" tvg-name="米纳斯 vs 摩日达斯克鲁济斯" group-title="巴西甲",巴西甲: 米纳斯 vs 摩日达斯克鲁济斯 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939696.m3u8?txSecret=e54de36736c2c8aa7e1acfcabbb6b38e&txTime=6B271301
+#EXTINF:-1 tvg-id="qiuba_36144_1" tvg-name="米纳斯 vs 摩日达斯克鲁济斯" group-title="巴西甲",巴西甲: 米纳斯 vs 摩日达斯克鲁济斯 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939696.m3u8%3FtxSecret%3D1f7824e23c413d02810e8bd962c8f46c%26txTime%3D6B25D6A4
+#EXTINF:-1 tvg-id="qiuba_36144_2" tvg-name="米纳斯 vs 摩日达斯克鲁济斯" group-title="巴西甲",巴西甲: 米纳斯 vs 摩日达斯克鲁济斯 - 高清K
+https://hello.ooo0ooo.top/live/3939696.m3u8
+#EXTINF:-1 tvg-id="qiuba_36145_0" tvg-name="巴乌鲁 vs 福塔雷萨" group-title="巴西甲",巴西甲: 巴乌鲁 vs 福塔雷萨 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939726.m3u8%3FtxSecret%3De4b03d95867f16272bbd8e54addfc08b%26txTime%3D6B25D6A4
+#EXTINF:-1 tvg-id="qiuba_36145_1" tvg-name="巴乌鲁 vs 福塔雷萨" group-title="巴西甲",巴西甲: 巴乌鲁 vs 福塔雷萨 - 高清K
+https://hello.ooo0ooo.top/live/3939726.m3u8
+#EXTINF:-1 tvg-id="qiuba_36146_0" tvg-name="弗兰萨 vs 乌法兹萨" group-title="巴西甲",巴西甲: 弗兰萨 vs 乌法兹萨 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939740.m3u8?txSecret=08182c546f648d9bc7221d5cd38c5e92&txTime=6B271301
+#EXTINF:-1 tvg-id="qiuba_36146_1" tvg-name="弗兰萨 vs 乌法兹萨" group-title="巴西甲",巴西甲: 弗兰萨 vs 乌法兹萨 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939740.m3u8%3FtxSecret%3Daf707ed3d5d44538ecab950a070327cb%26txTime%3D6B25D6A4
+#EXTINF:-1 tvg-id="qiuba_36146_2" tvg-name="弗兰萨 vs 乌法兹萨" group-title="巴西甲",巴西甲: 弗兰萨 vs 乌法兹萨 - 高清K
+https://hello.ooo0ooo.top/live/3939740.m3u8
+#EXTINF:-1 tvg-id="qiuba_36147_0" tvg-name="巴西利亚 vs 皮涅鲁斯" group-title="巴西甲",巴西甲: 巴西利亚 vs 皮涅鲁斯 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3939713.m3u8?txSecret=8dc9774db834ea1c748617f65efc8a57&txTime=6B271301
+#EXTINF:-1 tvg-id="qiuba_36147_1" tvg-name="巴西利亚 vs 皮涅鲁斯" group-title="巴西甲",巴西甲: 巴西利亚 vs 皮涅鲁斯 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3939713.m3u8%3FtxSecret%3D86ae5ee06a71d78db91b22fb75cad421%26txTime%3D6B25D6A4
+#EXTINF:-1 tvg-id="qiuba_36147_2" tvg-name="巴西利亚 vs 皮涅鲁斯" group-title="巴西甲",巴西甲: 巴西利亚 vs 皮涅鲁斯 - 高清K
+https://hello.ooo0ooo.top/live/3939713.m3u8
+#EXTINF:-1 tvg-id="qiuba_36561_0" tvg-name="VFL波鸿星空 vs 基希海姆" group-title="德国篮球乙级PRO A联赛",德国篮球乙级PRO A联赛: VFL波鸿星空 vs 基希海姆 - 高清K
+https://hello.ooo0ooo.top/live/3938008.m3u8
+#EXTINF:-1 tvg-id="qiuba_36562_0" tvg-name="SBB沃尔米施泰特篮球 vs 老虎蒂宾根" group-title="德国篮球乙级PRO A联赛",德国篮球乙级PRO A联赛: SBB沃尔米施泰特篮球 vs 老虎蒂宾根 - 高清K
+https://hello.ooo0ooo.top/live/3938135.m3u8
+#EXTINF:-1 tvg-id="qiuba_36564_0" tvg-name="鲁昂 vs 香槟篮" group-title="法国篮球乙级联赛",法国篮球乙级联赛: 鲁昂 vs 香槟篮 - 高清K
+https://hello.ooo0ooo.top/live/3937518.m3u8
+#EXTINF:-1 tvg-id="qiuba_36565_0" tvg-name="普瓦捷篮球86 vs 哈费尔" group-title="法国篮球乙级联赛",法国篮球乙级联赛: 普瓦捷篮球86 vs 哈费尔 - 高清K
+https://hello.ooo0ooo.top/live/3937605.m3u8
+#EXTINF:-1 tvg-id="qiuba_36570_0" tvg-name="ADA布卢瓦篮球41 vs 南特" group-title="法国篮球乙级联赛",法国篮球乙级联赛: ADA布卢瓦篮球41 vs 南特 - 高清K
+https://hello.ooo0ooo.top/live/3946716.m3u8
+#EXTINF:-1 tvg-id="qiuba_36572_0" tvg-name="勒瓦卢瓦大都会篮球俱乐部 vs 图伦" group-title="法国篮球乙级联赛",法国篮球乙级联赛: 勒瓦卢瓦大都会篮球俱乐部 vs 图伦 - 高清K
+https://hello.ooo0ooo.top/live/3937690.m3u8
+#EXTINF:-1 tvg-id="qiuba_36556_0" tvg-name="于默奥 vs 雪平之星" group-title="瑞典篮球联赛",瑞典篮球联赛: 于默奥 vs 雪平之星 - 高清K
+https://hello.ooo0ooo.top/live/3927533.m3u8
+#EXTINF:-1 tvg-id="qiuba_36557_0" tvg-name="诺高平海豚 vs 波拉斯" group-title="瑞典篮球联赛",瑞典篮球联赛: 诺高平海豚 vs 波拉斯 - 高清K
+https://hello.ooo0ooo.top/live/3927883.m3u8
+#EXTINF:-1 tvg-id="qiuba_36325_0" tvg-name="利物浦 vs 莱切斯特" group-title="英篮超",英篮超: 利物浦 vs 莱切斯特 - 高清K
+https://hello.ooo0ooo.top/live/3964842.m3u8
+#EXTINF:-1 tvg-id="qiuba_36578_0" tvg-name="科尔多瓦研究所 vs 帕兰德森" group-title="阿根廷全国篮球联赛",阿根廷全国篮球联赛: 科尔多瓦研究所 vs 帕兰德森 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3962943.m3u8?txSecret=adc757b784be540c9a4ba06be19aad50&txTime=6B271301
+#EXTINF:-1 tvg-id="qiuba_36578_1" tvg-name="科尔多瓦研究所 vs 帕兰德森" group-title="阿根廷全国篮球联赛",阿根廷全国篮球联赛: 科尔多瓦研究所 vs 帕兰德森 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3962943.m3u8%3FtxSecret%3D7018b726980feffb322272ab583b21df%26txTime%3D6B25D6A4
+#EXTINF:-1 tvg-id="qiuba_36578_2" tvg-name="科尔多瓦研究所 vs 帕兰德森" group-title="阿根廷全国篮球联赛",阿根廷全国篮球联赛: 科尔多瓦研究所 vs 帕兰德森 - 高清K
+https://hello.ooo0ooo.top/live/3962943.m3u8
