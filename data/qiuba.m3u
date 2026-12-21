@@ -1,51 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_36752_0" tvg-name="骑士 vs 爵士" group-title="NBA",NBA: 骑士 vs 爵士 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931845.m3u8?txSecret=f05c31ac8de8cf7aeb09d0e15ff99e5e&txTime=6B29B6F0
-#EXTINF:-1 tvg-id="qiuba_36752_1" tvg-name="骑士 vs 爵士" group-title="NBA",NBA: 骑士 vs 爵士 - 主线路
-https://a.miqiu888.cc/lives/100028355?tournament_id=5020000728443&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-21%26category=hot
-#EXTINF:-1 tvg-id="qiuba_36752_2" tvg-name="骑士 vs 爵士" group-title="NBA",NBA: 骑士 vs 爵士 - 高清H
-https://hello.ooo0ooo.top/play/3931845.m3u8
-#EXTINF:-1 tvg-id="qiuba_36752_3" tvg-name="骑士 vs 爵士" group-title="NBA",NBA: 骑士 vs 爵士 - 高清V1
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-2-3931845.m3u8%3FtxSecret%3Dd4bc61f0bb3d98380fa022f3124b1828%26txTime%3D6B287AED
-#EXTINF:-1 tvg-id="qiuba_36752_4" tvg-name="骑士 vs 爵士" group-title="NBA",NBA: 骑士 vs 爵士 - 高清V2
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3931845.m3u8%3FtxSecret%3Df639c5255007bf5e321dd00464de6ea0%26txTime%3D6B287AED
-#EXTINF:-1 tvg-id="qiuba_36752_5" tvg-name="骑士 vs 爵士" group-title="NBA",NBA: 骑士 vs 爵士 - 高清K
-https://hello.ooo0ooo.top/live/3931845.m3u8
-#EXTINF:-1 tvg-id="qiuba_36753_0" tvg-name="热火 vs 国王" group-title="NBA",NBA: 热火 vs 国王 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931846.m3u8?txSecret=497a84a593234aaa96467fb175332962&txTime=6B29B6F0
-#EXTINF:-1 tvg-id="qiuba_36753_1" tvg-name="热火 vs 国王" group-title="NBA",NBA: 热火 vs 国王 - 主线路
-https://a.miqiu888.cc/lives/100028431?tournament_id=5020000728442&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-21%26category=hot
-#EXTINF:-1 tvg-id="qiuba_36753_2" tvg-name="热火 vs 国王" group-title="NBA",NBA: 热火 vs 国王 - 高清H
-https://hello.ooo0ooo.top/play/3931846.m3u8
-#EXTINF:-1 tvg-id="qiuba_36753_3" tvg-name="热火 vs 国王" group-title="NBA",NBA: 热火 vs 国王 - 高清V1
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-2-3931846.m3u8%3FtxSecret%3Df2c5b11550dd0149b65a93fc1ddc7840%26txTime%3D6B287AED
-#EXTINF:-1 tvg-id="qiuba_36753_4" tvg-name="热火 vs 国王" group-title="NBA",NBA: 热火 vs 国王 - 高清V2
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3931846.m3u8%3FtxSecret%3D806d2e2acb0384f30634945caad69975%26txTime%3D6B287AED
-#EXTINF:-1 tvg-id="qiuba_36753_5" tvg-name="热火 vs 国王" group-title="NBA",NBA: 热火 vs 国王 - 高清K
-https://hello.ooo0ooo.top/live/3931846.m3u8
-#EXTINF:-1 tvg-id="qiuba_36754_0" tvg-name="老鹰 vs 雷霆" group-title="NBA",NBA: 老鹰 vs 雷霆 - 高清K
-https://hello.ooo0ooo.top/live/3931847.m3u8
-#EXTINF:-1 tvg-id="qiuba_36754_1" tvg-name="老鹰 vs 雷霆" group-title="NBA",NBA: 老鹰 vs 雷霆 - 主线路
-https://a.miqiu888.cc/
-#EXTINF:-1 tvg-id="qiuba_36755_0" tvg-name="鹈鹕 vs 马刺" group-title="NBA",NBA: 鹈鹕 vs 马刺 - 高清K
-https://hello.ooo0ooo.top/live/3931848.m3u8
-#EXTINF:-1 tvg-id="qiuba_36755_1" tvg-name="鹈鹕 vs 马刺" group-title="NBA",NBA: 鹈鹕 vs 马刺 - 主线路
-https://a.miqiu888.cc/lives/100028343?tournament_id=5020000728444&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-21%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36756_0" tvg-name="凯尔特人 vs 活塞" group-title="NBA",NBA: 凯尔特人 vs 活塞 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931849.m3u8?txSecret=5169aef43d01976eb84e39b8d2ae9c82&txTime=6B29C848
 #EXTINF:-1 tvg-id="qiuba_36756_1" tvg-name="凯尔特人 vs 活塞" group-title="NBA",NBA: 凯尔特人 vs 活塞 - 主线路
 https://a.miqiu888.cc/lives/100028400?tournament_id=5020000728446&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-21%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36756_2" tvg-name="凯尔特人 vs 活塞" group-title="NBA",NBA: 凯尔特人 vs 活塞 - 高清K
+https://hello.ooo0ooo.top/live/3931849.m3u8
+#EXTINF:-1 tvg-id="qiuba_36756_3" tvg-name="凯尔特人 vs 活塞" group-title="NBA",NBA: 凯尔特人 vs 活塞 - 主线路
+https://hello.ooo0ooo.top/play/3931849.m3u8
+#EXTINF:-1 tvg-id="qiuba_36757_0" tvg-name="雄鹿 vs 勇士" group-title="NBA",NBA: 雄鹿 vs 勇士 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931850.m3u8?txSecret=0441d43c589b70566283297512904d1a&txTime=6B29C848
 #EXTINF:-1 tvg-id="qiuba_36757_1" tvg-name="雄鹿 vs 勇士" group-title="NBA",NBA: 雄鹿 vs 勇士 - 主线路
 https://a.miqiu888.cc/lives/100028464?tournament_id=5020000728445&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-20%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36757_2" tvg-name="雄鹿 vs 勇士" group-title="NBA",NBA: 雄鹿 vs 勇士 - 高清K
+https://hello.ooo0ooo.top/live/3931850.m3u8
+#EXTINF:-1 tvg-id="qiuba_36757_3" tvg-name="雄鹿 vs 勇士" group-title="NBA",NBA: 雄鹿 vs 勇士 - 主线路
+https://hello.ooo0ooo.top/play/3931850.m3u8
+#EXTINF:-1 tvg-id="qiuba_36758_0" tvg-name="快船 vs 步行者" group-title="NBA",NBA: 快船 vs 步行者 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931851.m3u8?txSecret=2f184c83baf97344ec1af08aa714860f&txTime=6B29E300
 #EXTINF:-1 tvg-id="qiuba_36758_1" tvg-name="快船 vs 步行者" group-title="NBA",NBA: 快船 vs 步行者 - 主线路
 https://a.miqiu888.cc/lives/100028427?tournament_id=5020000729039&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-21%26category=hot
-#EXTINF:-1 tvg-id="qiuba_36979_0" tvg-name="俄勒冈大学 vs 波特兰州立大学" group-title="NCAA",NCAA: 俄勒冈大学 vs 波特兰州立大学 - 高清B
-https://pul-tenm.gkykp.com/live/sd-2-3953111.m3u8?txSecret=3270550762e567fee71774531e7bf1e8&txTime=6B29B6F0
-#EXTINF:-1 tvg-id="qiuba_36979_1" tvg-name="俄勒冈大学 vs 波特兰州立大学" group-title="NCAA",NCAA: 俄勒冈大学 vs 波特兰州立大学 - 高清K
-https://hello.ooo0ooo.top/live/3953111.m3u8
-#EXTINF:-1 tvg-id="qiuba_36980_0" tvg-name="加州州立富勒顿分校 vs 犹他理工大学" group-title="NCAA",NCAA: 加州州立富勒顿分校 vs 犹他理工大学 - 高清B
-https://pul-tenm.gkykp.com/live/sd-2-3951471.m3u8?txSecret=14cb064bd5475855f31edc78cbbceb4f&txTime=6B29B6F0
-#EXTINF:-1 tvg-id="qiuba_36980_1" tvg-name="加州州立富勒顿分校 vs 犹他理工大学" group-title="NCAA",NCAA: 加州州立富勒顿分校 vs 犹他理工大学 - 高清K
-https://hello.ooo0ooo.top/live/3951471.m3u8
-#EXTINF:-1 tvg-id="qiuba_36981_0" tvg-name="阿顿纳斯 vs 帕兰德森" group-title="阿根廷全国篮球联赛",阿根廷全国篮球联赛: 阿顿纳斯 vs 帕兰德森 - 高清B
-https://pul-tenm.gkykp.com/live/sd-2-3963453.m3u8?txSecret=e0851ed5c545871e21d7111c05a17bcc&txTime=6B29B6F0
-#EXTINF:-1 tvg-id="qiuba_36981_1" tvg-name="阿顿纳斯 vs 帕兰德森" group-title="阿根廷全国篮球联赛",阿根廷全国篮球联赛: 阿顿纳斯 vs 帕兰德森 - 高清K
-https://hello.ooo0ooo.top/live/3963453.m3u8
+#EXTINF:-1 tvg-id="qiuba_36758_2" tvg-name="快船 vs 步行者" group-title="NBA",NBA: 快船 vs 步行者 - 高清V1
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-2-3931851.m3u8%3FtxSecret%3D07aa336fd0140fcc8da7a1a20a5e63cc%26txTime%3D6B28A436
+#EXTINF:-1 tvg-id="qiuba_36758_3" tvg-name="快船 vs 步行者" group-title="NBA",NBA: 快船 vs 步行者 - 高清V2
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3931851.m3u8%3FtxSecret%3Dd700af7f492e64b850d8958ba65da856%26txTime%3D6B28A436
+#EXTINF:-1 tvg-id="qiuba_36758_4" tvg-name="快船 vs 步行者" group-title="NBA",NBA: 快船 vs 步行者 - 高清K
+https://hello.ooo0ooo.top/live/3931851.m3u8
+#EXTINF:-1 tvg-id="qiuba_36989_0" tvg-name="墨西哥城队长 vs 威斯康星牧群" group-title="NBA发展联盟",NBA发展联盟: 墨西哥城队长 vs 威斯康星牧群 - 高清K
+https://hello.ooo0ooo.top/live/3964948.m3u8
+#EXTINF:-1 tvg-id="qiuba_36792_0" tvg-name="伊利诺伊大学 vs 密苏里大学" group-title="NCAA",NCAA: 伊利诺伊大学 vs 密苏里大学 - 高清K
+https://hello.ooo0ooo.top/live/3951828.m3u8
