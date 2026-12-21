@@ -1,37 +1,125 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_36762_0" tvg-name="伊森穆朗 vs PSM望加锡" group-title="印尼甲",印尼甲: 伊森穆朗 vs PSM望加锡 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4614471.m3u8?txSecret=444185e0a6847ebe0a408b397a2da718&txTime=6B2A45E8
-#EXTINF:-1 tvg-id="qiuba_36762_1" tvg-name="伊森穆朗 vs PSM望加锡" group-title="印尼甲",印尼甲: 伊森穆朗 vs PSM望加锡 - 高清H
-https://hello.ooo0ooo.top/play/4614471.m3u8
-#EXTINF:-1 tvg-id="qiuba_36762_2" tvg-name="伊森穆朗 vs PSM望加锡" group-title="印尼甲",印尼甲: 伊森穆朗 vs PSM望加锡 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4614471.m3u8%3FtxSecret%3Df9fdcb008d70a7553122a093a9af717c%26txTime%3D6B290A31
-#EXTINF:-1 tvg-id="qiuba_36762_3" tvg-name="伊森穆朗 vs PSM望加锡" group-title="印尼甲",印尼甲: 伊森穆朗 vs PSM望加锡 - 高清K
-https://hello.ooo0ooo.top/live/4614471.m3u8
-#EXTINF:-1 tvg-id="qiuba_36780_1" tvg-name="班加罗尔联合会 vs 西钱马里FC" group-title="印度甲",印度甲: 班加罗尔联合会 vs 西钱马里FC - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4660114.m3u8%3FtxSecret%3D0d1ac9c575f3fe1fdf192fc9973fe1a8%26txTime%3D6B290A31
-#EXTINF:-1 tvg-id="qiuba_36987_2" tvg-name="拉齐奥U20 vs 维罗纳U20" group-title="意青联甲",意青联甲: 拉齐奥U20 vs 维罗纳U20 - 高清K
-https://hello.ooo0ooo.top/live/4570796.m3u8
-#EXTINF:-1 tvg-id="qiuba_36991_2" tvg-name="品川市俱乐部 vs 威蒂恩三重" group-title="日本B篮球联赛NEXT",日本B篮球联赛NEXT: 品川市俱乐部 vs 威蒂恩三重 - 高清K
-https://hello.ooo0ooo.top/live/3964914.m3u8
-#EXTINF:-1 tvg-id="qiuba_36761_0" tvg-name="塔斯马尼亚跳伞蚁 vs 阿德莱德36人" group-title="澳NBL",澳NBL: 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3925926.m3u8?txSecret=9d5de3f5f3e0f92af2f219888210bc2f&txTime=6B2A45E8
-#EXTINF:-1 tvg-id="qiuba_36761_1" tvg-name="塔斯马尼亚跳伞蚁 vs 阿德莱德36人" group-title="澳NBL",澳NBL: 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 高清H
-https://hello.ooo0ooo.top/play/3925926.m3u8
-#EXTINF:-1 tvg-id="qiuba_36761_2" tvg-name="塔斯马尼亚跳伞蚁 vs 阿德莱德36人" group-title="澳NBL",澳NBL: 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 高清V1
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-2-3925926.m3u8%3FtxSecret%3D09e54c06fadbf7cd3f2cbc8141e09478%26txTime%3D6B290A31
-#EXTINF:-1 tvg-id="qiuba_36759_0" tvg-name="南区飞人女篮 vs 吉朗毒液女篮" group-title="澳女篮",澳女篮: 南区飞人女篮 vs 吉朗毒液女篮 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3925815.m3u8?txSecret=aca6ed1c93f98604c44b1cf5ea6e6839&txTime=6B2A45E8
-#EXTINF:-1 tvg-id="qiuba_36759_1" tvg-name="南区飞人女篮 vs 吉朗毒液女篮" group-title="澳女篮",澳女篮: 南区飞人女篮 vs 吉朗毒液女篮 - 高清H
-https://hello.ooo0ooo.top/play/3925815.m3u8
-#EXTINF:-1 tvg-id="qiuba_36759_2" tvg-name="南区飞人女篮 vs 吉朗毒液女篮" group-title="澳女篮",澳女篮: 南区飞人女篮 vs 吉朗毒液女篮 - 高清V2
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3925815.m3u8%3FtxSecret%3Da9cc13b2b281652ece7332f920770121%26txTime%3D6B290A31
-#EXTINF:-1 tvg-id="qiuba_36759_3" tvg-name="南区飞人女篮 vs 吉朗毒液女篮" group-title="澳女篮",澳女篮: 南区飞人女篮 vs 吉朗毒液女篮 - 高清K
-https://hello.ooo0ooo.top/live/3925815.m3u8
-#EXTINF:-1 tvg-id="qiuba_36760_0" tvg-name="麦克阿瑟FC vs 中央海岸水手" group-title="澳超",澳超: 麦克阿瑟FC vs 中央海岸水手 - 高清B
-https://pul-tenm.gkykp.com/live/sd-1-4590378.m3u8?txSecret=227a47114ab50f0705a98b8533120ce6&txTime=6B2A45E8
-#EXTINF:-1 tvg-id="qiuba_36760_1" tvg-name="麦克阿瑟FC vs 中央海岸水手" group-title="澳超",澳超: 麦克阿瑟FC vs 中央海岸水手 - 高清H
-https://hello.ooo0ooo.top/play/4590378.m3u8
-#EXTINF:-1 tvg-id="qiuba_36760_2" tvg-name="麦克阿瑟FC vs 中央海岸水手" group-title="澳超",澳超: 麦克阿瑟FC vs 中央海岸水手 - 高清V
-https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4590378.m3u8%3FtxSecret%3Dea6b43dac42dc7303dfa4e18a20b9fc8%26txTime%3D6B290A31
-#EXTINF:-1 tvg-id="qiuba_36760_3" tvg-name="麦克阿瑟FC vs 中央海岸水手" group-title="澳超",澳超: 麦克阿瑟FC vs 中央海岸水手 - 高清K
-https://hello.ooo0ooo.top/live/4590378.m3u8
+#EXTINF:-1 tvg-id="qiuba_36920_1" tvg-name="黄蜂 vs 76人" group-title="NBA",NBA: 黄蜂 vs 76人 - 主线路
+https://a.miqiu888.cc/lives/100028429?tournament_id=5020000728447&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36921_1" tvg-name="骑士 vs 尼克斯" group-title="NBA",NBA: 骑士 vs 尼克斯 - 主线路
+https://a.miqiu888.cc/lives/100028720?tournament_id=5020000728449&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36922_1" tvg-name="魔术 vs 国王" group-title="NBA",NBA: 魔术 vs 国王 - 主线路
+https://a.miqiu888.cc/lives/100028677?tournament_id=5020000728448&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36923_1" tvg-name="篮网 vs 开拓者" group-title="NBA",NBA: 篮网 vs 开拓者 - 主线路
+https://a.miqiu888.cc/lives/100028659?tournament_id=5020000728451&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36924_1" tvg-name="热火 vs 公牛" group-title="NBA",NBA: 热火 vs 公牛 - 主线路
+https://a.miqiu888.cc/lives/100028433?tournament_id=5020000728450&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36925_1" tvg-name="森林狼 vs 太阳" group-title="NBA",NBA: 森林狼 vs 太阳 - 主线路
+https://a.miqiu888.cc/lives/100028674?tournament_id=5020000729041&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36926_1" tvg-name="鹈鹕 vs 灰熊" group-title="NBA",NBA: 鹈鹕 vs 灰熊 - 主线路
+https://a.miqiu888.cc
+#EXTINF:-1 tvg-id="qiuba_36927_1" tvg-name="马刺 vs 雄鹿" group-title="NBA",NBA: 马刺 vs 雄鹿 - 主线路
+https://a.miqiu888.cc/lives/100028679?tournament_id=5020000729042&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-21%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36928_1" tvg-name="湖人 vs 步行者" group-title="NBA",NBA: 湖人 vs 步行者 - 主线路
+https://a.miqiu888.cc/lives/100028721?tournament_id=5020000729043&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36929_1" tvg-name="快船 vs 掘金" group-title="NBA",NBA: 快船 vs 掘金 - 主线路
+https://a.miqiu888.cc/lives/100028430?tournament_id=5020000729044&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_37102_0" tvg-name="缅因凯尔特人 vs 科切拉谷湖人" group-title="NBA发展联盟",NBA发展联盟: 缅因凯尔特人 vs 科切拉谷湖人 - 高清K
+https://hello.ooo0ooo.top/live/3965258.m3u8
+#EXTINF:-1 tvg-id="qiuba_36961_0" tvg-name="迈阿密大学 vs 南卡罗莱纳北部大学" group-title="NCAA",NCAA: 迈阿密大学 vs 南卡罗莱纳北部大学 - 高清K
+https://hello.ooo0ooo.top/live/3951720.m3u8
+#EXTINF:-1 tvg-id="qiuba_36962_0" tvg-name="得州农工大学 vs 北佛罗里达" group-title="NCAA",NCAA: 得州农工大学 vs 北佛罗里达 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3951575.m3u8?txSecret=5443701cdca6ae2b3eff21312cb1fede&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_36962_1" tvg-name="得州农工大学 vs 北佛罗里达" group-title="NCAA",NCAA: 得州农工大学 vs 北佛罗里达 - 高清K
+https://hello.ooo0ooo.top/live/3951575.m3u8
+#EXTINF:-1 tvg-id="qiuba_37098_0" tvg-name="马萨诸塞大学 vs 马萨诸塞大学波士顿分校" group-title="NCAA",NCAA: 马萨诸塞大学 vs 马萨诸塞大学波士顿分校 - 高清K
+https://hello.ooo0ooo.top/live/3952147.m3u8
+#EXTINF:-1 tvg-id="qiuba_37099_0" tvg-name="温斯罗普大学 vs 托科阿福斯" group-title="NCAA",NCAA: 温斯罗普大学 vs 托科阿福斯 - 高清K
+https://hello.ooo0ooo.top/live/3953783.m3u8
+#EXTINF:-1 tvg-id="qiuba_37101_0" tvg-name="北卡罗莱纳绿乡大学 vs 卡罗林瑙大学" group-title="NCAA",NCAA: 北卡罗莱纳绿乡大学 vs 卡罗林瑙大学 - 高清K
+https://hello.ooo0ooo.top/live/3953767.m3u8
+#EXTINF:-1 tvg-id="qiuba_37103_0" tvg-name="得州大学阿灵顿分校 vs 阿林顿浸礼牧师学院" group-title="NCAA",NCAA: 得州大学阿灵顿分校 vs 阿林顿浸礼牧师学院 - 高清K
+https://hello.ooo0ooo.top/live/3952895.m3u8
+#EXTINF:-1 tvg-id="qiuba_37104_0" tvg-name="摩海德州立大学 vs 肯塔基教会" group-title="NCAA",NCAA: 摩海德州立大学 vs 肯塔基教会 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3953937.m3u8?txSecret=6ca9e40ec46c08c843135862533fc24e&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_37104_1" tvg-name="摩海德州立大学 vs 肯塔基教会" group-title="NCAA",NCAA: 摩海德州立大学 vs 肯塔基教会 - 高清K
+https://hello.ooo0ooo.top/live/3953937.m3u8
+#EXTINF:-1 tvg-id="qiuba_37105_0" tvg-name="特洛伊大学 vs 威廉凯瑞" group-title="NCAA",NCAA: 特洛伊大学 vs 威廉凯瑞 - 高清K
+https://hello.ooo0ooo.top/live/3962375.m3u8
+#EXTINF:-1 tvg-id="qiuba_37106_0" tvg-name="缅因大学 vs 梅里马克学院" group-title="NCAA",NCAA: 缅因大学 vs 梅里马克学院 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3953615.m3u8?txSecret=0495926e52480a8866f6bc9189d4839b&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_37106_1" tvg-name="缅因大学 vs 梅里马克学院" group-title="NCAA",NCAA: 缅因大学 vs 梅里马克学院 - 高清K
+https://hello.ooo0ooo.top/live/3953615.m3u8
+#EXTINF:-1 tvg-id="qiuba_37107_0" tvg-name="贝拉明大学 vs 印大-普渡大学哥伦布分校" group-title="NCAA",NCAA: 贝拉明大学 vs 印大-普渡大学哥伦布分校 - 高清K
+https://hello.ooo0ooo.top/live/3953935.m3u8
+#EXTINF:-1 tvg-id="qiuba_37108_0" tvg-name="佛罗里达国际大学 vs 浸礼教学院" group-title="NCAA",NCAA: 佛罗里达国际大学 vs 浸礼教学院 - 高清K
+https://hello.ooo0ooo.top/live/3953143.m3u8
+#EXTINF:-1 tvg-id="qiuba_37109_0" tvg-name="圣母大学 vs 莱莫恩" group-title="NCAA",NCAA: 圣母大学 vs 莱莫恩 - 高清K
+https://hello.ooo0ooo.top/live/3952495.m3u8
+#EXTINF:-1 tvg-id="qiuba_37011_0" tvg-name="比亚斯华夏普尔 vs 贝内荷兹利亚" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 比亚斯华夏普尔 vs 贝内荷兹利亚 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3938046.m3u8?txSecret=b805bd29c7da804775084a56c3fee1a6&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_37011_1" tvg-name="比亚斯华夏普尔 vs 贝内荷兹利亚" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 比亚斯华夏普尔 vs 贝内荷兹利亚 - 高清H
+https://hello.ooo0ooo.top/play/3938046.m3u8
+#EXTINF:-1 tvg-id="qiuba_37011_2" tvg-name="比亚斯华夏普尔 vs 贝内荷兹利亚" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 比亚斯华夏普尔 vs 贝内荷兹利亚 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3938046.m3u8%3FtxSecret%3Dd3f488b7d15cc727fa9f13210bd664be%26txTime%3D6B29930C
+#EXTINF:-1 tvg-id="qiuba_37011_3" tvg-name="比亚斯华夏普尔 vs 贝内荷兹利亚" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 比亚斯华夏普尔 vs 贝内荷兹利亚 - 高清K
+https://hello.ooo0ooo.top/live/3938046.m3u8
+#EXTINF:-1 tvg-id="qiuba_37012_0" tvg-name="内斯兹奥纳 vs 夏普尔埃拉特" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 内斯兹奥纳 vs 夏普尔埃拉特 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3938474.m3u8?txSecret=fc7f261465d0ad5cc8f4421e104fc9b7&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_37012_1" tvg-name="内斯兹奥纳 vs 夏普尔埃拉特" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 内斯兹奥纳 vs 夏普尔埃拉特 - 高清H
+https://hello.ooo0ooo.top/play/3938474.m3u8
+#EXTINF:-1 tvg-id="qiuba_37012_2" tvg-name="内斯兹奥纳 vs 夏普尔埃拉特" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 内斯兹奥纳 vs 夏普尔埃拉特 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3938474.m3u8%3FtxSecret%3Dcff91084c3513ff4d6d161b009a7e7ae%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_37012_3" tvg-name="内斯兹奥纳 vs 夏普尔埃拉特" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 内斯兹奥纳 vs 夏普尔埃拉特 - 高清K
+https://hello.ooo0ooo.top/live/3938474.m3u8
+#EXTINF:-1 tvg-id="qiuba_37097_0" tvg-name="伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3938562.m3u8?txSecret=1b96899a16c56baae1267ef124296330&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_37097_1" tvg-name="伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔 - 高清H
+https://hello.ooo0ooo.top/play/3938562.m3u8
+#EXTINF:-1 tvg-id="qiuba_37097_2" tvg-name="伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3938562.m3u8%3FtxSecret%3D4e2fa99925b0a8fe620d7f83663e0cad%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_37097_3" tvg-name="伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔" group-title="以色列篮球超级联赛",以色列篮球超级联赛: 伊罗尼·基里亚特阿塔 vs 加里尔埃利昂夏普尔 - 高清K
+https://hello.ooo0ooo.top/live/3938562.m3u8
+#EXTINF:-1 tvg-id="qiuba_36908_0" tvg-name="海法马卡比 vs 特拉维夫马卡比" group-title="以超",以超: 海法马卡比 vs 特拉维夫马卡比 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4557026.m3u8?txSecret=ec699fbb7573d5ae33e6a07fc8deff7f&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_36908_1" tvg-name="海法马卡比 vs 特拉维夫马卡比" group-title="以超",以超: 海法马卡比 vs 特拉维夫马卡比 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4557026.m3u8%3FtxSecret%3D8eade5d637c8309241ec8caa329c1586%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36908_2" tvg-name="海法马卡比 vs 特拉维夫马卡比" group-title="以超",以超: 海法马卡比 vs 特拉维夫马卡比 - 高清K
+https://hello.ooo0ooo.top/live/4557026.m3u8
+#EXTINF:-1 tvg-id="qiuba_36907_0" tvg-name="克拉约瓦大学 vs 加拉茨钢铁" group-title="罗甲",罗甲: 克拉约瓦大学 vs 加拉茨钢铁 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4567943.m3u8?txSecret=da0c8c4c833eb164f356f167ba63cc72&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_36907_1" tvg-name="克拉约瓦大学 vs 加拉茨钢铁" group-title="罗甲",罗甲: 克拉约瓦大学 vs 加拉茨钢铁 - 高清H
+https://hello.ooo0ooo.top/play/4567943.m3u8
+#EXTINF:-1 tvg-id="qiuba_36907_2" tvg-name="克拉约瓦大学 vs 加拉茨钢铁" group-title="罗甲",罗甲: 克拉约瓦大学 vs 加拉茨钢铁 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4567943.m3u8%3FtxSecret%3Dd0c20bf1eda558ddb4c38276127364b5%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36907_3" tvg-name="克拉约瓦大学 vs 加拉茨钢铁" group-title="罗甲",罗甲: 克拉约瓦大学 vs 加拉茨钢铁 - 高清K
+https://hello.ooo0ooo.top/live/4567943.m3u8
+#EXTINF:-1 tvg-id="qiuba_36911_0" tvg-name="切尔西 vs 阿斯顿维拉" group-title="英超",英超: 切尔西 vs 阿斯顿维拉 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-1-4558673.m3u8?txSecret=2270db4e914618b74c1d8d18c924cc80&txTime=6B2ACFB8
+#EXTINF:-1 tvg-id="qiuba_36911_1" tvg-name="切尔西 vs 阿斯顿维拉" group-title="英超",英超: 切尔西 vs 阿斯顿维拉 - 主线路
+https://a.miqiu888.cc/lives/100028528?tournament_id=5010003004003&type=1&returnTo=/schedule?sport=football%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36911_2" tvg-name="切尔西 vs 阿斯顿维拉" group-title="英超",英超: 切尔西 vs 阿斯顿维拉 - 高清V1
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-1-4558673.m3u8%3FtxSecret%3Dc2a93dc405c34847a374e8fc13319d89%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36911_3" tvg-name="切尔西 vs 阿斯顿维拉" group-title="英超",英超: 切尔西 vs 阿斯顿维拉 - 高清V2
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4558673.m3u8%3FtxSecret%3Dc384489324ff512a40b4126417888830%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36911_4" tvg-name="切尔西 vs 阿斯顿维拉" group-title="英超",英超: 切尔西 vs 阿斯顿维拉 - 高清K
+https://hello.ooo0ooo.top/live/4558673.m3u8
+#EXTINF:-1 tvg-id="qiuba_36909_0" tvg-name="阿维河 vs 本菲卡" group-title="葡超",葡超: 阿维河 vs 本菲卡 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4578282.m3u8?txSecret=6f159bccfc0f635585994a106c57519b&txTime=6B2ACF40
+#EXTINF:-1 tvg-id="qiuba_36909_1" tvg-name="阿维河 vs 本菲卡" group-title="葡超",葡超: 阿维河 vs 本菲卡 - 高清H
+https://hello.ooo0ooo.top/play/4578282.m3u8
+#EXTINF:-1 tvg-id="qiuba_36909_2" tvg-name="阿维河 vs 本菲卡" group-title="葡超",葡超: 阿维河 vs 本菲卡 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4578282.m3u8%3FtxSecret%3Dfb6358506590536bc3f25e543980387c%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36909_3" tvg-name="阿维河 vs 本菲卡" group-title="葡超",葡超: 阿维河 vs 本菲卡 - 高清K
+https://hello.ooo0ooo.top/live/4578282.m3u8
+#EXTINF:-1 tvg-id="qiuba_36910_0" tvg-name="塞尔塔B队 vs 埃登斯" group-title="西乙",西乙: 塞尔塔B队 vs 埃登斯 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4567416.m3u8?txSecret=7f5ce75a672ed8520074580b747e094e&txTime=6B2ACFB8
+#EXTINF:-1 tvg-id="qiuba_36910_1" tvg-name="塞尔塔B队 vs 埃登斯" group-title="西乙",西乙: 塞尔塔B队 vs 埃登斯 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4567416.m3u8%3FtxSecret%3D08ca44e6bdc82e7f197af81a4ba64cf8%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36910_2" tvg-name="塞尔塔B队 vs 埃登斯" group-title="西乙",西乙: 塞尔塔B队 vs 埃登斯 - 高清K
+https://hello.ooo0ooo.top/live/4567416.m3u8
+#EXTINF:-1 tvg-id="qiuba_36912_0" tvg-name="毕尔巴鄂 vs 贝蒂斯" group-title="西甲",西甲: 毕尔巴鄂 vs 贝蒂斯 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-1-4565674.m3u8?txSecret=f3beff4a529518ce00aebc31c1666cb0&txTime=6B2ACFB8
+#EXTINF:-1 tvg-id="qiuba_36912_1" tvg-name="毕尔巴鄂 vs 贝蒂斯" group-title="西甲",西甲: 毕尔巴鄂 vs 贝蒂斯 - 主线路
+https://a.miqiu888.cc/lives/100028423?tournament_id=5010003013803&type=1&returnTo=/schedule?sport=football%26date=2026-12-22%26category=hot
+#EXTINF:-1 tvg-id="qiuba_36912_2" tvg-name="毕尔巴鄂 vs 贝蒂斯" group-title="西甲",西甲: 毕尔巴鄂 vs 贝蒂斯 - 高清V1
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fhd-en-1-4565674.m3u8%3FtxSecret%3D574d8d2832b69623907e4e2cfbe958c6%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36912_3" tvg-name="毕尔巴鄂 vs 贝蒂斯" group-title="西甲",西甲: 毕尔巴鄂 vs 贝蒂斯 - 高清V2
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4565674.m3u8%3FtxSecret%3D5b138104a2381ded185180ebe8a857ff%26txTime%3D6B29934B
+#EXTINF:-1 tvg-id="qiuba_36912_4" tvg-name="毕尔巴鄂 vs 贝蒂斯" group-title="西甲",西甲: 毕尔巴鄂 vs 贝蒂斯 - 高清K
+https://hello.ooo0ooo.top/live/4565674.m3u8
