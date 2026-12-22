@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 03:30:16",
+  "updated_at": "2026-12-22 09:48:08",
   "home": {
     "class": [
       {
@@ -13,184 +13,184 @@
     ],
     "list": [
       {
-        "vod_id": "qiuba|37098|NCAA%20%E9%A9%AC%E8%90%A8%E8%AF%B8%E5%A1%9E%E5%A4%A7%E5%AD%A6%20105%3A51%20%E9%A9%AC%E8%90%A8%E8%AF%B8%E5%A1%9E%E5%A4%A7%E5%AD%A6%E6%B3%A2%E5%A3%AB%E9%A1%BF%E5%88%86%E6%A0%A1",
-        "vod_name": "NCAA 马萨诸塞大学 105:51 马萨诸塞大学波士顿分校",
-        "vod_pic": "https://www.qiuba008.vip/teams/2a3ab5ee1c94e3fcc2d6092a457705c2.png",
-        "vod_remarks": "🔴 进行中 105:51 | 1路 12-22 00:00",
-        "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T16:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|37099|NCAA%20%E6%B8%A9%E6%96%AF%E7%BD%97%E6%99%AE%E5%A4%A7%E5%AD%A6%20103%3A58%20%E6%89%98%E7%A7%91%E9%98%BF%E7%A6%8F%E6%96%AF",
-        "vod_name": "NCAA 温斯罗普大学 103:58 托科阿福斯",
-        "vod_pic": "https://www.qiuba008.vip/teams/naba5fa47339de3c27e4fdb9ea5659c30.png",
-        "vod_remarks": "🔴 进行中 103:58 | 1路 12-22 01:00",
-        "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T17:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|37101|NCAA%20%E5%8C%97%E5%8D%A1%E7%BD%97%E8%8E%B1%E7%BA%B3%E7%BB%BF%E4%B9%A1%E5%A4%A7%E5%AD%A6%2097%3A61%20%E5%8D%A1%E7%BD%97%E6%9E%97%E7%91%99%E5%A4%A7%E5%AD%A6",
-        "vod_name": "NCAA 北卡罗莱纳绿乡大学 97:61 卡罗林瑙大学",
-        "vod_pic": "https://www.qiuba008.vip/teams/f0511cdf4f8e08a89d856cc6ad80b493.jpg",
-        "vod_remarks": "🔴 进行中 97:61 | 1路 12-22 01:00",
-        "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T17:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|37102|NBA%E5%8F%91%E5%B1%95%E8%81%94%E7%9B%9F%20%E7%BC%85%E5%9B%A0%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%20116%3A113%20%E7%A7%91%E5%88%87%E6%8B%89%E8%B0%B7%E6%B9%96%E4%BA%BA",
-        "vod_name": "NBA发展联盟 缅因凯尔特人 116:113 科切拉谷湖人",
-        "vod_pic": "https://www.qiuba008.vip/teams/dadc305892eaeb034bc29a03748966ee.png",
-        "vod_remarks": "🔴 进行中 116:113 | 1路 12-22 01:00",
-        "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T17:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|37011|%E4%BB%A5%E8%89%B2%E5%88%97%E7%AF%AE%E7%90%83%E8%B6%85%E7%BA%A7%E8%81%94%E8%B5%9B%20%E6%AF%94%E4%BA%9A%E6%96%AF%E5%8D%8E%E5%A4%8F%E6%99%AE%E5%B0%94%200%3A0%20%E8%B4%9D%E5%86%85%E8%8D%B7%E5%85%B9%E5%88%A9%E4%BA%9A",
-        "vod_name": "以色列篮球超级联赛 比亚斯华夏普尔 0:0 贝内荷兹利亚",
-        "vod_pic": "",
-        "vod_remarks": "🔴 进行中 0:0 | 4路 12-22 01:45",
+        "vod_id": "qiuba|36920|NBA%20%E9%BB%84%E8%9C%82%2082%3A71%2076%E4%BA%BA",
+        "vod_name": "NBA 黄蜂 82:71 76人",
+        "vod_pic": "https://www.qiuba008.vip/teams/e52f6ac53681289c91703501a960cb3c.png",
+        "vod_remarks": "🔴 进行中 82:71 | 4路 12-22 08:00",
         "_status": "live",
         "_signal_count": 4,
-        "_start_time": "2026-12-21T17:45:00.000Z"
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|36907|%E7%BD%97%E7%94%B2%20%E5%85%8B%E6%8B%89%E7%BA%A6%E7%93%A6%E5%A4%A7%E5%AD%A6%204%3A0%20%E5%8A%A0%E6%8B%89%E8%8C%A8%E9%92%A2%E9%93%81",
-        "vod_name": "罗甲 克拉约瓦大学 4:0 加拉茨钢铁",
-        "vod_pic": "https://www.qiuba008.vip/teams/d8fef73043961d11ed61a37476a54568.png",
-        "vod_remarks": "🔴 进行中 4:0 | 4路 12-22 02:00",
+        "vod_id": "qiuba|36921|NBA%20%E9%AA%91%E5%A3%AB%2073%3A65%20%E5%B0%BC%E5%85%8B%E6%96%AF",
+        "vod_name": "NBA 骑士 73:65 尼克斯",
+        "vod_pic": "https://www.qiuba008.vip/teams/57c938e35ceb2ee92562a09c4165fb47.png",
+        "vod_remarks": "🔴 进行中 73:65 | 4路 12-22 08:00",
         "_status": "live",
         "_signal_count": 4,
-        "_start_time": "2026-12-21T18:00:00.000Z"
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|36961|NCAA%20%E8%BF%88%E9%98%BF%E5%AF%86%E5%A4%A7%E5%AD%A6%2073%3A49%20%E5%8D%97%E5%8D%A1%E7%BD%97%E8%8E%B1%E7%BA%B3%E5%8C%97%E9%83%A8%E5%A4%A7%E5%AD%A6",
-        "vod_name": "NCAA 迈阿密大学 73:49 南卡罗莱纳北部大学",
-        "vod_pic": "https://www.qiuba008.vip/teams/2d90ed363d636b61f83928f45739d646.png",
-        "vod_remarks": "🔴 进行中 73:49 | 1路 12-22 02:00",
-        "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T18:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|37012|%E4%BB%A5%E8%89%B2%E5%88%97%E7%AF%AE%E7%90%83%E8%B6%85%E7%BA%A7%E8%81%94%E8%B5%9B%20%E5%86%85%E6%96%AF%E5%85%B9%E5%A5%A5%E7%BA%B3%200%3A0%20%E5%A4%8F%E6%99%AE%E5%B0%94%E5%9F%83%E6%8B%89%E7%89%B9",
-        "vod_name": "以色列篮球超级联赛 内斯兹奥纳 0:0 夏普尔埃拉特",
-        "vod_pic": "",
-        "vod_remarks": "🔴 进行中 0:0 | 4路 12-22 02:00",
+        "vod_id": "qiuba|36922|NBA%20%E9%AD%94%E6%9C%AF%2089%3A68%20%E5%9B%BD%E7%8E%8B",
+        "vod_name": "NBA 魔术 89:68 国王",
+        "vod_pic": "https://www.qiuba008.vip/teams/0dc24d08ef0b5584e0b70f967db64b36.png",
+        "vod_remarks": "🔴 进行中 89:68 | 4路 12-22 08:00",
         "_status": "live",
         "_signal_count": 4,
-        "_start_time": "2026-12-21T18:00:00.000Z"
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|37103|NCAA%20%E5%BE%97%E5%B7%9E%E5%A4%A7%E5%AD%A6%E9%98%BF%E7%81%B5%E9%A1%BF%E5%88%86%E6%A0%A1%2048%3A36%20%E9%98%BF%E6%9E%97%E9%A1%BF%E6%B5%B8%E7%A4%BC%E7%89%A7%E5%B8%88%E5%AD%A6%E9%99%A2",
-        "vod_name": "NCAA 得州大学阿灵顿分校 48:36 阿林顿浸礼牧师学院",
-        "vod_pic": "https://www.qiuba008.vip/teams/9925d257db842168e037e585a435529e.png",
-        "vod_remarks": "🔴 进行中 48:36 | 1路 12-22 02:00",
+        "vod_id": "qiuba|36923|NBA%20%E7%AF%AE%E7%BD%91%2063%3A49%20%E5%BC%80%E6%8B%93%E8%80%85",
+        "vod_name": "NBA 篮网 63:49 开拓者",
+        "vod_pic": "https://www.qiuba008.vip/teams/4150a647c6e381a69980e98bb86582a5.png",
+        "vod_remarks": "🔴 进行中 63:49 | 4路 12-22 08:30",
         "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T18:00:00.000Z"
+        "_signal_count": 4,
+        "_start_time": "2026-12-22T00:30:00.000Z"
       },
       {
-        "vod_id": "qiuba|37104|NCAA%20%E6%91%A9%E6%B5%B7%E5%BE%B7%E5%B7%9E%E7%AB%8B%E5%A4%A7%E5%AD%A6%2094%3A50%20%E8%82%AF%E5%A1%94%E5%9F%BA%E6%95%99%E4%BC%9A",
-        "vod_name": "NCAA 摩海德州立大学 94:50 肯塔基教会",
-        "vod_pic": "https://www.qiuba008.vip/teams/n0f7a7aeb7f63f8daafe49c53d6b5147a.png",
-        "vod_remarks": "🔴 进行中 94:50 | 2路 12-22 02:00",
+        "vod_id": "qiuba|36924|NBA%20%E7%83%AD%E7%81%AB%2065%3A53%20%E5%85%AC%E7%89%9B",
+        "vod_name": "NBA 热火 65:53 公牛",
+        "vod_pic": "https://www.qiuba008.vip/teams/ff7ccef6a6b79c6417ee8367946b0aec.png",
+        "vod_remarks": "🔴 进行中 65:53 | 4路 12-22 08:30",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-22T00:30:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|36925|NBA%20%E6%A3%AE%E6%9E%97%E7%8B%BC%2034%3A43%20%E5%A4%AA%E9%98%B3",
+        "vod_name": "NBA 森林狼 34:43 太阳",
+        "vod_pic": "https://www.qiuba008.vip/teams/1700678b84ba5a771e76a067027bebb9.png",
+        "vod_remarks": "🔴 进行中 34:43 | 4路 12-22 09:00",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-22T01:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|36926|NBA%20%E9%B9%88%E9%B9%95%2029%3A36%20%E7%81%B0%E7%86%8A",
+        "vod_name": "NBA 鹈鹕 29:36 灰熊",
+        "vod_pic": "https://www.qiuba008.vip/teams/2602b893bb3f8d381a5b0d978fad74e1.png",
+        "vod_remarks": "🔴 进行中 29:36 | 4路 12-22 09:00",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-22T01:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|36927|NBA%20%E9%A9%AC%E5%88%BA%2036%3A26%20%E9%9B%84%E9%B9%BF",
+        "vod_name": "NBA 马刺 36:26 雄鹿",
+        "vod_pic": "https://www.qiuba008.vip/teams/5305d1a7b721b5bef418041eff53ba82.png",
+        "vod_remarks": "🔴 进行中 36:26 | 4路 12-22 09:00",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-22T01:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|36965|NCAA%20%E8%A5%BF%E5%BC%97%E5%90%89%E5%B0%BC%E4%BA%9A%E5%A4%A7%E5%AD%A6%2071%3A46%20%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E%E7%AB%8B%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 西弗吉尼亚大学 71:46 南卡罗来纳州立大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/39c04cb55044fad98b95748ea09f4d34.png",
+        "vod_remarks": "🔴 进行中 71:46 | 2路 12-22 08:00",
         "_status": "live",
         "_signal_count": 2,
-        "_start_time": "2026-12-21T18:00:00.000Z"
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|37105|NCAA%20%E7%89%B9%E6%B4%9B%E4%BC%8A%E5%A4%A7%E5%AD%A6%2062%3A42%20%E5%A8%81%E5%BB%89%E5%87%AF%E7%91%9E",
-        "vod_name": "NCAA 特洛伊大学 62:42 威廉凯瑞",
-        "vod_pic": "https://www.qiuba008.vip/teams/2b15661c58c8468d99a0c1e5c1bdad9a.png",
-        "vod_remarks": "🔴 进行中 62:42 | 1路 12-22 02:00",
-        "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T18:00:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|37097|%E4%BB%A5%E8%89%B2%E5%88%97%E7%AF%AE%E7%90%83%E8%B6%85%E7%BA%A7%E8%81%94%E8%B5%9B%20%E4%BC%8A%E7%BD%97%E5%B0%BC%C2%B7%E5%9F%BA%E9%87%8C%E4%BA%9A%E7%89%B9%E9%98%BF%E5%A1%94%200%3A0%20%E5%8A%A0%E9%87%8C%E5%B0%94%E5%9F%83%E5%88%A9%E6%98%82%E5%A4%8F%E6%99%AE%E5%B0%94",
-        "vod_name": "以色列篮球超级联赛 伊罗尼·基里亚特阿塔 0:0 加里尔埃利昂夏普尔",
-        "vod_pic": "",
-        "vod_remarks": "🔴 进行中 0:0 | 4路 12-22 02:15",
-        "_status": "live",
-        "_signal_count": 4,
-        "_start_time": "2026-12-21T18:15:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|36908|%E4%BB%A5%E8%B6%85%20%E6%B5%B7%E6%B3%95%E9%A9%AC%E5%8D%A1%E6%AF%94%200%3A1%20%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E9%A9%AC%E5%8D%A1%E6%AF%94",
-        "vod_name": "以超 海法马卡比 0:1 特拉维夫马卡比",
-        "vod_pic": "https://www.qiuba008.vip/teams/3c4ff31dfe38cb365d0e9dec69bc262e.png",
-        "vod_remarks": "🔴 进行中 0:1 | 3路 12-22 02:30",
-        "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-21T18:30:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|36909|%E8%91%A1%E8%B6%85%20%E9%98%BF%E7%BB%B4%E6%B2%B3%201%3A2%20%E6%9C%AC%E8%8F%B2%E5%8D%A1",
-        "vod_name": "葡超 阿维河 1:2 本菲卡",
-        "vod_pic": "https://www.qiuba008.vip/teams/e83b163c8501f897012bcc29adfae2b9.png",
-        "vod_remarks": "🔴 进行中 1:2 | 4路 12-22 02:45",
-        "_status": "live",
-        "_signal_count": 4,
-        "_start_time": "2026-12-21T18:45:00.000Z"
-      },
-      {
-        "vod_id": "qiuba|36962|NCAA%20%E5%BE%97%E5%B7%9E%E5%86%9C%E5%B7%A5%E5%A4%A7%E5%AD%A6%2019%3A22%20%E5%8C%97%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE",
-        "vod_name": "NCAA 得州农工大学 19:22 北佛罗里达",
-        "vod_pic": "https://www.qiuba008.vip/teams/n799bf997bdeb8f96fe671db2eb19abe8.png",
-        "vod_remarks": "🔴 进行中 19:22 | 2路 12-22 03:00",
+        "vod_id": "qiuba|36966|NCAA%20%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%A4%A7%E5%AD%A6%20107%3A48%20%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%86%9C%E5%B7%A5%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 佛罗里达大学 107:48 佛罗里达农工大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/98ddc8da5d074b44a22c47cbaa27bb91.png",
+        "vod_remarks": "🔴 进行中 107:48 | 2路 12-22 08:00",
         "_status": "live",
         "_signal_count": 2,
-        "_start_time": "2026-12-21T19:00:00.000Z"
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|37106|NCAA%20%E7%BC%85%E5%9B%A0%E5%A4%A7%E5%AD%A6%2024%3A21%20%E6%A2%85%E9%87%8C%E9%A9%AC%E5%85%8B%E5%AD%A6%E9%99%A2",
-        "vod_name": "NCAA 缅因大学 24:21 梅里马克学院",
-        "vod_pic": "https://www.qiuba008.vip/teams/63bdffae3a5b4dbfaeca29044792976a.png",
-        "vod_remarks": "🔴 进行中 24:21 | 2路 12-22 03:00",
+        "vod_id": "qiuba|36967|NCAA%20%E6%9D%9C%E5%85%8B%E5%A4%A7%E5%AD%A6%2050%3A38%20%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 杜克大学 50:38 得克萨斯理工大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/2346b82914fac9294c457adbb0f0c03a.png",
+        "vod_remarks": "🔴 进行中 50:38 | 1路 12-22 08:00",
+        "_status": "live",
+        "_signal_count": 1,
+        "_start_time": "2026-12-22T00:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37119|NCAA%20%E5%8C%97%E9%98%BF%E6%8B%89%E5%B7%B4%E9%A9%AC%2060%3A53%20%E8%A5%BF%E5%BC%97%E7%BD%97%E9%87%8C%E8%BE%BE%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 北阿拉巴马 60:53 西弗罗里达大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/n3ccba68566326336d62ff5ae4d113188.png",
+        "vod_remarks": "🔴 进行中 60:53 | 2路 12-22 08:00",
         "_status": "live",
         "_signal_count": 2,
-        "_start_time": "2026-12-21T19:00:00.000Z"
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|37107|NCAA%20%E8%B4%9D%E6%8B%89%E6%98%8E%E5%A4%A7%E5%AD%A6%2030%3A14%20%E5%8D%B0%E5%A4%A7-%E6%99%AE%E6%B8%A1%E5%A4%A7%E5%AD%A6%E5%93%A5%E4%BC%A6%E5%B8%83%E5%88%86%E6%A0%A1",
-        "vod_name": "NCAA 贝拉明大学 30:14 印大-普渡大学哥伦布分校",
-        "vod_pic": "https://www.qiuba008.vip/teams/a5558458250684243951c625a35b70a9.png",
-        "vod_remarks": "🔴 进行中 30:14 | 1路 12-22 03:00",
+        "vod_id": "qiuba|37120|NCAA%20%E8%A5%BF%E4%BD%90%E6%B2%BB%E4%BA%9A%2086%3A79%20%E5%A4%8F%E6%B4%9B%E7%89%B9%E7%9A%87%E5%90%8E%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 西佐治亚 86:79 夏洛特皇后大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/bc6e8b9d4aeed9e94358b4ba260c4b5a.png",
+        "vod_remarks": "🔴 进行中 86:79 | 1路 12-22 08:00",
         "_status": "live",
         "_signal_count": 1,
-        "_start_time": "2026-12-21T19:00:00.000Z"
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|37108|NCAA%20%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%9B%BD%E9%99%85%E5%A4%A7%E5%AD%A6%2030%3A12%20%E6%B5%B8%E7%A4%BC%E6%95%99%E5%AD%A6%E9%99%A2",
-        "vod_name": "NCAA 佛罗里达国际大学 30:12 浸礼教学院",
-        "vod_pic": "https://www.qiuba008.vip/teams/87bf4bac3e42a11ce4fcfccae682ca70.png",
-        "vod_remarks": "🔴 进行中 30:12 | 1路 12-22 03:00",
+        "vod_id": "qiuba|37121|NCAA%20%E5%8C%B9%E5%85%B9%E5%A0%A1%E5%A4%A7%E5%AD%A6%2080%3A42%20%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0%E5%B7%9E%E7%AB%8B%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 匹兹堡大学 80:42 克利夫兰州立大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/n1466a11dbb0ea749d117f971b03ebc2a.png",
+        "vod_remarks": "🔴 进行中 80:42 | 2路 12-22 08:00",
         "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T19:00:00.000Z"
+        "_signal_count": 2,
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|37109|NCAA%20%E5%9C%A3%E6%AF%8D%E5%A4%A7%E5%AD%A6%2023%3A14%20%E8%8E%B1%E8%8E%AB%E6%81%A9",
-        "vod_name": "NCAA 圣母大学 23:14 莱莫恩",
-        "vod_pic": "https://www.qiuba008.vip/teams/92d778d574d51d681104e1e0df856262.png",
-        "vod_remarks": "🔴 进行中 23:14 | 1路 12-22 03:00",
+        "vod_id": "qiuba|37123|NCAA%20%E6%96%AF%E6%B3%B0%E6%A3%AE%E5%A4%A7%E5%AD%A6%2074%3A81%20%E5%A1%94%E5%B0%94%E9%A1%BF%E5%B7%9E%E7%AB%8B%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 斯泰森大学 74:81 塔尔顿州立大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/548675c629e73aadd212a9a2688618bc.png",
+        "vod_remarks": "🔴 进行中 74:81 | 2路 12-22 08:00",
         "_status": "live",
-        "_signal_count": 1,
-        "_start_time": "2026-12-21T19:00:00.000Z"
+        "_signal_count": 2,
+        "_start_time": "2026-12-22T00:00:00.000Z"
       },
       {
-        "vod_id": "qiuba|36910|%E8%A5%BF%E4%B9%99%20%E5%A1%9E%E5%B0%94%E5%A1%94B%E9%98%9F%200%3A0%20%E5%9F%83%E7%99%BB%E6%96%AF",
-        "vod_name": "西乙 塞尔塔B队 0:0 埃登斯",
-        "vod_pic": "https://www.qiuba008.vip/teams/3090d2868936f0f73f36844a43d5ce8f.png",
-        "vod_remarks": "🔴 进行中 0:0 | 3路 12-22 03:30",
+        "vod_id": "qiuba|37124|NCAA%20%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E6%B9%BE%E5%B2%B8%E5%A4%A7%E5%AD%A6%2057%3A57%20%E9%98%BF%E6%AF%94%E5%88%A9%E5%9F%BA%E7%9D%A3%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 佛罗里达湾岸大学 57:57 阿比利基督大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/8de1834402d4fdb3b5b706ed4fd95400.png",
+        "vod_remarks": "🔴 进行中 57:57 | 2路 12-22 08:00",
         "_status": "live",
-        "_signal_count": 3,
-        "_start_time": "2026-12-21T19:30:00.000Z"
+        "_signal_count": 2,
+        "_start_time": "2026-12-22T00:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37126|NCAA%20%E5%8D%AB%E5%A5%87%E5%A1%94%E5%B7%9E%E7%AB%8B%2058%3A54%20%E6%9D%B0%E5%85%8B%E9%80%8A%E7%BB%B4%E5%B0%94%E5%B7%9E%E7%AB%8B%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 卫奇塔州立 58:54 杰克逊维尔州立大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/265478fdc99d6f591fe0983207627644.png",
+        "vod_remarks": "🔴 进行中 58:54 | 2路 12-22 08:00",
+        "_status": "live",
+        "_signal_count": 2,
+        "_start_time": "2026-12-22T00:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37127|NCAA%20%E4%BD%A9%E7%8F%80%E4%BB%A3%E5%9B%A0%E5%A4%A7%E5%AD%A6%2070%3A50%20%E6%98%86%E5%B0%BC%E7%9A%AE%E4%BA%9A%E5%85%8B%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 佩珀代因大学 70:50 昆尼皮亚克大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/fe777d1399e14630b3ca0b914d57136d.png",
+        "vod_remarks": "🔴 进行中 70:50 | 2路 12-22 08:00",
+        "_status": "live",
+        "_signal_count": 2,
+        "_start_time": "2026-12-22T00:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37129|NCAA%20%E9%87%8C%E5%A5%87%E8%92%99%E5%BE%B7%E5%A4%A7%E5%AD%A6%2098%3A75%20%E6%8B%89%E6%B3%95%E5%8F%B6%E5%AD%A6%E9%99%A2",
+        "vod_name": "NCAA 里奇蒙德大学 98:75 拉法叶学院",
+        "vod_pic": "https://www.qiuba008.vip/teams/c0d3f01ed527b2b5f648892be339611c.png",
+        "vod_remarks": "🔴 进行中 98:75 | 2路 12-22 08:00",
+        "_status": "live",
+        "_signal_count": 2,
+        "_start_time": "2026-12-22T00:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37130|NCAA%20%E9%87%8C%E5%A5%A5%E6%A0%BC%E5%85%B0%E5%BE%B7%E6%B2%B3%E8%B0%B7%E5%A4%A7%E5%AD%A6%2041%3A36%20%E6%8B%89%E7%8E%9B%E5%B0%94%E5%A4%A7%E5%AD%A6",
+        "vod_name": "NCAA 里奥格兰德河谷大学 41:36 拉玛尔大学",
+        "vod_pic": "https://www.qiuba008.vip/teams/3090104248ef51a2c8426749986bf0c9.png",
+        "vod_remarks": "🔴 进行中 41:36 | 2路 12-22 08:30",
+        "_status": "live",
+        "_signal_count": 2,
+        "_start_time": "2026-12-22T00:30:00.000Z"
       }
     ],
     "filters": {}
@@ -199,87 +199,15 @@
     {
       "type_id": "1",
       "type_name": "足球",
-      "total": 54,
+      "total": 49,
       "list": [
         {
-          "vod_id": "qiuba|36911|%E8%8B%B1%E8%B6%85%20%E5%88%87%E5%B0%94%E8%A5%BF%20vs%20%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89",
-          "vod_name": "英超 切尔西 vs 阿斯顿维拉",
-          "vod_pic": "https://www.qiuba008.vip/teams/e498984443da45129524c96731153e82.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 5路 12-22 04:00",
-          "_status": "not_started",
-          "_signal_count": 5,
-          "_start_time": "2026-12-21T20:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36912|%E8%A5%BF%E7%94%B2%20%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20vs%20%E8%B4%9D%E8%92%82%E6%96%AF",
-          "vod_name": "西甲 毕尔巴鄂 vs 贝蒂斯",
-          "vod_pic": "https://www.qiuba008.vip/teams/42d190d177fc45e18272cffb515a86da.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 5路 12-22 04:00",
-          "_status": "not_started",
-          "_signal_count": 5,
-          "_start_time": "2026-12-21T20:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36907|%E7%BD%97%E7%94%B2%20%E5%85%8B%E6%8B%89%E7%BA%A6%E7%93%A6%E5%A4%A7%E5%AD%A6%204%3A0%20%E5%8A%A0%E6%8B%89%E8%8C%A8%E9%92%A2%E9%93%81",
-          "vod_name": "罗甲 克拉约瓦大学 4:0 加拉茨钢铁",
-          "vod_pic": "https://www.qiuba008.vip/teams/d8fef73043961d11ed61a37476a54568.png",
-          "vod_remarks": "🔴 进行中 4:0 | 4路 12-22 02:00",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-21T18:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36908|%E4%BB%A5%E8%B6%85%20%E6%B5%B7%E6%B3%95%E9%A9%AC%E5%8D%A1%E6%AF%94%200%3A1%20%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E9%A9%AC%E5%8D%A1%E6%AF%94",
-          "vod_name": "以超 海法马卡比 0:1 特拉维夫马卡比",
-          "vod_pic": "https://www.qiuba008.vip/teams/3c4ff31dfe38cb365d0e9dec69bc262e.png",
-          "vod_remarks": "🔴 进行中 0:1 | 3路 12-22 02:30",
-          "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-21T18:30:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36909|%E8%91%A1%E8%B6%85%20%E9%98%BF%E7%BB%B4%E6%B2%B3%201%3A2%20%E6%9C%AC%E8%8F%B2%E5%8D%A1",
-          "vod_name": "葡超 阿维河 1:2 本菲卡",
-          "vod_pic": "https://www.qiuba008.vip/teams/e83b163c8501f897012bcc29adfae2b9.png",
-          "vod_remarks": "🔴 进行中 1:2 | 4路 12-22 02:45",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-21T18:45:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36910|%E8%A5%BF%E4%B9%99%20%E5%A1%9E%E5%B0%94%E5%A1%94B%E9%98%9F%200%3A0%20%E5%9F%83%E7%99%BB%E6%96%AF",
-          "vod_name": "西乙 塞尔塔B队 0:0 埃登斯",
-          "vod_pic": "https://www.qiuba008.vip/teams/3090d2868936f0f73f36844a43d5ce8f.png",
-          "vod_remarks": "🔴 进行中 0:0 | 3路 12-22 03:30",
-          "_status": "live",
-          "_signal_count": 3,
-          "_start_time": "2026-12-21T19:30:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36913|%E8%91%A1%E8%B6%85%20%E6%B3%95%E9%A9%AC%E5%88%A9%E5%BA%B7%20vs%20%E6%B3%A2%E5%B0%94%E5%9B%BE",
-          "vod_name": "葡超 法马利康 vs 波尔图",
-          "vod_pic": "https://www.qiuba008.vip/teams/abd59f62f69ef9f59a8121c3baadd882.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-22 04:45",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-21T20:45:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36993|%E7%89%99%E4%B9%B0%E8%B6%85%20%E6%9F%A5%E7%8F%80%E5%B0%94%E9%A1%BF%20vs%20%E8%92%99%E7%89%B9%E6%AD%8C%E6%B9%BE%E8%81%94",
-          "vod_name": "牙买超 查珀尔顿 vs 蒙特歌湾联",
-          "vod_pic": "https://www.qiuba008.vip/teams/05ba2cb24e8bfdac9f10193b0972261a.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-22 06:05",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-21T22:05:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|36994|%E7%89%99%E4%B9%B0%E8%B6%85%20%E9%98%BF%E5%86%85%E7%89%B9%E5%8A%A0%E7%99%BB%E6%96%AF%20vs%20%E7%AB%9E%E6%8A%80%E8%81%94%E9%98%9F",
-          "vod_name": "牙买超 阿内特加登斯 vs 竞技联队",
+          "vod_id": "qiuba|36994|%E7%89%99%E4%B9%B0%E8%B6%85%20%E9%98%BF%E5%86%85%E7%89%B9%E5%8A%A0%E7%99%BB%E6%96%AF%200%3A0%20%E7%AB%9E%E6%8A%80%E8%81%94%E9%98%9F",
+          "vod_name": "牙买超 阿内特加登斯 0:0 竞技联队",
           "vod_pic": "https://www.qiuba008.vip/teams/04d998a10ab2fd063aff16bfaa7aeb50.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-22 09:00",
-          "_status": "not_started",
-          "_signal_count": 0,
+          "vod_remarks": "🔴 进行中 0:0 | 3路 12-22 09:00",
+          "_status": "live",
+          "_signal_count": 3,
           "_start_time": "2026-12-22T01:00:00.000Z"
         },
         {
@@ -373,6 +301,24 @@
           "_start_time": "2026-12-22T11:00:00.000Z"
         },
         {
+          "vod_id": "qiuba|37113|%E8%91%A1U23%20%E6%B3%A2%E5%B0%94%E8%92%82%E8%8A%92%E4%BA%BAU23%20vs%20%E9%9B%B7%E5%85%8B%E7%B4%A2%E6%96%AFU23",
+          "vod_name": "葡U23 波尔蒂芒人U23 vs 雷克索斯U23",
+          "vod_pic": "https://www.qiuba008.vip/teams/2204e8ba30d8257e51c73945acb01dff.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 19:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T11:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37114|%E8%91%A1U23%20%E6%B3%95%E9%B2%81%E4%BA%BA%E4%BD%93%E8%82%B2U23%20vs%20%E4%BD%A9%E7%BA%B3%E8%8F%B2%E8%80%B6%E5%B0%94U23",
+          "vod_name": "葡U23 法鲁人体育U23 vs 佩纳菲耶尔U23",
+          "vod_pic": "https://www.qiuba008.vip/teams/edc92b9e77bc242d84f4d1332d09d311.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 19:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T11:00:00.000Z"
+        },
+        {
           "vod_id": "qiuba|36948|%E5%8D%B0%E5%BA%A6%E8%B6%85%20%E7%8F%AD%E5%8A%A0%E7%BD%97%E5%B0%94%20vs%20%E6%97%81%E9%81%AE%E6%99%AE",
           "vod_name": "印度超 班加罗尔 vs 旁遮普",
           "vod_pic": "https://www.qiuba008.vip/teams/fb65f54d32791e1207403258907bfea3.png",
@@ -380,84 +326,138 @@
           "_status": "not_started",
           "_signal_count": 0,
           "_start_time": "2026-12-22T11:30:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36996|%E5%9C%9F%E6%9D%AF%20%E7%A7%91%E5%B0%BC%E4%BA%9A%20vs%20%E4%BA%8E%E5%A7%86%E6%8B%89%E5%B0%BC%E8%80%B6%E4%BD%93%E8%82%B2",
+          "vod_name": "土杯 科尼亚 vs 于姆拉尼耶体育",
+          "vod_pic": "https://www.qiuba008.vip/teams/e75f8b4e1baab3060dbe5ba983a3b49c.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 19:30",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T11:30:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36952|%E6%B3%B0%E8%B6%85%20%E6%9B%BC%E8%B0%B7%E8%81%94%20vs%20%E6%B8%85%E8%8E%B1%E8%81%94",
+          "vod_name": "泰超 曼谷联 vs 清莱联",
+          "vod_pic": "https://www.qiuba008.vip/teams/5cd8cd571685287d0cb678034d78b9bd.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 20:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T12:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36953|%E5%8D%B0%E5%B0%BC%E7%94%B2%20%E5%B8%95%E5%B0%94%E6%96%AF%E5%B7%B4%E4%BA%9A%20vs%20%E4%BD%A9%E6%96%AF%E5%85%8B%E8%B0%8F%E4%B9%89%E9%87%8C",
+          "vod_name": "印尼甲 帕尔斯巴亚 vs 佩斯克谏义里",
+          "vod_pic": "https://www.qiuba008.vip/teams/66307444901ddb38c881129b7ea0105e.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 20:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T12:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36954|%E5%8D%B0%E5%B0%BC%E7%94%B2%20%E6%9D%B0%E5%B8%95%E6%8B%89%20vs%20%E4%BD%A9%E8%A5%BF%E5%8A%A0%E9%9B%85%E5%8A%A0%E8%BE%BE",
+          "vod_name": "印尼甲 杰帕拉 vs 佩西加雅加达",
+          "vod_pic": "https://www.qiuba008.vip/teams/f4bd932b7d276a93696f4491f334c932.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 20:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T12:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|36955|%E4%B9%8C%E5%B9%B2%E8%B6%85%20%E5%A7%86%E5%B7%B4%E6%8B%89%E6%8B%89%E5%B8%82%20vs%20%E5%B8%83%E5%B0%94%E6%AF%94%E5%BE%B7%E7%A7%91",
+          "vod_name": "乌干超 姆巴拉拉市 vs 布尔比德科",
+          "vod_pic": "https://www.qiuba008.vip/teams/b8a8863fadd065e7a0c28834d53ecfd3.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 21:00",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T13:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37115|%E5%9C%9F%E6%9D%AF%20%E5%8D%A1%E6%96%AF%E5%B8%95%E8%90%A8%20vs%20%E9%A9%AC%E6%8B%89%E8%92%82%E4%BA%9A%E4%BD%93%E8%82%B2",
+          "vod_name": "土杯 卡斯帕萨 vs 马拉蒂亚体育",
+          "vod_pic": "https://www.qiuba008.vip/teams/483f6ade158f44eb24849b6076377355.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-22 21:30",
+          "_status": "not_started",
+          "_signal_count": 0,
+          "_start_time": "2026-12-22T13:30:00.000Z"
         }
       ]
     },
     {
       "type_id": "2",
       "type_name": "篮球",
-      "total": 112,
+      "total": 106,
       "list": [
         {
-          "vod_id": "qiuba|36920|NBA%20%E9%BB%84%E8%9C%82%20vs%2076%E4%BA%BA",
-          "vod_name": "NBA 黄蜂 vs 76人",
+          "vod_id": "qiuba|36920|NBA%20%E9%BB%84%E8%9C%82%2082%3A71%2076%E4%BA%BA",
+          "vod_name": "NBA 黄蜂 82:71 76人",
           "vod_pic": "https://www.qiuba008.vip/teams/e52f6ac53681289c91703501a960cb3c.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 08:00",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 82:71 | 4路 12-22 08:00",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T00:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|36921|NBA%20%E9%AA%91%E5%A3%AB%20vs%20%E5%B0%BC%E5%85%8B%E6%96%AF",
-          "vod_name": "NBA 骑士 vs 尼克斯",
+          "vod_id": "qiuba|36921|NBA%20%E9%AA%91%E5%A3%AB%2073%3A65%20%E5%B0%BC%E5%85%8B%E6%96%AF",
+          "vod_name": "NBA 骑士 73:65 尼克斯",
           "vod_pic": "https://www.qiuba008.vip/teams/57c938e35ceb2ee92562a09c4165fb47.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 08:00",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 73:65 | 4路 12-22 08:00",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T00:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|36922|NBA%20%E9%AD%94%E6%9C%AF%20vs%20%E5%9B%BD%E7%8E%8B",
-          "vod_name": "NBA 魔术 vs 国王",
+          "vod_id": "qiuba|36922|NBA%20%E9%AD%94%E6%9C%AF%2089%3A68%20%E5%9B%BD%E7%8E%8B",
+          "vod_name": "NBA 魔术 89:68 国王",
           "vod_pic": "https://www.qiuba008.vip/teams/0dc24d08ef0b5584e0b70f967db64b36.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 08:00",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 89:68 | 4路 12-22 08:00",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T00:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|36923|NBA%20%E7%AF%AE%E7%BD%91%20vs%20%E5%BC%80%E6%8B%93%E8%80%85",
-          "vod_name": "NBA 篮网 vs 开拓者",
+          "vod_id": "qiuba|36923|NBA%20%E7%AF%AE%E7%BD%91%2063%3A49%20%E5%BC%80%E6%8B%93%E8%80%85",
+          "vod_name": "NBA 篮网 63:49 开拓者",
           "vod_pic": "https://www.qiuba008.vip/teams/4150a647c6e381a69980e98bb86582a5.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 08:30",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 63:49 | 4路 12-22 08:30",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T00:30:00.000Z"
         },
         {
-          "vod_id": "qiuba|36924|NBA%20%E7%83%AD%E7%81%AB%20vs%20%E5%85%AC%E7%89%9B",
-          "vod_name": "NBA 热火 vs 公牛",
+          "vod_id": "qiuba|36924|NBA%20%E7%83%AD%E7%81%AB%2065%3A53%20%E5%85%AC%E7%89%9B",
+          "vod_name": "NBA 热火 65:53 公牛",
           "vod_pic": "https://www.qiuba008.vip/teams/ff7ccef6a6b79c6417ee8367946b0aec.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 08:30",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 65:53 | 4路 12-22 08:30",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T00:30:00.000Z"
         },
         {
-          "vod_id": "qiuba|36925|NBA%20%E6%A3%AE%E6%9E%97%E7%8B%BC%20vs%20%E5%A4%AA%E9%98%B3",
-          "vod_name": "NBA 森林狼 vs 太阳",
+          "vod_id": "qiuba|36925|NBA%20%E6%A3%AE%E6%9E%97%E7%8B%BC%2034%3A43%20%E5%A4%AA%E9%98%B3",
+          "vod_name": "NBA 森林狼 34:43 太阳",
           "vod_pic": "https://www.qiuba008.vip/teams/1700678b84ba5a771e76a067027bebb9.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 09:00",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 34:43 | 4路 12-22 09:00",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T01:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|36926|NBA%20%E9%B9%88%E9%B9%95%20vs%20%E7%81%B0%E7%86%8A",
-          "vod_name": "NBA 鹈鹕 vs 灰熊",
+          "vod_id": "qiuba|36926|NBA%20%E9%B9%88%E9%B9%95%2029%3A36%20%E7%81%B0%E7%86%8A",
+          "vod_name": "NBA 鹈鹕 29:36 灰熊",
           "vod_pic": "https://www.qiuba008.vip/teams/2602b893bb3f8d381a5b0d978fad74e1.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 09:00",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 29:36 | 4路 12-22 09:00",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T01:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|36927|NBA%20%E9%A9%AC%E5%88%BA%20vs%20%E9%9B%84%E9%B9%BF",
-          "vod_name": "NBA 马刺 vs 雄鹿",
+          "vod_id": "qiuba|36927|NBA%20%E9%A9%AC%E5%88%BA%2036%3A26%20%E9%9B%84%E9%B9%BF",
+          "vod_name": "NBA 马刺 36:26 雄鹿",
           "vod_pic": "https://www.qiuba008.vip/teams/5305d1a7b721b5bef418041eff53ba82.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-22 09:00",
-          "_status": "not_started",
-          "_signal_count": 1,
+          "vod_remarks": "🔴 进行中 36:26 | 4路 12-22 09:00",
+          "_status": "live",
+          "_signal_count": 4,
           "_start_time": "2026-12-22T01:00:00.000Z"
         },
         {
