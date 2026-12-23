@@ -1,1 +1,29 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="qiuba_37230_1" tvg-name="老鹰 vs 活塞" group-title="NBA",NBA: 老鹰 vs 活塞 - 主线路
+https://a.miqiu888.cc/lives/100029136?tournament_id=5020000728453&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-23%26category=hot
+#EXTINF:-1 tvg-id="qiuba_37235_1" tvg-name="篮网 vs 马刺" group-title="NBA",NBA: 篮网 vs 马刺 - 主线路
+https://a.miqiu888.cc/lives/100029140?tournament_id=5020000728456&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-23%26category=hot
+#EXTINF:-1 tvg-id="qiuba_37237_1" tvg-name="尼克斯 vs 爵士" group-title="NBA",NBA: 尼克斯 vs 爵士 - 主线路
+https://a.miqiu888.cc/lives/100028876?tournament_id=5020000728458&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-23%26category=hot
+#EXTINF:-1 tvg-id="qiuba_37239_1" tvg-name="灰熊 vs 猛龙" group-title="NBA",NBA: 灰熊 vs 猛龙 - 主线路
+https://a.miqiu888.cc
+#EXTINF:-1 tvg-id="qiuba_37088_1" tvg-name="马斯里 vs 艾尔格纳" group-title="埃及超",埃及超: 马斯里 vs 艾尔格纳 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4614770.m3u8%3FtxSecret%3D146536f290e16944894edd01d71fb347%26txTime%3D6B2BFE91
+#EXTINF:-1 tvg-id="qiuba_37170_0" tvg-name="维也纳篮球会 vs 尼特拉蓝翼" group-title="欧俱杯",欧俱杯: 维也纳篮球会 vs 尼特拉蓝翼 - 高清B
+https://pul-tenm.gkykp.com/live/sd-2-3944983.m3u8?txSecret=491fbc9072a2d5c08357f896acc9800d&txTime=6B2D3AF0
+#EXTINF:-1 tvg-id="qiuba_37170_2" tvg-name="维也纳篮球会 vs 尼特拉蓝翼" group-title="欧俱杯",欧俱杯: 维也纳篮球会 vs 尼特拉蓝翼 - 高清K
+https://hello.ooo0ooo.top/live/3944983.m3u8
+#EXTINF:-1 tvg-id="qiuba_37341_0" tvg-name="哈哲尔 vs 达马克" group-title="沙特甲",沙特甲: 哈哲尔 vs 达马克 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4602103.m3u8?txSecret=cea6e05726f31a81d5d334f71b2097c9&txTime=6B2D3AF0
+#EXTINF:-1 tvg-id="qiuba_37175_0" tvg-name="吉达国民 vs 利雅得胜利" group-title="沙超杯",沙超杯: 吉达国民 vs 利雅得胜利 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4682627.m3u8?txSecret=2906597179ad6f0bc239f6e3a67427a1&txTime=6B2D3AF0
+#EXTINF:-1 tvg-id="qiuba_37175_2" tvg-name="吉达国民 vs 利雅得胜利" group-title="沙超杯",沙超杯: 吉达国民 vs 利雅得胜利 - 高清K
+https://hello.ooo0ooo.top/live/4682627.m3u8
+#EXTINF:-1 tvg-id="qiuba_37089_1" tvg-name="阿治曼 vs 迪拜祈祷" group-title="阿联酋超",阿联酋超: 阿治曼 vs 迪拜祈祷 - 高清V
+https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4656939.m3u8%3FtxSecret%3D6291f131fd41c1a4f910b7de822593d3%26txTime%3D6B2BFE91
+#EXTINF:-1 tvg-id="qiuba_37089_2" tvg-name="阿治曼 vs 迪拜祈祷" group-title="阿联酋超",阿联酋超: 阿治曼 vs 迪拜祈祷 - 高清K
+https://hello.ooo0ooo.top/live/4656939.m3u8
+#EXTINF:-1 tvg-id="qiuba_37174_0" tvg-name="USFAS巴马科 vs AS皇家巴马科" group-title="马里甲",马里甲: USFAS巴马科 vs AS皇家巴马科 - 高清B
+https://pul-tenm.gkykp.com/live/sd-1-4679926.m3u8?txSecret=fec29955e9ea3f3cd576bd8bd442e1fb&txTime=6B2D3AF0
+#EXTINF:-1 tvg-id="qiuba_37174_2" tvg-name="USFAS巴马科 vs AS皇家巴马科" group-title="马里甲",马里甲: USFAS巴马科 vs AS皇家巴马科 - 高清K
+https://hello.ooo0ooo.top/live/4679926.m3u8
