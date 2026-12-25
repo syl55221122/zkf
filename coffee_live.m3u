@@ -1,7 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v402.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 龙仁三星女篮 vs 新韩银行大鸟女篮 | 23-25 | 直播4 | 直播4
-https://hello.ooo0ooo.top/live/3946117.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v402.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 龙仁三星女篮 vs 新韩银行大鸟女篮 | 23-25 | 直播4 | 原声3
-https://pul-tenm.gkykp.com/live/sd-2-3946117.m3u8?txSecret=8d6fffcf7086d4084e7a6186d5922a2c&txTime=6B2F6B18
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v402.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 龙仁三星女篮 vs 新韩银行大鸟女篮 | 23-25 | 直播4 | 高清4
-https://hello.ooo0ooo.top/play/3946117.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v417.jpg?v=1794310853091" group-title="VTB",VTB | 彼尔姆帕尔马 vs MBA莫斯科 | 22-27 | 直播6 | 直播6
+https://hello.ooo0ooo.top/live/3936450.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v417.jpg?v=1794310853091" group-title="VTB",VTB | 彼尔姆帕尔马 vs MBA莫斯科 | 22-27 | 直播6 | 原声2
+https://pul-tenm.gkykp.com/live/sd-2-3936450.m3u8?txSecret=07b73be55e3c86fb44d07d613a9b86f9&txTime=6B2FD580
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v417.jpg?v=1794310853091" group-title="VTB",VTB | 彼尔姆帕尔马 vs MBA莫斯科 | 22-27 | 直播6 | 高清6
+https://hello.ooo0ooo.top/play/3936450.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v373.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 阿尔米纳 vs 乔兰SC | 0-0 | 直播12 | 直播12
+https://hello.ooo0ooo.top/live/4626223.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v373.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 阿尔米纳 vs 乔兰SC | 0-0 | 直播12 | 原声6
+https://pul-tenm.gkykp.com/live/sd-1-4626223.m3u8?txSecret=cb5d3a1d7287bed5069fc9c3672a2cb3&txTime=6B2FD580
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/29-v228.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 扎瓦拉 vs 卡尔玛 | 0-0 | 直播29 | 直播29
+https://hello.ooo0ooo.top/live/4626226.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/29-v228.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 扎瓦拉 vs 卡尔玛 | 0-0 | 直播29 | 原声12
+https://pul-tenm.gkykp.com/live/sd-1-4626226.m3u8?txSecret=f85c0d85b69bc3052ed106e29f82564d&txTime=6B2FD580
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v417.jpg?v=1794310853091" group-title="约超联",约超联 | 连姆沙 vs 安曼团结 | 0-0 | 直播7 | 直播7
+https://hello.ooo0ooo.top/live/4674165.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v417.jpg?v=1794310853091" group-title="约超联",约超联 | 连姆沙 vs 安曼团结 | 0-0 | 直播7 | 原声4
+https://pul-tenm.gkykp.com/live/sd-1-4674165.m3u8?txSecret=1d6398f05ffd106e1b513b1c5db2fa6a&txTime=6B2FD580
