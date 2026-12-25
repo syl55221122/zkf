@@ -1,25 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v409.jpg?v=1794310853091" group-title="牙买超",牙买超 | 莫利尼斯联 vs 查珀尔顿 | 2-0 | 直播2 | 直播2
-https://hello.ooo0ooo.top/live/4680592.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v409.jpg?v=1794310853091" group-title="牙买超",牙买超 | 莫利尼斯联 vs 查珀尔顿 | 2-0 | 直播2 | 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4680592.m3u8?txSecret=271eb72871188b0b141f69688260780c&txTime=6B2ED770
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v409.jpg?v=1794310853091" group-title="牙买超",牙买超 | 莫利尼斯联 vs 查珀尔顿 | 2-0 | 直播2 | 高清2
-https://hello.ooo0ooo.top/play/4680592.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v400.jpg?v=1794310853091" group-title="牙买超",牙买超 | 敦伯霍登 vs 阿内特加登斯 | 1-0 | 直播4 | 直播4
-https://hello.ooo0ooo.top/live/4680589.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v400.jpg?v=1794310853091" group-title="牙买超",牙买超 | 敦伯霍登 vs 阿内特加登斯 | 1-0 | 直播4 | 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4680589.m3u8?txSecret=4797b4fd3fb397e97f365b8f59950e7a&txTime=6B2ED770
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v400.jpg?v=1794310853091" group-title="牙买超",牙买超 | 敦伯霍登 vs 阿内特加登斯 | 1-0 | 直播4 | 高清4
-https://hello.ooo0ooo.top/play/4680589.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v415.jpg?v=1794310853091" group-title="牙买超",牙买超 | 竞技联队 vs 普莱森特法山 | 0-1 | 直播6 | 直播6
-https://hello.ooo0ooo.top/live/4680590.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v415.jpg?v=1794310853091" group-title="牙买超",牙买超 | 竞技联队 vs 普莱森特法山 | 0-1 | 直播6 | 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4680590.m3u8?txSecret=ac165df155929c6995b372fd80958b14&txTime=6B2ED770
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v415.jpg?v=1794310853091" group-title="牙买超",牙买超 | 竞技联队 vs 普莱森特法山 | 0-1 | 直播6 | 高清6
-https://hello.ooo0ooo.top/play/4680590.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v410.jpg?v=1794310853091" group-title="牙买超",牙买超 | 纯果FC vs 蒙特歌湾联 | 0-0 | 直播8 | 直播8
-https://hello.ooo0ooo.top/live/4680591.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v410.jpg?v=1794310853091" group-title="牙买超",牙买超 | 纯果FC vs 蒙特歌湾联 | 0-0 | 直播8 | 原声5
-https://pul-tenm.gkykp.com/live/sd-1-4680591.m3u8?txSecret=875d2cfb5290f1b57537493f9a5d1436&txTime=6B2ED770
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v410.jpg?v=1794310853091" group-title="牙买超",牙买超 | 纯果FC vs 蒙特歌湾联 | 0-0 | 直播8 | 高清8
-https://hello.ooo0ooo.top/play/4680591.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v402.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 龙仁三星女篮 vs 新韩银行大鸟女篮 | 23-25 | 直播4 | 直播4
+https://hello.ooo0ooo.top/live/3946117.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v402.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 龙仁三星女篮 vs 新韩银行大鸟女篮 | 23-25 | 直播4 | 原声3
+https://pul-tenm.gkykp.com/live/sd-2-3946117.m3u8?txSecret=8d6fffcf7086d4084e7a6186d5922a2c&txTime=6B2F6B18
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v402.jpg?v=1794310853091" group-title="韩女甲",韩女甲 | 龙仁三星女篮 vs 新韩银行大鸟女篮 | 23-25 | 直播4 | 高清4
+https://hello.ooo0ooo.top/play/3946117.m3u8
