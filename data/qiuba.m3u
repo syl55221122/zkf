@@ -1,13 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="qiuba_37421_0" tvg-name="凯尔特人 vs 热火" group-title="NBA",NBA: 凯尔特人 vs 热火 - 高清K
-https://hello.ooo0ooo.top/live/3931247.m3u8
-#EXTINF:-1 tvg-id="qiuba_37421_2" tvg-name="凯尔特人 vs 热火" group-title="NBA",NBA: 凯尔特人 vs 热火 - 高清B
-https://pul-tenm.gkykp.com/live/hd-en-2-3931247.m3u8?txSecret=58f025813c49e0d91dbb702241648fae&txTime=6B3011F9
-#EXTINF:-1 tvg-id="qiuba_37421_3" tvg-name="凯尔特人 vs 热火" group-title="NBA",NBA: 凯尔特人 vs 热火 - 主线路
-https://hello.ooo0ooo.top/play/3931247.m3u8
+#EXTINF:-1 tvg-id="qiuba_37423_0" tvg-name="湖人 vs 76人" group-title="NBA",NBA: 湖人 vs 76人 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=e86d5f5cc8f05f54d69a56a0a8ed47eb&txTime=6B303778
 #EXTINF:-1 tvg-id="qiuba_37423_1" tvg-name="湖人 vs 76人" group-title="NBA",NBA: 湖人 vs 76人 - 主线路
 https://a.miqiu888.cc/lives/900186065?tournament_id=5020000729053&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-26%26category=hot
+#EXTINF:-1 tvg-id="qiuba_37423_2" tvg-name="湖人 vs 76人" group-title="NBA",NBA: 湖人 vs 76人 - 高清K
+https://hello.ooo0ooo.top/live/3931246.m3u8
+#EXTINF:-1 tvg-id="qiuba_37423_3" tvg-name="湖人 vs 76人" group-title="NBA",NBA: 湖人 vs 76人 - 主线路
+https://hello.ooo0ooo.top/play/3931246.m3u8
+#EXTINF:-1 tvg-id="qiuba_37424_0" tvg-name="森林狼 vs 雷霆" group-title="NBA",NBA: 森林狼 vs 雷霆 - 高清B
+https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=5c2ae8d9da57cc49efee0258b0bd45c7&txTime=6B305CF9
 #EXTINF:-1 tvg-id="qiuba_37424_1" tvg-name="森林狼 vs 雷霆" group-title="NBA",NBA: 森林狼 vs 雷霆 - 主线路
 https://a.miqiu888.cc/
+#EXTINF:-1 tvg-id="qiuba_37424_2" tvg-name="森林狼 vs 雷霆" group-title="NBA",NBA: 森林狼 vs 雷霆 - 高清K
+https://hello.ooo0ooo.top/live/3931245.m3u8
 #EXTINF:-1 tvg-id="qiuba_37425_1" tvg-name="勇士 vs 掘金" group-title="NBA",NBA: 勇士 vs 掘金 - 主线路
 https://a.miqiu888.cc/lives/100029320?tournament_id=5020000729055&type=2&returnTo=/schedule?sport=basketball%26date=2026-12-25%26category=hot
