@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 08:36:07",
+  "updated_at": "2026-12-26 14:42:37",
   "home": {
     "class": [
       {
@@ -13,13 +13,184 @@
     ],
     "list": [
       {
-        "vod_id": "qiuba|37423|NBA%20%E6%B9%96%E4%BA%BA%2098%3A117%2076%E4%BA%BA",
-        "vod_name": "NBA 湖人 98:117 76人",
-        "vod_pic": "https://www.qiuba008.vip/teams/fa6f985041ec3f9729172380ae9cebf8.png",
-        "vod_remarks": "🔴 进行中 98:117 | 4路 12-26 06:00",
+        "vod_id": "qiuba|37434|%E6%97%A5%E5%A5%B3%E7%94%B2%20%E5%90%91%E6%97%A5%E8%91%B5%E5%A5%B3%E7%AF%AE%2053%3A81%20%E5%AF%8C%E5%A3%AB%E9%80%9A%E7%BA%A2%E6%B5%AA%E5%A5%B3%E7%AF%AE",
+        "vod_name": "日女甲 向日葵女篮 53:81 富士通红浪女篮",
+        "vod_pic": "https://www.qiuba008.vip/teams/2095ca3b65b5c9a4d12e6f82cc6365ba.png",
+        "vod_remarks": "🔴 进行中 53:81 | 4路 12-26 13:00",
         "_status": "live",
         "_signal_count": 4,
-        "_start_time": "2026-12-25T22:00:00.000Z"
+        "_start_time": "2026-12-26T05:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37435|%E9%9F%A9%E7%AF%AE%E7%94%B2%20%E5%8E%9F%E5%B7%9E%E4%B8%9C%E6%B5%A6%E6%96%B0%E4%B8%96%E4%BB%A3%2065%3A62%20%E5%AE%89%E5%85%BB%E8%B5%A4%E7%BA%A2%E7%81%AB%E7%AE%AD",
+        "vod_name": "韩篮甲 原州东浦新世代 65:62 安养赤红火箭",
+        "vod_pic": "https://www.qiuba008.vip/teams/e94f441698752284a7b2f6c37ea3aee6.png",
+        "vod_remarks": "🔴 进行中 65:62 | 4路 12-26 13:00",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37436|%E9%9F%A9%E5%A5%B3%E7%94%B2%20%E6%B8%85%E5%B7%9EKB%E4%B9%8B%E6%98%9F%E5%A5%B3%E7%AF%AE%2049%3A53%20%E5%AF%8C%E5%B7%9DKEB%E5%A5%B3%E7%AF%AE",
+        "vod_name": "韩女甲 清州KB之星女篮 49:53 富川KEB女篮",
+        "vod_pic": "https://www.qiuba008.vip/teams/6ea8ec3c48be32df5a0c0d99bc6ff10d.png",
+        "vod_remarks": "🔴 进行中 49:53 | 4路 12-26 13:00",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:00:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37437|%E6%97%A5%E7%AF%AEB2%20%E7%86%8A%E6%9C%AC%E7%81%AB%E5%B1%B1%2066%3A42%20%E5%9F%BC%E7%8E%89%E9%87%8E%E9%A9%AC",
+        "vod_name": "日篮B2 熊本火山 66:42 埼玉野马",
+        "vod_pic": "https://www.qiuba008.vip/teams/f3a904c6ca7e5ec78c504c2fedac9234.png",
+        "vod_remarks": "🔴 进行中 66:42 | 4路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37438|%E6%97%A5%E7%AF%AEB2%20%E9%A6%99%E5%B7%9D%E4%BA%94%E7%AE%AD%2059%3A59%20%E7%88%B1%E5%AA%9B%E7%BB%B4%E4%BA%AC%E4%BA%BA",
+        "vod_name": "日篮B2 香川五箭 59:59 爱媛维京人",
+        "vod_pic": "https://www.qiuba008.vip/teams/42c4e7101dbccc08f3ae423748e72714.png",
+        "vod_remarks": "🔴 进行中 59:59 | 4路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37439|%E6%97%A5%E7%AF%AEB1%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%92%BB%E7%9F%B3%E6%B5%B7%E8%B1%9A%2083%3A54%20%E5%A4%A7%E9%98%AA%E4%B8%83%E7%A6%8F%E7%A5%9E",
+        "vod_name": "日篮B1 名古屋钻石海豚 83:54 大阪七福神",
+        "vod_pic": "https://www.qiuba008.vip/teams/5701c1bc70a4cd2a8f2fe9f3ffc72904.png",
+        "vod_remarks": "🔴 进行中 83:54 | 4路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37440|%E6%97%A5%E7%AF%AEB1%20%E5%8D%83%E5%8F%B6%E9%98%BF%E5%B0%94%E6%8F%90%E9%87%8C%2036%3A70%20%E4%B8%9C%E4%BA%AC%E7%94%B5%E5%87%BB",
+        "vod_name": "日篮B1 千叶阿尔提里 36:70 东京电击",
+        "vod_pic": "https://www.qiuba008.vip/teams/401f46c4f2c7b56e0086cfea64072bbf.png",
+        "vod_remarks": "🔴 进行中 36:70 | 4路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37441|%E6%97%A5%E7%AF%AEB2%20%E7%A6%8F%E5%86%88%E6%96%B0%E9%94%90%2049%3A48%20%E9%B9%BF%E5%84%BF%E5%B2%9B%E5%88%97%E5%B8%83%E5%B0%BC%E6%96%AF",
+        "vod_name": "日篮B2 福冈新锐 49:48 鹿儿岛列布尼斯",
+        "vod_pic": "https://www.qiuba008.vip/teams/415a800dacdd5c7ccdb07cc012473882.png",
+        "vod_remarks": "🔴 进行中 49:48 | 4路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37442|%E6%97%A5%E7%AF%AEB1%20%E7%A7%8B%E7%94%B0%E5%8C%97%E9%83%A8%E5%96%9C%E6%82%A6%2059%3A50%20%E5%AF%8C%E5%B1%B1%E6%9D%BE%E9%B8%A1",
+        "vod_name": "日篮B1 秋田北部喜悦 59:50 富山松鸡",
+        "vod_pic": "https://www.qiuba008.vip/teams/518fcabe90dafc4100d80de02554a004.png",
+        "vod_remarks": "🔴 进行中 59:50 | 5路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 5,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37443|%E6%97%A5%E7%AF%AEB1%20%E6%BB%8B%E8%B4%BA%E6%B9%96%2066%3A65%20%E5%B9%BF%E5%B2%9B%E8%9C%BB%E8%9C%93",
+        "vod_name": "日篮B1 滋贺湖 66:65 广岛蜻蜓",
+        "vod_pic": "https://www.qiuba008.vip/teams/e9733af4efbd74a471741f187f60a216.png",
+        "vod_remarks": "🔴 进行中 66:65 | 4路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37713|%E6%97%A5%E6%9C%ACB%E7%AF%AE%E7%90%83%E8%81%94%E8%B5%9BNEXT%20%E5%A8%81%E8%92%82%E6%81%A9%E4%B8%89%E9%87%8D%2064%3A85%20%E5%B1%B1%E5%8F%A3%E7%88%B1%E5%9B%BD%E8%80%85",
+        "vod_name": "日本B篮球联赛NEXT 威蒂恩三重 64:85 山口爱国者",
+        "vod_pic": "",
+        "vod_remarks": "🔴 进行中 64:85 | 4路 12-26 13:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T05:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37444|%E6%97%A5%E7%AF%AEB2%20%E9%9D%92%E6%A3%AE%E7%83%AD%E5%8A%9B%2030%3A30%20%E5%B2%90%E9%98%9C%E7%8C%9B%E6%89%91",
+        "vod_name": "日篮B2 青森热力 30:30 岐阜猛扑",
+        "vod_pic": "https://www.qiuba008.vip/teams/e068213e677beff386c919baef7131e2.png",
+        "vod_remarks": "🔴 进行中 30:30 | 5路 12-26 14:05",
+        "_status": "live",
+        "_signal_count": 5,
+        "_start_time": "2026-12-26T06:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37445|%E6%97%A5%E7%AF%AEB1%20%E6%A8%AA%E6%BB%A8%E6%B5%B7%E7%9B%97%2028%3A42%20%E4%BB%99%E5%8F%B089%E4%BA%BA",
+        "vod_name": "日篮B1 横滨海盗 28:42 仙台89人",
+        "vod_pic": "https://www.qiuba008.vip/teams/0a84ca1946994fa91f8c159bf040b54f.png",
+        "vod_remarks": "🔴 进行中 28:42 | 5路 12-26 14:05",
+        "_status": "live",
+        "_signal_count": 5,
+        "_start_time": "2026-12-26T06:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37446|%E6%97%A5%E7%AF%AEB2%20%E5%BE%B7%E5%B2%9B%E7%94%98%E5%B7%B4%E7%BD%97%E6%96%AF%2021%3A18%20%E5%86%88%E5%B1%B1%E4%B8%89%E7%8E%AF",
+        "vod_name": "日篮B2 德岛甘巴罗斯 21:18 冈山三环",
+        "vod_pic": "https://www.qiuba008.vip/teams/5e82ce8473525078f706a8da09d776f7.png",
+        "vod_remarks": "🔴 进行中 21:18 | 4路 12-26 14:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T06:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37447|%E6%97%A5%E7%AF%AEB2%20%E7%AB%8B%E5%B7%9D%E9%AA%B0%E5%AD%90%2039%3A28%20%E9%9D%99%E5%86%88%E9%A1%B6%E7%82%B9",
+        "vod_name": "日篮B2 立川骰子 39:28 静冈顶点",
+        "vod_pic": "https://www.qiuba008.vip/teams/35304b4487874d6acf7bfe72fa73966b.png",
+        "vod_remarks": "🔴 进行中 39:28 | 4路 12-26 14:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T06:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37448|%E6%97%A5%E7%AF%AEB2%20%E9%87%91%E6%B3%BD%E6%AD%A6%E5%A3%AB%E5%9B%A2%2022%3A45%20%E6%A8%AA%E6%BB%A8%E5%8D%93%E8%B6%8A",
+        "vod_name": "日篮B2 金泽武士团 22:45 横滨卓越",
+        "vod_pic": "https://www.qiuba008.vip/teams/9d65f9ee3fc6ae51a0ef4149c6b72c8f.png",
+        "vod_remarks": "🔴 进行中 22:45 | 4路 12-26 14:05",
+        "_status": "live",
+        "_signal_count": 4,
+        "_start_time": "2026-12-26T06:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37449|%E6%97%A5%E7%AF%AEB2%20%E5%B2%A9%E6%89%8B%E5%A4%A7%E5%85%AC%E7%89%9B%2034%3A27%20%E5%A5%88%E8%89%AF%E9%9B%84%E5%BF%83",
+        "vod_name": "日篮B2 岩手大公牛 34:27 奈良雄心",
+        "vod_pic": "https://www.qiuba008.vip/teams/bcb478f91fa9177647848bc08ccc209c.png",
+        "vod_remarks": "🔴 进行中 34:27 | 5路 12-26 14:05",
+        "_status": "live",
+        "_signal_count": 5,
+        "_start_time": "2026-12-26T06:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37450|%E6%97%A5%E7%AF%AEB2%20%E7%A6%8F%E5%B2%9B%E7%81%AB%E7%BB%8A%2024%3A35%20%E8%B6%8A%E8%B0%B7%E9%98%BF%E5%B0%94%E6%B3%95",
+        "vod_name": "日篮B2 福岛火绊 24:35 越谷阿尔法",
+        "vod_pic": "https://www.qiuba008.vip/teams/1acc8c61fa454caeb4d3e8170b9bc076.png",
+        "vod_remarks": "🔴 进行中 24:35 | 5路 12-26 14:05",
+        "_status": "live",
+        "_signal_count": 5,
+        "_start_time": "2026-12-26T06:05:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37451|%E5%B7%9D%E8%B6%85%20%E8%B5%84%E9%98%B3%E9%98%9F%200%3A0%20%E6%88%90%E9%83%BD%E9%98%9F",
+        "vod_name": "川超 资阳队 0:0 成都队",
+        "vod_pic": "https://www.qiuba008.vip/teams/6378ad630c97b6398b812c53225df352.png",
+        "vod_remarks": "🔴 进行中 0:0 | 1路 12-26 14:30",
+        "_status": "live",
+        "_signal_count": 1,
+        "_start_time": "2026-12-26T06:30:00.000Z"
+      },
+      {
+        "vod_id": "qiuba|37476|%E5%B7%9D%E8%B6%85%20%E8%BE%BE%E5%B7%9E%E9%98%9F%200%3A0%20%E6%B3%B8%E5%B7%9E%E9%98%9F",
+        "vod_name": "川超 达州队 0:0 泸州队",
+        "vod_pic": "https://www.qiuba008.vip/teams/4b4b5781f290973596280310668ae7b9.png",
+        "vod_remarks": "🔴 进行中 0:0 | 1路 12-26 14:30",
+        "_status": "live",
+        "_signal_count": 1,
+        "_start_time": "2026-12-26T06:30:00.000Z"
       }
     ],
     "filters": {}
@@ -28,7 +199,7 @@
     {
       "type_id": "1",
       "type_name": "足球",
-      "total": 106,
+      "total": 113,
       "list": [
         {
           "vod_id": "qiuba|37489|%E8%8B%B1%E8%B6%85%20%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89%20vs%20%E5%88%A9%E5%85%B9%E8%81%94",
@@ -103,13 +274,67 @@
           "_start_time": "2026-12-27T14:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|37451|%E5%B7%9D%E8%B6%85%20%E8%B5%84%E9%98%B3%E9%98%9F%20vs%20%E6%88%90%E9%83%BD%E9%98%9F",
-          "vod_name": "川超 资阳队 vs 成都队",
+          "vod_id": "qiuba|37451|%E5%B7%9D%E8%B6%85%20%E8%B5%84%E9%98%B3%E9%98%9F%200%3A0%20%E6%88%90%E9%83%BD%E9%98%9F",
+          "vod_name": "川超 资阳队 0:0 成都队",
           "vod_pic": "https://www.qiuba008.vip/teams/6378ad630c97b6398b812c53225df352.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 14:30",
+          "vod_remarks": "🔴 进行中 0:0 | 1路 12-26 14:30",
+          "_status": "live",
+          "_signal_count": 1,
+          "_start_time": "2026-12-26T06:30:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37476|%E5%B7%9D%E8%B6%85%20%E8%BE%BE%E5%B7%9E%E9%98%9F%200%3A0%20%E6%B3%B8%E5%B7%9E%E9%98%9F",
+          "vod_name": "川超 达州队 0:0 泸州队",
+          "vod_pic": "https://www.qiuba008.vip/teams/4b4b5781f290973596280310668ae7b9.png",
+          "vod_remarks": "🔴 进行中 0:0 | 1路 12-26 14:30",
+          "_status": "live",
+          "_signal_count": 1,
+          "_start_time": "2026-12-26T06:30:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37478|%E5%B7%9D%E8%B6%85%20%E5%8D%97%E5%85%85%E9%98%9F%201%3A0%20%E7%94%98%E5%AD%9C%E9%98%9F",
+          "vod_name": "川超 南充队 1:0 甘孜队",
+          "vod_pic": "https://www.qiuba008.vip/teams/2001ae329e41c71964c18870b9cecec3.png",
+          "vod_remarks": "🔴 进行中 1:0 | 1路 12-26 14:30",
+          "_status": "live",
+          "_signal_count": 1,
+          "_start_time": "2026-12-26T06:30:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37715|%E5%8F%B0%E6%B9%BE%E6%9C%A8%E5%85%B0%E5%A5%B3%E5%AD%90%E8%B6%B3%E7%90%83%E8%81%94%E8%B5%9B%20%E8%8A%B1%E8%8E%B2%20%28%E5%A5%B3%29%20vs%20%E9%AB%98%E9%9B%84%E5%85%88%E9%94%8B%20%28%E5%A5%B3%29",
+          "vod_name": "台湾木兰女子足球联赛 花莲 (女) vs 高雄先锋 (女)",
+          "vod_pic": "",
+          "vod_remarks": "⚪ 未开始 0:0 | 3路 12-26 15:00",
+          "_status": "not_started",
+          "_signal_count": 3,
+          "_start_time": "2026-12-26T07:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37716|%E5%8F%B0%E6%B9%BE%E6%9C%A8%E5%85%B0%E5%A5%B3%E5%AD%90%E8%B6%B3%E7%90%83%E8%81%94%E8%B5%9B%20%E5%8F%B0%E4%B8%AD%E6%A8%B1%20%28%E5%A5%B3%29%20vs%20%E5%8F%B0%E5%8C%97%E7%86%8A%E8%B5%9E%20%28%E5%A5%B3%29",
+          "vod_name": "台湾木兰女子足球联赛 台中樱 (女) vs 台北熊赞 (女)",
+          "vod_pic": "",
+          "vod_remarks": "⚪ 未开始 0:0 | 3路 12-26 15:00",
+          "_status": "not_started",
+          "_signal_count": 3,
+          "_start_time": "2026-12-26T07:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37719|%E9%A6%99%E6%B8%AF%E9%AB%98%E7%BA%A7%E7%BB%84%E9%93%B6%E7%89%8C%20%E7%90%86%E6%96%87%20vs%20%E9%AA%8F%E8%8B%B1%E4%B9%9D%E9%BE%99%E5%9F%8E",
+          "vod_name": "香港高级组银牌 理文 vs 骏英九龙城",
+          "vod_pic": "https://www.qiuba008.vip/teams/8488d5d93a28b78eaeae55758ad25fb5.png",
+          "vod_remarks": "⚪ 未开始 0:0 | 3路 12-26 15:00",
+          "_status": "not_started",
+          "_signal_count": 3,
+          "_start_time": "2026-12-26T07:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37717|%E5%8F%B0%E6%B9%BE%E6%9C%A8%E5%85%B0%E5%A5%B3%E5%AD%90%E8%B6%B3%E7%90%83%E8%81%94%E8%B5%9B%20%E6%96%B0%E5%8C%97%E8%88%AA%E6%BA%90%20%28%E5%A5%B3%29%20vs%20%E5%8F%B0%E4%B8%AD%E8%93%9D%E9%B2%B8%20%28%E5%A5%B3%29",
+          "vod_name": "台湾木兰女子足球联赛 新北航源 (女) vs 台中蓝鲸 (女)",
+          "vod_pic": "",
+          "vod_remarks": "⚪ 未开始 0:0 12-26 15:30",
           "_status": "not_started",
           "_signal_count": 0,
-          "_start_time": "2026-12-26T06:30:00.000Z"
+          "_start_time": "2026-12-26T07:30:00.000Z"
         },
         {
           "vod_id": "qiuba|37459|%E5%8D%B0%E5%B0%BC%E7%94%B2%20%E5%B7%B4%E5%8E%98%E8%81%94%20vs%20%E5%B8%95%E5%B0%94%E6%96%AF%E5%B7%B4%E4%BA%9A",
@@ -130,120 +355,39 @@
           "_start_time": "2026-12-26T08:30:00.000Z"
         },
         {
-          "vod_id": "qiuba|37461|%E6%BE%B3%E8%B6%85%20%E8%A5%BF%E6%82%89%E5%B0%BC%E6%B5%81%E6%B5%AA%E8%80%85%20vs%20%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E5%96%B7%E6%B0%94%E6%9C%BA",
-          "vod_name": "澳超 西悉尼流浪者 vs 纽卡斯尔喷气机",
-          "vod_pic": "https://www.qiuba008.vip/teams/9054259e823c101ccfe523cd527c2e5b.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 16:40",
+          "vod_id": "qiuba|37710|%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%81%94%20MSPCC%E5%9F%8E%E5%B8%82%20vs%20%E9%98%BF%E5%B7%B4%E5%93%88%E5%B0%BC",
+          "vod_name": "孟加拉联 MSPCC城市 vs 阿巴哈尼",
+          "vod_pic": "https://www.qiuba008.vip/teams/84a37b8347957f306e9ed8f5dcf67a63.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-26 16:30",
           "_status": "not_started",
           "_signal_count": 0,
-          "_start_time": "2026-12-26T08:40:00.000Z"
+          "_start_time": "2026-12-26T08:30:00.000Z"
         },
         {
-          "vod_id": "qiuba|37466|%E6%B3%B0%E8%B6%85%20%E6%AD%A6%E9%87%8C%E5%8D%97%E8%81%94%20vs%20%E6%9B%BC%E8%B0%B7%E8%81%94",
-          "vod_name": "泰超 武里南联 vs 曼谷联",
-          "vod_pic": "https://www.qiuba008.vip/teams/649a85f258f62ec83a62983488e4b347.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:00",
+          "vod_id": "qiuba|37711|%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%81%94%20%E6%B3%95%E5%9F%BA%E6%8B%89%E6%99%AE%E5%B0%94%E5%B9%B4%E8%BD%BB%E4%BA%BA%20vs%20%E5%85%84%E5%BC%9F%E8%81%94%E7%9B%9F",
+          "vod_name": "孟加拉联 法基拉普尔年轻人 vs 兄弟联盟",
+          "vod_pic": "https://www.qiuba008.vip/teams/522d6e9f4f1887c6c1f661fed1278127.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-26 16:30",
           "_status": "not_started",
           "_signal_count": 0,
-          "_start_time": "2026-12-26T11:00:00.000Z"
+          "_start_time": "2026-12-26T08:30:00.000Z"
         },
         {
-          "vod_id": "qiuba|37470|%E6%B3%B0%E8%B6%85%20%E5%B7%B4%E8%9C%80%E5%BA%9C%20vs%20%E5%A4%A7%E5%9F%8E%E8%81%94",
-          "vod_name": "泰超 巴蜀府 vs 大城联",
-          "vod_pic": "https://www.qiuba008.vip/teams/8c93ecb503f1153597997e095e0e3bc2.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:30",
+          "vod_id": "qiuba|37712|%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%81%94%20MFS%E6%8B%89%E6%B1%89%E9%A9%AC%E7%89%B9%20vs%20%E5%AF%8C%E9%80%9AFC",
+          "vod_name": "孟加拉联 MFS拉汉马特 vs 富通FC",
+          "vod_pic": "https://www.qiuba008.vip/teams/425089fac60d0217667f53cd3fcdcf17.png",
+          "vod_remarks": "⚪ 未开始 0:0 12-26 16:30",
           "_status": "not_started",
           "_signal_count": 0,
-          "_start_time": "2026-12-26T11:30:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37474|%E5%B7%9D%E8%B6%85%20%E5%B7%B4%E4%B8%AD%E9%98%9F%20vs%20%E8%87%AA%E8%B4%A1%E9%98%9F",
-          "vod_name": "川超 巴中队 vs 自贡队",
-          "vod_pic": "https://www.qiuba008.vip/teams/3cafcdbe1ba016cf00c7bb44c547a249.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:35",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37475|%E5%B7%9D%E8%B6%85%20%E5%B9%BF%E5%AE%89%E9%98%9F%20vs%20%E7%BB%B5%E9%98%B3%E9%98%9F",
-          "vod_name": "川超 广安队 vs 绵阳队",
-          "vod_pic": "https://www.qiuba008.vip/teams/e44b3060eb2966ef59c260782f632fe3.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:35",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37476|%E5%B7%9D%E8%B6%85%20%E8%BE%BE%E5%B7%9E%E9%98%9F%20vs%20%E6%B3%B8%E5%B7%9E%E9%98%9F",
-          "vod_name": "川超 达州队 vs 泸州队",
-          "vod_pic": "https://www.qiuba008.vip/teams/4b4b5781f290973596280310668ae7b9.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:35",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37477|%E5%B7%9D%E8%B6%85%20%E4%B9%90%E5%B1%B1%E9%98%9F%20vs%20%E7%9C%89%E5%B1%B1%E9%98%9F",
-          "vod_name": "川超 乐山队 vs 眉山队",
-          "vod_pic": "https://www.qiuba008.vip/teams/1d948f87a827bd50510256d1a0df1d28.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:35",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37478|%E5%B7%9D%E8%B6%85%20%E5%8D%97%E5%85%85%E9%98%9F%20vs%20%E7%94%98%E5%AD%9C%E9%98%9F",
-          "vod_name": "川超 南充队 vs 甘孜队",
-          "vod_pic": "https://www.qiuba008.vip/teams/2001ae329e41c71964c18870b9cecec3.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:35",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T11:35:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37479|%E5%B7%9D%E8%B6%85%20%E5%BE%B7%E9%98%B3%E9%98%9F%20vs%20%E9%98%BF%E5%9D%9D%E5%B7%9E%E9%98%9F",
-          "vod_name": "川超 德阳队 vs 阿坝州队",
-          "vod_pic": "https://www.qiuba008.vip/teams/7097896050a23cff634bc52a5355eca7.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 19:35",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T11:35:00.000Z"
+          "_start_time": "2026-12-26T08:30:00.000Z"
         }
       ]
     },
     {
       "type_id": "2",
       "type_name": "篮球",
-      "total": 148,
+      "total": 140,
       "list": [
-        {
-          "vod_id": "qiuba|37423|NBA%20%E6%B9%96%E4%BA%BA%2098%3A117%2076%E4%BA%BA",
-          "vod_name": "NBA 湖人 98:117 76人",
-          "vod_pic": "https://www.qiuba008.vip/teams/fa6f985041ec3f9729172380ae9cebf8.png",
-          "vod_remarks": "🔴 进行中 98:117 | 4路 12-26 06:00",
-          "_status": "live",
-          "_signal_count": 4,
-          "_start_time": "2026-12-25T22:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37424|NBA%20%E6%A3%AE%E6%9E%97%E7%8B%BC%20vs%20%E9%9B%B7%E9%9C%86",
-          "vod_name": "NBA 森林狼 vs 雷霆",
-          "vod_pic": "https://www.qiuba008.vip/teams/1700678b84ba5a771e76a067027bebb9.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 3路 12-26 09:00",
-          "_status": "not_started",
-          "_signal_count": 3,
-          "_start_time": "2026-12-26T01:00:00.000Z"
-        },
-        {
-          "vod_id": "qiuba|37425|NBA%20%E5%8B%87%E5%A3%AB%20vs%20%E6%8E%98%E9%87%91",
-          "vod_name": "NBA 勇士 vs 掘金",
-          "vod_pic": "https://www.qiuba008.vip/teams/df3f6f8bb17fd1c618f60f0b14637140.png",
-          "vod_remarks": "⚪ 未开始 0:0 | 1路 12-26 11:30",
-          "_status": "not_started",
-          "_signal_count": 1,
-          "_start_time": "2026-12-26T03:30:00.000Z"
-        },
         {
           "vod_id": "qiuba|37471|CBA%20%E5%90%89%E6%9E%97%20vs%20%E5%8C%97%E6%8E%A7",
           "vod_name": "CBA 吉林 vs 北控",
@@ -380,22 +524,49 @@
           "_start_time": "2026-12-27T11:35:00.000Z"
         },
         {
-          "vod_id": "qiuba|37426|%E6%97%A5%E5%A5%B3%E7%94%B2%20%E4%B8%B0%E7%94%B0%E7%BE%9A%E7%BE%8A%E5%A5%B3%E7%AF%AE%20vs%20%E7%88%B1%E4%BF%A1%E9%A3%9E%E7%BF%BC%E5%A5%B3%E7%AF%AE",
-          "vod_name": "日女甲 丰田羚羊女篮 vs 爱信飞翼女篮",
-          "vod_pic": "https://www.qiuba008.vip/teams/8f89f57c98aa5801e65f8452747c71df.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 12:00",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T04:00:00.000Z"
+          "vod_id": "qiuba|37434|%E6%97%A5%E5%A5%B3%E7%94%B2%20%E5%90%91%E6%97%A5%E8%91%B5%E5%A5%B3%E7%AF%AE%2053%3A81%20%E5%AF%8C%E5%A3%AB%E9%80%9A%E7%BA%A2%E6%B5%AA%E5%A5%B3%E7%AF%AE",
+          "vod_name": "日女甲 向日葵女篮 53:81 富士通红浪女篮",
+          "vod_pic": "https://www.qiuba008.vip/teams/2095ca3b65b5c9a4d12e6f82cc6365ba.png",
+          "vod_remarks": "🔴 进行中 53:81 | 4路 12-26 13:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-26T05:00:00.000Z"
         },
         {
-          "vod_id": "qiuba|37427|%E6%97%A5%E5%A5%B3%E7%94%B2%20%E7%94%B5%E8%A3%85%E5%B0%8F%E4%BB%99%E5%A5%B3%E5%A5%B3%E7%AF%AE%20vs%20%E4%B8%B0%E7%94%B0%E9%98%B3%E5%85%89%E5%A5%B3%E7%AF%AE",
-          "vod_name": "日女甲 电装小仙女女篮 vs 丰田阳光女篮",
-          "vod_pic": "https://www.qiuba008.vip/teams/b072d4a20cf4be73128384596e88cd1a.png",
-          "vod_remarks": "⚪ 未开始 0:0 12-26 12:00",
-          "_status": "not_started",
-          "_signal_count": 0,
-          "_start_time": "2026-12-26T04:00:00.000Z"
+          "vod_id": "qiuba|37435|%E9%9F%A9%E7%AF%AE%E7%94%B2%20%E5%8E%9F%E5%B7%9E%E4%B8%9C%E6%B5%A6%E6%96%B0%E4%B8%96%E4%BB%A3%2065%3A62%20%E5%AE%89%E5%85%BB%E8%B5%A4%E7%BA%A2%E7%81%AB%E7%AE%AD",
+          "vod_name": "韩篮甲 原州东浦新世代 65:62 安养赤红火箭",
+          "vod_pic": "https://www.qiuba008.vip/teams/e94f441698752284a7b2f6c37ea3aee6.png",
+          "vod_remarks": "🔴 进行中 65:62 | 4路 12-26 13:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-26T05:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37436|%E9%9F%A9%E5%A5%B3%E7%94%B2%20%E6%B8%85%E5%B7%9EKB%E4%B9%8B%E6%98%9F%E5%A5%B3%E7%AF%AE%2049%3A53%20%E5%AF%8C%E5%B7%9DKEB%E5%A5%B3%E7%AF%AE",
+          "vod_name": "韩女甲 清州KB之星女篮 49:53 富川KEB女篮",
+          "vod_pic": "https://www.qiuba008.vip/teams/6ea8ec3c48be32df5a0c0d99bc6ff10d.png",
+          "vod_remarks": "🔴 进行中 49:53 | 4路 12-26 13:00",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-26T05:00:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37437|%E6%97%A5%E7%AF%AEB2%20%E7%86%8A%E6%9C%AC%E7%81%AB%E5%B1%B1%2066%3A42%20%E5%9F%BC%E7%8E%89%E9%87%8E%E9%A9%AC",
+          "vod_name": "日篮B2 熊本火山 66:42 埼玉野马",
+          "vod_pic": "https://www.qiuba008.vip/teams/f3a904c6ca7e5ec78c504c2fedac9234.png",
+          "vod_remarks": "🔴 进行中 66:42 | 4路 12-26 13:05",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-26T05:05:00.000Z"
+        },
+        {
+          "vod_id": "qiuba|37438|%E6%97%A5%E7%AF%AEB2%20%E9%A6%99%E5%B7%9D%E4%BA%94%E7%AE%AD%2059%3A59%20%E7%88%B1%E5%AA%9B%E7%BB%B4%E4%BA%AC%E4%BA%BA",
+          "vod_name": "日篮B2 香川五箭 59:59 爱媛维京人",
+          "vod_pic": "https://www.qiuba008.vip/teams/42c4e7101dbccc08f3ae423748e72714.png",
+          "vod_remarks": "🔴 进行中 59:59 | 4路 12-26 13:05",
+          "_status": "live",
+          "_signal_count": 4,
+          "_start_time": "2026-12-26T05:05:00.000Z"
         }
       ]
     }
