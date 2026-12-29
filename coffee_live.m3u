@@ -1,15 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v457.jpg?v=1794310853091" group-title="NBA",NBA | 凯尔特人 vs 骑士 | 118-100 | 直播5 | 直播5
-https://hello.ooo0ooo.top/live/3931901.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v457.jpg?v=1794310853091" group-title="NBA",NBA | 凯尔特人 vs 骑士 | 118-100 | 直播5 | 原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931901.m3u8?txSecret=e5c0cb411fc112866efb2d6a3e5bf822&txTime=6B3477E8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v457.jpg?v=1794310853091" group-title="NBA",NBA | 凯尔特人 vs 骑士 | 118-100 | 直播5 | 高清5
-https://hello.ooo0ooo.top/play/3931901.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v432.jpg?v=1794310853091" group-title="NBA",NBA | 太阳 vs 勇士 | 60-47 | 直播6 | 直播6
-https://hello.ooo0ooo.top/live/3931902.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v432.jpg?v=1794310853091" group-title="NBA",NBA | 太阳 vs 勇士 | 60-47 | 直播6 | 原声12
-https://pul-tenm.gkykp.com/live/hd-en-2-3931902.m3u8?txSecret=be934b5a9c340a58f276353e4ef67b98&txTime=6B3477E8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v432.jpg?v=1794310853091" group-title="NBA",NBA | 太阳 vs 勇士 | 60-47 | 直播6 | 高清6
-https://hello.ooo0ooo.top/play/3931902.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v421.jpg?v=1794310853091" group-title="NCAA",NCAA | 爱达荷州立大学 vs 西北印第安学院 | 85-46 | 直播4 | 直播4
-https://hello.ooo0ooo.top/live/3951699.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v459.jpg?v=1794310853091" group-title="韩篮甲",韩篮甲 | 安养赤红火箭 vs 昌原LG猎隼 | 42-43 | 直播5 | 直播5
+https://hello.ooo0ooo.top/live/3933908.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v459.jpg?v=1794310853091" group-title="韩篮甲",韩篮甲 | 安养赤红火箭 vs 昌原LG猎隼 | 42-43 | 直播5 | 原声1
+https://pul-tenm.gkykp.com/live/sd-2-3933908.m3u8?txSecret=5adeb7d279a6803979a248bc66f7c2d9&txTime=6B34E868
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v459.jpg?v=1794310853091" group-title="韩篮甲",韩篮甲 | 安养赤红火箭 vs 昌原LG猎隼 | 42-43 | 直播5 | 高清5
+https://hello.ooo0ooo.top/play/3933908.m3u8
