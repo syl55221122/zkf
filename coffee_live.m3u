@@ -1,27 +1,49 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/224-v355.jpg?v=1794310853091" group-title="NBA发展联盟",NBA发展联盟 | 撕裂之城混音 vs 苏瀑天空力量 | 78-60 | 原声20 | 原声20
-https://pul-tenm.gkykp.com/live/sd-2-3958041.m3u8?txSecret=532526051d87d20d66610f3e829c1bf2&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/208-v635.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 克鲁塞罗 vs 弗拉门戈 | 60-59 | 原声4 | 原声4
-https://pul-tenm.gkykp.com/live/sd-2-3939789.m3u8?txSecret=0e97f301aae21192795c4ef4dada5f99&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/215-v489.jpg?v=1794310853091" group-title="NCAA",NCAA | 布朗大学 vs 缅因大学 | 28-21 | 原声11 | 原声11
-https://pul-tenm.gkykp.com/live/sd-2-3952318.m3u8?txSecret=c18bc634722ebd6fe94d025e4c6d60aa&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/209-v596.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 科林蒂安 vs 卡西亚斯 | 47-41 | 原声5 | 原声5
-https://pul-tenm.gkykp.com/live/sd-2-3939569.m3u8?txSecret=6b3cc35cb1b481acb4cd48faf5103bc5&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/221-v377.jpg?v=1794310853091" group-title="NCAA",NCAA | 佛罗里达州立大学 vs 雪城大学 | 26-23 | 原声17 | 原声17
-https://pul-tenm.gkykp.com/live/sd-2-3952183.m3u8?txSecret=f60533b1bfc291e322d8fb07b10170db&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/212-v524.jpg?v=1794310853091" group-title="NBA",NBA | 老鹰 vs 公牛 | 0-0 | 原声8 | 原声8
-https://pul-tenm.gkykp.com/live/hd-en-2-3931904.m3u8?txSecret=c91a234c49cc6115d2b05d856f628581&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/220-v386.jpg?v=1794310853091" group-title="NCAA",NCAA | 佛罗里达大学 vs 长岛大学 | 39-17 | 原声16 | 原声16
-https://pul-tenm.gkykp.com/live/sd-2-3951765.m3u8?txSecret=a051a157035566fdb0352d890944a0e2&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/223-v340.jpg?v=1794310853091" group-title="NBA",NBA | 步行者 vs 快船 | 0-0 | 原声19 | 原声19
-https://pul-tenm.gkykp.com/live/hd-en-2-3931906.m3u8?txSecret=481b60ba2ab85dda8647695be2f3acaa&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/213-v518.jpg?v=1794310853091" group-title="NCAA",NCAA | 辛辛那提大学 vs 贝桑库克曼大学 | 91-57 | 原声9 | 原声9
-https://pul-tenm.gkykp.com/live/sd-2-3953439.m3u8?txSecret=1445bdf377998b9a6189dfa9dd7ac7d7&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v666.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 米纳斯 vs 博塔弗戈 | 90-71 | 原声1 | 原声1
-https://pul-tenm.gkykp.com/live/sd-2-3939749.m3u8?txSecret=60cb8c8bf9e4b93362d012ca2443d34f&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/214-v477.jpg?v=1794310853091" group-title="NCAA",NCAA | 南卡罗莱纳大学 vs 南卡罗来纳州立大学 | 48-30 | 原声10 | 原声10
-https://pul-tenm.gkykp.com/live/sd-2-3952580.m3u8?txSecret=890ae8dfc92b1e53a778c3d7aa4b340c&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/222-v363.jpg?v=1794310853091" group-title="NBA",NBA | 黄蜂 vs 魔术 | 0-0 | 原声18 | 原声18
-https://pul-tenm.gkykp.com/live/hd-en-2-3931905.m3u8?txSecret=79da520507d7d938a07eb95d598f90ab&txTime=6B359A88
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/211-v562.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 摩日达斯克鲁济斯 vs 巴西利亚 | 61-32 | 原声7 | 原声7
-https://pul-tenm.gkykp.com/live/sd-2-3939735.m3u8?txSecret=e0af0e8323e7aad39d5065a15b83f48c&txTime=6B359A88
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v401.jpg?v=1794310853091" group-title="NBA",NBA | 湖人 vs 火箭 | 119-100 | 直播9 | 直播9
+https://hello.ooo0ooo.top/live/3931912.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v401.jpg?v=1794310853091" group-title="NBA",NBA | 湖人 vs 火箭 | 119-100 | 直播9 | 原声18
+https://pul-tenm.gkykp.com/live/hd-en-2-3931912.m3u8?txSecret=7dda9fe55c6fd14fa87a05b011dc4f0f&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v401.jpg?v=1794310853091" group-title="NBA",NBA | 湖人 vs 火箭 | 119-100 | 直播9 | 高清9
+https://hello.ooo0ooo.top/play/3931912.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v467.jpg?v=1794310853091" group-title="澳女联",澳女联 | 布里斯班狮吼女足 vs 珀斯光荣女足 | 0-0 | 直播1 | 直播1
+https://hello.ooo0ooo.top/live/4625713.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v467.jpg?v=1794310853091" group-title="澳女联",澳女联 | 布里斯班狮吼女足 vs 珀斯光荣女足 | 0-0 | 直播1 | 原声16
+https://pul-tenm.gkykp.com/live/sd-1-4625713.m3u8?txSecret=31422e6f1ecd4cc7a46707175901c607&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v467.jpg?v=1794310853091" group-title="澳女联",澳女联 | 布里斯班狮吼女足 vs 珀斯光荣女足 | 0-0 | 直播1 | 高清1
+https://hello.ooo0ooo.top/play/4625713.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v437.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 大阪七福神 vs 北海道风神 | 31-51 | 直播6 | 直播6
+https://hello.ooo0ooo.top/live/3935010.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v437.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 大阪七福神 vs 北海道风神 | 31-51 | 直播6 | 原声12
+https://pul-tenm.gkykp.com/live/sd-2-3935010.m3u8?txSecret=47c5178c29455938f6d204101cafcb9f&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v437.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 大阪七福神 vs 北海道风神 | 31-51 | 直播6 | 高清6
+https://hello.ooo0ooo.top/play/3935010.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v407.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 富山松鸡 vs 三远新凤凰 | 46-40 | 直播10 | 直播10
+https://hello.ooo0ooo.top/live/3935131.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v407.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 富山松鸡 vs 三远新凤凰 | 46-40 | 直播10 | 原声13
+https://pul-tenm.gkykp.com/live/sd-2-3935131.m3u8?txSecret=71f6b4c93ae5d27b4906b32bcc90a9ef&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v407.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 富山松鸡 vs 三远新凤凰 | 46-40 | 直播10 | 高清10
+https://hello.ooo0ooo.top/play/3935131.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v477.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 滋贺湖 vs 京都创荣 | 42-40 | 直播3 | 直播3
+https://hello.ooo0ooo.top/live/3934711.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v477.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 滋贺湖 vs 京都创荣 | 42-40 | 直播3 | 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3934711.m3u8?txSecret=7e11073b9bfbcc0ce1a8a3117288306b&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v477.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 滋贺湖 vs 京都创荣 | 42-40 | 直播3 | 高清3
+https://hello.ooo0ooo.top/play/3934711.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v426.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 琉球黄金帝王 vs 三河海马 | 26-34 | 直播4 | 直播4
+https://hello.ooo0ooo.top/live/3934861.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v426.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 琉球黄金帝王 vs 三河海马 | 26-34 | 直播4 | 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3934861.m3u8?txSecret=b027c74f76200d01c6488b4833ab36f6&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v426.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 琉球黄金帝王 vs 三河海马 | 26-34 | 直播4 | 高清4
+https://hello.ooo0ooo.top/play/3934861.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v388.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 信州勇士 vs 川崎雷霆勇者 | 35-54 | 直播12 | 直播12
+https://hello.ooo0ooo.top/live/3935429.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v388.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 信州勇士 vs 川崎雷霆勇者 | 35-54 | 直播12 | 原声15
+https://pul-tenm.gkykp.com/live/sd-2-3935429.m3u8?txSecret=412cfdcd1a72f912928ba7eae1ffdc34&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v388.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 信州勇士 vs 川崎雷霆勇者 | 35-54 | 直播12 | 高清12
+https://hello.ooo0ooo.top/play/3935429.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v403.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 名古屋钻石海豚 vs 岛根魔术 | 44-34 | 直播11 | 直播11
+https://hello.ooo0ooo.top/live/3935159.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v403.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 名古屋钻石海豚 vs 岛根魔术 | 44-34 | 直播11 | 原声14
+https://pul-tenm.gkykp.com/live/sd-2-3935159.m3u8?txSecret=aca5f74363ef03b33898ef7270c811cd&txTime=6B35EF60
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v403.jpg?v=1794310853091" group-title="日篮B1",日篮B1 | 名古屋钻石海豚 vs 岛根魔术 | 44-34 | 直播11 | 高清11
+https://hello.ooo0ooo.top/play/3935159.m3u8
